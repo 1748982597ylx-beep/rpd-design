@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>RPD 设计室 · 可摘局部义齿设计</title>
+  <meta name="description" content="点选缺失牙位，练习 Kennedy 分型，编辑可摘局部义齿的支托、卡环、连接体与邻面板。含四类教学案例。仅用于教学。">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="engine.js"></script>
+  <script defer src="lessons.js"></script>
+  <script defer src="diagram.js"></script>
+  <script defer src="icons.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap head">
+    <a class="brand" href="#studio"><img src="mark.svg" width="40" height="40" alt=""><strong>RPD <span>设计室</span></strong></a>
+    <nav aria-label="主导航">
+      <a href="#studio"><i data-icon="desk"></i>设计工作台</a>
+      <a href="#cases"><i data-icon="grid"></i>案例图谱</a>
+      <a href="#sources"><i data-icon="book"></i>设计依据</a>
+    </nav>
+    <div class="actions">
+      <button class="border" data-act="saved" aria-label="我的方案"><i data-icon="folder"></i><span>我的方案</span></button>
+      <button class="primary" data-act="export"><i data-icon="export"></i>导出设计</button>
+    </div>
+  </div></header>
+  <main id="app" class="wrap"></main>
+  <footer class="wrap"><span><i data-icon="shield"></i>仅供教学讨论，未经独立临床审校，不可用于诊疗或加工。</span><a href="https://github.com/1748982597ylx-beep/rpd-design" target="_blank" rel="noopener">GitHub <i data-icon="external"></i></a></footer>
+  <dialog id="dialog" aria-labelledby="dtitle"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <div id="print"></div>
+  <input type="file" id="file" accept=".json,application/json" hidden>
+  <noscript>请开启 JavaScript 以使用交互设计图。</noscript>
+</body></html>

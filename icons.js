@@ -1,0 +1,36 @@
+const icon=(name,size=19)=>{
+  const paths={
+    desk:'M4 5h10 M4 5v15h15v-9 M8 16l4-1 9-9-3-3-9 9-1 4z M15 6l3 3',
+    grid:'M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z',
+    book:'M2 5q5-2 10 1v14q-5-3-10-1z M22 5q-5-2-10 1v14q5-3 10-1z',
+    folder:'M3 6q0-2 2-2h5l2 3h7q2 0 2 2v9q0 2-2 2H5q-2 0-2-2z M3 10h18',
+    export:'M12 3v12m-5-5 5 5 5-5 M4 15v4q0 2 2 2h12q2 0 2-2v-4',
+    upper:'M3 19C3 8 6 4 12 4s9 4 9 15h-4q0-11-5-11T7 19z',
+    lower:'M3 5c0 11 3 15 9 15s9-4 9-15h-4q0 11-5 11T7 5z',
+    edit:'M4 16 16 4q2-2 4 0t0 4L8 20l-5 1z M14 6l4 4 M4 16l4 4',
+    cursor:'M5 3 20 12l-7 1 4 7-3 1-4-7-5 5z',
+    undo:'M9 5 3 11l6 6 M3 11h11q7 0 7 7',
+    redo:'M15 5l6 6-6 6 M21 11H10q-7 0-7 7',
+    clear:'M3 7h18M6 7l1 14h10l1-14M9 7V4h6v3M10 11v6M14 11v6',
+    reset:'M4 10a8 8 0 1 1 1 7 M4 4v6h6',
+    zoom:'M3 9V4h5 M16 4h5v5 M21 15v5h-5 M8 20H3v-5',
+    shrink:'M8 4v5H3 M21 9h-5V4 M16 20v-5h5 M3 15h5v5',
+    info:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v5M12 7.5v.5',
+    help:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M9.5 9a2.5 2.5 0 1 1 4 2q-1.5 1-1.5 2.5m0 3v.3',
+    shield:'M12 2Q8 5 4 5v7q0 6 8 10 8-4 8-10V5q-4 0-8-3z M8 12l3 3 5-6',
+    tune:'M3 7h5m4 0h9M3 17h10m4 0h4M12 7a2 2 0 1 0-4 0 2 2 0 1 0 4 0M17 17a2 2 0 1 0-4 0 2 2 0 1 0 4 0',
+    layers:'M12 3 2 8l10 5 10-5z M2 12l10 5 10-5M2 16l10 5 10-5',
+    x:'M6 6l12 12M18 6 6 18',plus:'M5 12h14M12 5v14',minus:'M5 12h14',
+    next:'M9 5l7 7-7 7',back:'M15 5l-7 7 7 7',down:'M6 9l6 6 6-6',
+    arrow:'M4 12h16M14 6l6 6-6 6',external:'M6 18 18 6 M7 6h11v11',
+    eye:'M2 12Q12 -3 22 12 12 27 2 12Z M15 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0',
+    check:'M4 12l5 5L20 6',warn:'M12 3 2 20h20z M12 9v5 M12 17v.2',
+    save:'M5 3h11l5 5v13H3V3z M8 3v6h7V3 M7 21v-7h10v7',
+    file:'M5 3h9l5 5v13H5z M13 3v6h6 M8 13h8 M8 17h5',
+    print:'M6 9V3h12v6 M6 17H3V9h18v8h-3 M6 14h12v7H6z',
+    import:'M12 16V3m-5 5 5-5 5 5 M4 15v4q0 2 2 2h12q2 0 2-2v-4',
+    bulb:'M9 17q0-2-2-4a7 7 0 1 1 10 0q-2 2-2 4zM10 21h4',
+    tooth:'M12 5Q3 -1 3 8q0 3 2 5 1 9 4 8 1 0 2-5 1-4 2 0 1 5 2 5 3 1 4-8 2-2 2-5 0-9-9-3Z'
+  };
+  return '<svg class="ico" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+paths[name]+'"/></svg>';
+};
