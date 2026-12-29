@@ -1,0 +1,1647 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>模型观测与就位道 · 口腔修复学 | 呼伦贝尔新羊羊</title>
+<meta name="author" content="呼伦贝尔新羊羊">
+<meta name="description" content="呼伦贝尔新羊羊的口腔修复学三维互动课。旋转模型、描画导线、测量倒凹，连续观察模型前倾、后倾、平放时义齿的戴入方向。">
+<meta name="theme-color" content="#086f68">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2252%22%20height%3D%2254%22%20viewBox%3D%220%200%2052%2054%22%20fill%3D%22none%22%20aria-hidden%3D%22true%22%3E%3Crect%20x%3D%220%22%20y%3D%221%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2216%22%20fill%3D%22%23086f68%22%2F%3E%3Cg%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M26%2013C19%209%2012%2011%2012%2019C12%2024%2015%2026%2016%2032C17%2043%2021%2046%2023%2037C25%2029%2027%2029%2029%2037C32%2046%2035%2043%2036%2032C37%2026%2040%2024%2040%2019C40%2012%2034%209%2026%2013ZM26%2013L30%2015%22%20stroke%3D%22white%22%20stroke-width%3D%222.45%22%2F%3E%3Cpath%20d%3D%22M7%2027Q18%2023%2027%2026T45%2023%22%20stroke%3D%22%23f9b26f%22%20stroke-width%3D%222.9%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<style>
+*{box-sizing:border-box} :root{--ink:#122f3b;--dim:#526b78;--paper:#fff;--teal:#006e68;--green:#0a756c;--line:#dbe6e7;--pale:#e2f3ef;--orange:#b94a0d;--red:#bb3444;--bg:#eff4f5;--radius:22px;color:var(--ink);background:var(--bg);font:16px/1.56 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;font-variant-numeric:tabular-nums}
+body,h1,h2,h3,p{margin:0}button,input{font:inherit}button{cursor:pointer;color:inherit;border:0;padding:0;background:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:background .12s,color .12s;border-radius:10px;line-height:1.38;touch-action:manipulation}
+button svg{width:19px;height:19px;flex:none}button:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #ed9141;outline-offset:2px}button:hover{background:#e3eeed;color:var(--green)}button:active{transform:translateY(1px)}
+.container{max-width:1640px;margin:0 auto;padding:0 clamp(16px,3.4vw,60px) 18px}
+header,.row,.top,.bar,.modes,.control,.leg,.toolset,.headerActions,.viewbar,.controltop,.navwrap,.legend,.bottomline,footer{display:flex;align-items:center}
+header,.top,.row,.controltop,.bar,.bottomline,footer{justify-content:space-between}
+header{padding:clamp(16px,2.5vh,34px) 0;gap:16px}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:51px;height:54px;display:grid;place-items:center;flex:none}
+h1{font-size:clamp(21px,1.95vw,32px);line-height:1.35;font-weight:680;letter-spacing:.015em}
+.tag{font-size:13px;letter-spacing:.075em;color:var(--dim);font-weight:500;margin-bottom:3px}
+.headerActions{gap:10px}.btn{border:1px solid #d2e0e2;background:white;min-height:42px;padding:9px 15px;font-size:15px;font-weight:540}.btn:hover,.seg button:hover{background:#e6f3f1}.ico{width:44px;padding:0}
+#quizBtn{color:var(--teal);border-color:#accbc7}
+main{border-radius:var(--radius);overflow:hidden;background:white;border:1px solid #cfdddd;box-shadow:0 5px 18px #214e5608}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line);background:var(--paper)}
+nav button{position:relative;gap:11px;padding:17px 0;font-size:clamp(15px,1.28vw,21px);font-weight:590;color:#4d6570;border-radius:0}
+nav button .n{font-size:.79em;color:#6a818a;font-weight:650;letter-spacing:.04em}
+nav button[aria-current]{background:#f2faf8;color:var(--teal);font-weight:680}
+nav button[aria-current] .n{color:var(--teal)}nav button[aria-current]:after{content:"";position:absolute;bottom:0;left:12%;right:12%;height:3px;background:#00857b;border-radius:4px}
+nav button+button:before{content:"";position:absolute;width:1px;height:20px;left:0;background:var(--line)}
+.board{display:grid;grid-template-columns:minmax(0,1fr) clamp(367px,30.5vw,478px);min-height:clamp(550px,calc(100svh - 230px),940px)}
+.visual{position:relative;display:flex;flex-direction:column;min-width:0;background:radial-gradient(ellipse at 53% 38%,#fcfefd 5%,#eaf3f4 63%,#dcebee 100%);isolation:isolate}
+.visual:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#557f901e .85px,transparent 1px);background-position:center;background-size:19px 19px;mask-image:linear-gradient(to top,#000,transparent 94%);z-index:-1}
+.top{position:relative;padding:17px 20px 0;gap:10px;z-index:2;min-height:53px}
+.modelname{display:flex;align-items:center;gap:6px;color:#326370;font-size:14px;font-weight:580;letter-spacing:.04em}
+.modelname svg{width:19px;height:19px}
+.viewbar,.toolset{gap:4px}.viewbar,.toolset{background:#fffffff2;border:1px solid #d3e0e3;border-radius:11px;box-shadow:0 2px 6px #274f5b07;padding:3px}
+.viewbar button,.toolset button{font-size:14px;padding:6px 10px;color:#425d68;border-radius:8px;font-weight:540;min-height:31px}.viewbar button[aria-pressed=true]{background:#e2efee;color:var(--teal)}
+.toolset{position:absolute;right:18px;bottom:75px;flex-direction:column;z-index:5}.toolset button{width:34px;padding:0;height:34px}.toolset button[aria-pressed=true]{background:#d8efeb;color:var(--teal)}
+#scene{min-height:368px;flex:1;position:relative;overflow:hidden;margin:0 0 0}
+canvas,#anno{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+canvas{touch-action:none;cursor:grab;outline-offset:-3px!important}canvas:active{cursor:grabbing}
+#anno{pointer-events:none;overflow:visible}
+.visualBottom{padding:3px 21px 18px;display:flex;flex-direction:column;gap:10px;align-items:center}
+.legend{justify-content:center;gap:9px 19px;flex-wrap:wrap;color:#274953;font-size:14px;font-weight:540}
+.leg{gap:7px;font-size:inherit;font-weight:inherit}.leg.dim{text-decoration:line-through;opacity:.58}
+.sw{width:22px;height:4px;border-radius:4px;background:#eb6722;display:inline-block}.sw.area{background:#43b8bd;height:12px;width:17px}.sw.dot{height:0;background:none;border-top:3px dashed #586779}.sw.path{background:#2461b5}.sw.gauge{background:#eeaa24}.sw.clasp{background:#7669a5}.sw.dot2{background:#e85857;width:11px;height:11px;border-radius:50%}
+.help{color:#546f7b;display:flex;gap:7px;justify-content:center;align-items:center;font-size:13px}.help svg{width:16px;height:16px}
+aside{display:flex;flex-direction:column;padding:clamp(19px,2.15vw,34px);border-left:1px solid var(--line);min-width:0}
+.page{color:var(--teal);font-size:14px;font-weight:570;display:flex;align-items:center;gap:8px;letter-spacing:.04em}
+.page svg{width:17px;height:17px}
+h2{font-size:clamp(21px,1.68vw,29px);letter-spacing:.01em;font-weight:680;line-height:1.38;margin:10px 0}
+.intro{font-size:clamp(15px,1.13vw,19px);color:#3b5660;line-height:1.72;text-wrap:pretty}
+.intro b{font-weight:650;color:var(--teal)}
+#panel{margin:20px 0 0;display:flex;flex-direction:column;gap:17px}
+.seg{display:flex;align-items:stretch;gap:6px}.seg button,.mini{border:1px solid #cddedf;background:white;flex:1;min-width:0;min-height:41px;font-size:15px;font-weight:560;padding:7px 3px;border-radius:9px;line-height:1.35}
+.seg button strong{font-size:16px;font-weight:620}.seg button span{font-size:12px}
+.seg button.dual{flex-direction:column;gap:3px;padding:8px 0}
+.seg button[aria-pressed=true],.mini[aria-pressed=true]{color:var(--teal);background:#e7f6f2;border-color:var(--green);box-shadow:inset 0 0 0 .5px var(--green);font-weight:650}
+.controltop{font-size:15px;font-weight:600}.val{color:var(--teal);font-weight:660;font-size:17px}
+.track{display:flex;flex-direction:column;gap:0}
+input[type=range]{width:100%;margin:0;height:30px;accent-color:var(--teal);cursor:pointer;appearance:none;background:transparent;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:9px;background:linear-gradient(to right,#0e9284 var(--fill),#dbe6e7 var(--fill))}
+input[type=range]::-webkit-slider-thumb{appearance:none;height:20px;width:20px;border-radius:50%;background:#fff;border:5px solid var(--teal);box-shadow:0 1px 5px #1857553d;margin-top:-7px}
+input[type=range]::-moz-range-track{height:6px;border-radius:9px;background:#dbe6e7}input[type=range]::-moz-range-thumb{border:4px solid var(--teal);border-radius:50%;background:#fff}
+.ticks{font-size:13px;color:var(--dim);line-height:1.2}
+.action{background:var(--teal);color:white;padding:11px 12px;font-size:16px;font-weight:610;border-radius:11px;min-height:45px;width:100%}
+.action:hover{background:#075a55;color:white}.bigrow{display:flex;gap:7px}.bigrow>*{flex:1}.bigrow .btn{font-size:15px;padding:6px;min-width:0}
+.learn{padding:14px 16px;background:#f1f7f6;border-radius:12px;display:flex;flex-direction:column;gap:5px;font-size:15px;line-height:1.62;color:#2e5256}
+.learn strong{display:flex;align-items:center;gap:6px;font-weight:670;color:var(--teal);font-size:16px}.learn strong svg{width:19px;height:19px}.learn.danger{background:#fff3ed;color:#733b21}.learn.danger strong{color:#a44015}
+#footbar{margin-top:auto;padding-top:22px}.bar{border-top:1px solid #e0e8e8;padding-top:14px;font-size:15px}.bar button{padding:5px 0;color:var(--teal);font-weight:630}.bar button:hover{background:none;text-decoration:underline}.bar button:first-child{font-size:14px;color:var(--dim);font-weight:500}
+footer{font-size:13px;line-height:1.6;color:#576e78;margin-top:13px;gap:10px;flex-wrap:wrap}
+footer button{gap:5px;color:#395965}footer button svg{width:16px;height:16px}
+#measure{width:100%;display:block;background:#f2f7f8;border-radius:12px;max-height:180px}
+.compact #panel{gap:12px;margin-top:12px}.compact .learn{font-size:14px;padding:10px 13px;gap:2px}.compact .learn strong{font-size:15px}.compact #footbar{padding-top:12px}.compact .bar{padding-top:9px}.compact h2{margin:6px 0}.compact .intro{font-size:15px;line-height:1.56}
+#status{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);padding:7px 14px;border-radius:10px;white-space:nowrap;font-weight:550;background:#fffdf8ee;color:#264c53;font-size:14px;box-shadow:0 1px 8px #3260511a;max-width:98%;text-align:center}
+#status:empty{display:none}
+dialog{border:0;border-radius:20px;box-shadow:0 16px 70px #0b363d38;padding:28px 30px;color:var(--ink);width:min(92vw,565px);max-height:87svh;overflow:auto}
+dialog::backdrop{background:#102b39a1;backdrop-filter:blur(3px)}
+#dialogBody{margin-top:12px}dialog h3{font-size:21px;margin:6px 0 18px}dialog p{margin:8px 0 14px}dialog b{color:var(--teal)}
+.opt{border:1px solid #d0dfe1;padding:12px 15px;justify-content:flex-start;text-align:left;width:100%;margin:5px 0;gap:10px;font-size:16px}
+.opt b{color:#577481}.opt.good{background:#ebf8f0;color:#00695f;border-color:#2c9580}.opt.bad{background:#fff3ea;color:#94401c;border-color:#d7a88c}
+dialog .bar{margin-top:18px}dialog .btn.ico{height:34px;min-height:0;width:34px}
+.closeup{position:absolute;z-index:3;right:12px;bottom:9px;font-size:12px}
+:fullscreen .container{max-width:none}
+@media(min-width:1700px){:root{font-size:18px}.learn,.seg button,.action,.controltop,.bar button,.legend,.viewbar button{font-size:18px}aside{padding:34px}.intro{font-size:19px}#panel{gap:24px}.board{min-height:760px}}
+@media(max-height:825px) and (min-width:901px){header{padding:12px 0}h1{font-size:23px}.tag{font-size:12px}nav button{padding:12px 0}.board{min-height:max(515px,calc(100svh - 186px))}aside{padding:19px 23px}h2{font-size:22px;margin:7px 0}#panel,.compact #panel{gap:13px;margin-top:13px}.intro{font-size:15px;line-height:1.57}.learn{padding:11px 13px;font-size:14px}.learn strong{font-size:15px}#footbar{padding-top:14px}.bar{padding-top:10px}footer{margin-top:9px}.compact #panel{gap:9px}#measure{max-height:139px}.compact .action{min-height:39px;padding:8px 11px}}
+@media(max-width:1080px){.container{padding:0 14px 13px}.board{grid-template-columns:minmax(0,1fr) 347px}aside{padding:20px}.modelname{font-size:13px}.top{padding:13px 13px 0}.viewbar button{font-size:13px;padding:6px 9px}.visualBottom{padding:0 12px 16px}.legend{gap:9px 13px}.toolset{right:10px}}
+@media(max-width:900px){.board{display:flex;flex-direction:column}.visual{height:clamp(400px,54svh,620px)}#scene{min-height:0}aside{border-left:0;border-top:1px solid var(--line)}.top{padding:10px 12px 0;min-height:40px}.viewbar button{min-height:32px}.btn{padding:8px 10px}header{padding:13px 0}.tag{font-size:11px}.brand{gap:8px}.logo{width:39px;height:43px}.logo svg{width:41px}nav button{padding:13px 2px;font-size:15px;gap:5px}
+#panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:18px}.learn{grid-column:1/-1}.visualBottom{padding-bottom:10px;gap:5px}.toolset{bottom:63px}.toolset button{height:36px}#panel:has(#measure) #measure{grid-row:1/4;grid-column:2}#footbar{padding-top:15px}h2{margin:4px 0}.intro{font-size:15px}}
+@media(max-width:600px){.container{padding:0 7px 10px}.page{font-size:12px}.headerActions{gap:5px}h1{font-size:clamp(15px,4.5vw,22px)}.tag{font-size:10px;letter-spacing:.01em}.logo{display:none}.btn{font-size:14px}.headerActions .btn{min-height:37px;padding:7px;gap:4px}.headerActions .btn svg{width:16px}.headerActions .ico{width:36px}#quizBtn span{display:none}header{gap:5px;padding:11px 4px}.visual{height:clamp(332px,46svh,440px)}main{border-radius:16px}.legend{font-size:12px;gap:6px 10px}.sw{width:17px}.visualBottom{gap:4px;padding:0 4px 9px}.help{font-size:11px}.modelname{font-size:12px;gap:4px}.modelname svg{display:none}.top{padding:7px 8px 0;gap:2px}.viewbar{gap:1px;padding:2px}.viewbar button{font-size:12px;padding:5px 7px;min-height:29px}.toolset{bottom:58px;right:7px}.toolset button{width:29px;height:31px}.toolset svg{width:16px}.toolset [data-act=zoomIn],.toolset [data-act=zoomOut]{display:none}#status{font-size:12px;white-space:normal;width:max-content;line-height:1.3;padding:5px 8px;bottom:0}
+nav button{padding:13px 1px;gap:3px;font-size:13.5px}nav button .n{display:none}aside{padding:15px}h2,.compact h2{font-size:20px;margin:4px 0 6px}#panel,.compact #panel{display:flex;gap:13px;align-items:stretch;margin-top:13px}.intro,.compact .intro{line-height:1.6;font-size:14px}.seg button{font-size:14px;min-height:43px}.learn{font-size:14px}.bar{font-size:14px}.action{font-size:15px;min-height:44px}footer{font-size:11px;gap:4px;margin:9px 3px}dialog{padding:20px}.opt{font-size:15px}}
+@media(max-width:369px){.modelname{font-size:11px}.viewbar button{padding:6px 5px}.headerActions #full{display:none}.legend{column-gap:7px}}
+#ground{position:absolute;pointer-events:none;background:radial-gradient(ellipse closest-side,#29556390 0%,#45627150 55%,#63869200 100%);transform:translate(-50%,-50%)}
+.wide header,.wide footer{display:none}.wide .board{min-height:calc(100svh - 62px)}
+@media(min-width:901px) and (max-height:945px){
+header{padding:12px 0}.board{min-height:max(510px,calc(100svh - 182px))}nav button{padding:12px 0}
+aside{padding:18px 23px}h2{margin:6px 0}.intro{line-height:1.56}#panel{gap:13px;margin-top:13px}
+#footbar{padding-top:14px}.bar{padding-top:9px}.learn{font-size:14px;padding:11px 13px}.learn strong{font-size:15px}footer{margin:9px 0 0}.container{padding-bottom:7px}.compact #panel{gap:10px}#measure{max-height:157px}
+}
+@media(min-width:901px) and (max-height:785px){
+header{padding:7px 0}.logo,.logo svg{width:40px;height:43px}.tag{font-size:11px}h1{font-size:21px}nav button{padding:9px 0}
+aside{padding:14px 20px}.page{font-size:13px}h2,.compact h2{font-size:20px;margin:5px 0}
+.intro,.compact .intro{font-size:14px;line-height:1.5}#panel,.compact #panel{margin-top:10px;gap:10px}
+.learn,.compact .learn{line-height:1.53;padding:9px 12px}.seg button,.seg button.dual{padding:5px 2px;min-height:37px}.seg button.dual{gap:1px}
+#footbar,.compact #footbar{padding-top:9px}.bar,.compact .bar{padding-top:6px}.board{min-height:max(518px,calc(100svh - 153px))}
+#measure{max-height:139px}footer{margin-top:6px}.action,.compact .action{min-height:38px;padding:8px 9px}
+}
+@media(max-width:900px) and (min-height:565px){
+main{overflow:clip}.board{position:relative}.visual{position:sticky;top:0;z-index:6;background:radial-gradient(ellipse at 53% 38%,#fcfefd 5%,#eaf3f4 65%,#dcebee 100%);box-shadow:0 1px 5px #274f5b16}
+aside *{scroll-margin-top:55svh}
+}
+@media(max-width:600px) and (min-height:565px){.visual{height:clamp(287px,44svh,425px)}aside *{scroll-margin-top:46svh}}
+@media(max-width:600px){.legend{font-size:11.5px;column-gap:8px}.viewbar button{font-size:12px;padding:6px}}
+@media(max-width:370px){.viewbar button{padding:5px 4px;font-size:11px}.sw{width:13px}.leg{gap:4px}.legend{font-size:11px;column-gap:6px}}
+@media(min-width:901px) and (max-height:785px){
+#aside #panel{gap:8px;margin-top:9px}#aside .track input{height:26px}#aside .learn{padding:8px 10px;font-size:13.5px}#aside .learn strong{font-size:14px}
+}
+@media(min-width:901px) and (max-height:735px){
+#aside #panel{gap:7px;margin-top:8px}#aside .btn{min-height:37px}.compact .learn{line-height:1.46}#measure{max-height:129px}
+}
+@media(min-width:1650px){#aside #panel{gap:16px}.compact #panel .learn{font-size:16px}.board{min-height:calc(100svh - 232px)}}
+@media(min-width:1601px){.board #aside #panel{gap:13px}.board #aside{padding:27px 31px}.board #aside .learn{font-size:16px}}
+@media(max-width:600px){.visual .help{font-size:11px}.top .modelname{letter-spacing:0}}
+@media(max-width:360px){h2,.compact h2{font-size:18.5px}.viewbar button{padding:6px 4px}.help svg{display:none}}
+@media(min-width:901px) and (max-width:1120px){.top .modelname{letter-spacing:0}.viewbar button{padding:6px 7px}}
+#pathDock{display:none}
+.sw.trim,.sw.enamel,.onPath .sw.clasp{width:14px;height:12px;border-radius:3px}
+.sw.trim{background:#0f9b88}.sw.enamel{background:#fae7bf;border:1px solid #b5905b}
+.onPath .sw.clasp{background:#7564b5}
+.onPath .learn{min-height:110px}
+.onPath .compareTable{display:grid;gap:6px}
+.onPath .tableHead,.onPath .planRow{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;text-align:center;gap:2px}
+.tableHead{font-size:13px;color:var(--dim);padding:1px 0}
+.onPath .planRow{min-height:45px;border:1px solid var(--line);color:#374f5b;font-size:15px;padding:6px 2px}
+.planRow[aria-pressed=true]{box-shadow:inset 0 0 0 .5px var(--teal);background:#e8f5f2;color:#0b625f;border-color:var(--teal)}
+.planRow[aria-pressed=true][data-v="0"]{background:#fff3ef;color:#973d37;box-shadow:none;border-color:#cc7164}
+.planRow .changed{font-weight:650;color:#00796f}.planRow[data-v="2"] .changed{color:#21589c}
+.onPath .planRow b{font-weight:640}
+.compare #pathDock{display:block;padding:8px 22px 15px}
+.compare .visualBottom{padding:6px 12px 1px}.compare .help{display:none}
+.compare #scene{min-height:298px}
+.compare .toolset{bottom:auto;top:82px;right:14px}
+.detailHead{display:flex;align-items:center;justify-content:space-between;color:#35545e;font-size:14px;font-weight:600;margin:0 1px 6px}
+.detailGuide{font-size:13px;font-weight:460;color:#526675}
+.snapshots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.snapshots .cutView{padding:0 0 6px;display:flex;flex-direction:column;gap:3px;background:#ffffffdc;border:1px solid #cddfe1;overflow:hidden;min-width:0;color:#294452;border-radius:12px}
+.cutView svg{width:100%;height:clamp(85px,11svh,132px);overflow:hidden}
+.cropLabel{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:620;white-space:nowrap}.cropLabel span{font-size:13px;color:#226857;font-weight:540}
+.cutView[data-v="0"] .cropLabel span{color:#b63742}
+.cutView[aria-pressed=true]{box-shadow:inset 0 0 0 .9px var(--teal);border-color:var(--teal);background:#f4fffc}
+.cutView[aria-pressed=true][data-v="0"]{background:#fffbfa;border-color:#cc665a;box-shadow:inset 0 0 0 .8px #cc665a}
+.cutView:hover{background:#f1fbfa}
+@media (max-height:825px) and (min-width:901px){
+ .compare #pathDock{padding:5px 18px 11px}.detailHead{margin-bottom:4px}.onPath .learn{min-height:96px}
+ .onPath .planRow{min-height:39px}.compare .cutView svg{height:79px}
+ .compare #scene{min-height:270px}.compare .toolset{right:12px;top:70px}
+ .compare #status{font-size:13px;padding:5px 9px;bottom:0}
+}
+@media (max-width:1080px){.onPath .planRow{font-size:14px}.compare #pathDock{padding-left:13px;padding-right:13px}.cropLabel{gap:6px;font-size:14px}.cropLabel span{font-size:12px}}
+@media (max-width:900px){
+ .compare .visual{height:clamp(439px,55svh,670px)}
+ .compare #scene{min-height:0}.compare .toolset{top:62px;right:10px}
+ .compare .cutView svg{height:76px}.compare #pathDock{padding:4px 12px 11px}
+ .onPath .compareTable{grid-row:1/4;grid-column:2}
+}
+@media(max-width:600px){
+ .compare .visual{height:clamp(339px,48svh,454px)}.compare #pathDock{padding:4px 6px 7px}
+ .detailGuide{display:none}.detailHead{font-size:11px;justify-content:center;line-height:1.1;margin:1px 0 4px}.detailHead span:first-child:after{content:" · 红虚线为原边缘"}
+ .snapshots{gap:5px}.snapshots .cutView{padding:0 0 4px;border-radius:8px;gap:1px}
+ .compare .cutView svg{height:clamp(44px,12.8vw,58px)}.cropLabel{font-size:12px;gap:4px}.cropLabel span{display:none}
+ .compare .legend{font-size:11px}.compare .toolset{top:43px;right:6px}
+ .compare .visualBottom{padding-top:2px}.compare .viewbar button{padding:5px}
+ .compare #status{font-size:11px;line-height:1.3;bottom:0;padding:3px 7px}
+ .onPath .learn{min-height:0}.onPath .planRow{min-height:42px}.onPath #panel{gap:10px}
+}
+.detailHead .enlarge{color:#006d67;font-weight:620;font-size:14px;padding:3px 8px;background:#ffffffc9;border:1px solid #c1d7d5;border-radius:7px}
+.detailHead .enlarge:hover{background:#d0efe9}
+#dialog:has(.largeSection){width:min(94vw,795px)}
+.largeSection{display:grid;grid-template-columns:minmax(220px,40%) 1fr;align-items:center;gap:24px;padding:12px 0;border-top:1px solid var(--line)}
+.largeSection svg{width:100%;height:auto;border-radius:11px;background:#f0f6f7}
+.largeSection p{margin:6px 0 0;line-height:1.66}.largeSection b{font-size:18px}
+.sectionNote{color:var(--dim);font-size:14px;line-height:1.5;margin:7px 0 15px}
+@media(max-height:820px) and (min-width:901px){
+ .largeSection{padding:8px 0;grid-template-columns:235px 1fr}
+ .detailHead .enlarge{padding:2px 7px;font-size:13px}
+}
+@media(max-width:600px){
+ .largeSection{display:flex;flex-direction:column;gap:9px}.largeSection p{font-size:14px}
+ .largeSection svg{max-width:270px}.detailHead{justify-content:space-between;margin:0 2px 3px}
+ .detailHead .enlarge{padding:4px 7px;font-size:11px}
+ .compare .toolset{top:auto;bottom:134px;right:5px}
+ .compare .toolset button{height:30px;min-height:30px}
+ .compare .visual{height:clamp(362px,50svh,470px)}
+}
+@media(max-width:370px){.detailHead span:first-child:after{content:" · 红虚线为原边缘"}.compare .legend{font-size:10.5px}.compare .toolset{bottom:125px}}
+
+/* Direction demonstration and classroom transport controls. */
+.onPath #panel .lessonTabs{gap:5px}
+.lessonTabs button{padding:7px 4px}
+.onPath:not(.compare):not(.film) .seg button{font-size:14px}
+.film .intro{line-height:1.6}
+.film #pathDock{display:block;padding:4px 20px 17px}
+.film #scene{min-height:304px}
+.film .visualBottom{padding:0 10px 8px}
+.film .help{display:none}
+.film .legend{font-size:14px;column-gap:18px}
+.sw.low{height:11px;width:11px;background:#e38323;border-radius:50%}
+.film .toolset{top:31%;bottom:auto;right:12px}
+.motionCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.movieCard{padding:11px 6px;gap:6px;border-radius:12px;border:1px solid #cfe0e3;background:#ffffffec;text-align:left;min-height:70px}
+.movieCard:hover{background:#f0f9f8}
+.movieCard[aria-pressed="true"]{background:#f6fffd;box-shadow:inset 0 0 0 1px #168378;border-color:#168378}
+.movieCard[aria-pressed="true"] b{color:#00645e}
+.movieCard svg.motionIcon{width:51%;height:auto;max-width:158px}
+.movieCard span{display:flex;align-items:start;flex-direction:column;gap:2px}
+.movieCard b{font-weight:650;font-size:16px}.movieCard em{font-size:14px;font-style:normal;color:#436175;white-space:nowrap}
+.film #status{font-size:14px;min-height:0;padding:6px 13px;bottom:3px}
+.film #panel{gap:15px;margin-top:16px}
+#filmCue,.filmButtons,.movieSteps,.timing{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#filmCue span:first-child{color:#1c4154;font-size:18px;font-weight:670}
+#filmState{font-size:14px;color:var(--dim)}
+.filmButtons button{flex:1;font-size:15px;min-height:44px;padding:9px;gap:6px;white-space:nowrap}
+.movieTrack{min-width:0}.movieSteps{margin-top:0;gap:0}
+.movieSteps button{font-size:14px;color:#597480;min-height:30px;padding:4px 7px;border-radius:7px;gap:5px}
+.movieSteps button:before{content:"";display:block;width:7px;height:7px;background:#aabfc4;border-radius:50%}
+.movieSteps button[aria-pressed=true]{color:#006e68;background:#e5f5f0;font-weight:610}
+.movieSteps button[aria-pressed=true]:before{background:#05877b}
+.timing>span{font-size:15px;font-weight:570}
+.timing .seg{width:54%}.timing .seg button{font-size:14px;min-height:36px;padding:4px}
+.film .learn{min-height:108px;line-height:1.62;padding:13px 14px}
+.film .learn strong{font-size:16px}
+@media(min-width:901px) and (max-width:1150px){
+ .movieCard b{font-size:15px}.movieCard em{font-size:12px}.movieCard{gap:3px;padding:6px;min-height:60px}
+ .film #pathDock{padding-left:12px;padding-right:12px}
+ .film .toolset{right:7px}
+}
+@media(min-width:901px) and (max-height:825px){
+ .film #panel{gap:11px;margin-top:12px}.movieCard{min-height:62px;padding-top:7px;padding-bottom:7px}
+ .film .learn{min-height:89px;padding:9px 12px}.film #pathDock{padding-bottom:12px}
+ .film .visualBottom{padding-bottom:5px}
+ .film .toolset{top:28%}
+}
+@media(min-width:901px) and (max-height:765px){
+ .film .filmButtons button{min-height:38px}.film #panel .learn{min-height:80px}
+ #filmCue span:first-child{font-size:16px}.movieSteps button{min-height:26px;padding:3px 6px}
+ .film .lessonTabs button{min-height:35px}
+ .film #status{font-size:13px;padding:5px 10px}
+}
+@media(max-width:900px){
+ .film .visual{height:clamp(390px,54svh,648px)}.film #scene{min-height:0}
+ .film #pathDock{padding:2px 12px 12px}.film .visualBottom{padding:0 5px 5px}
+ .film .toolset{top:28%;right:7px}.film .movieCard{min-height:62px;padding:6px}
+ .film #panel .lessonTabs{grid-column:1/-1}
+ .film .movieTrack{grid-column:1;grid-row:3}.film .timing{grid-column:2;grid-row:3}
+}
+@media(max-width:600px){
+ .film .visual{height:clamp(352px,49svh,485px)}
+ .film #pathDock{padding:2px 6px 7px}
+ .film .legend{font-size:11.5px;column-gap:11px}.film .legend .leg{gap:4px}
+ .film .movieCard{display:flex;flex-direction:column;min-height:0;gap:1px;padding:3px 0 5px}
+ .movieCard svg.motionIcon{width:82%;height:30px}.motionCards{gap:5px}
+ .movieCard span{flex-direction:row;align-items:center;gap:5px}
+ .movieCard b,.movieCard em{font-size:12px}
+ .film #status{font-size:11.5px;padding:4px 6px;bottom:2px}
+ .film .toolset{right:4px;top:28%}.film .toolset button{min-height:28px;height:28px;width:27px}
+ .film #filmCue span:first-child{font-size:16.5px}
+ .film #panel{gap:10px}.film .learn{min-height:0}.film .intro{line-height:1.5}
+ .film .movieSteps button{font-size:13px;padding:6px}
+}
+@media(max-width:362px){
+ .film .legend{font-size:11px;column-gap:7px}.film .sw.area{width:12px}
+ .movieCard b,.movieCard em{font-size:11px}.movieCard svg.motionIcon{height:24px}
+ .movieCard span{gap:2px}.filmButtons button{font-size:14px;padding:8px 5px}
+ .lessonTabs button{font-size:13px}#filmState{font-size:12px}
+ .film .modelname{font-size:11px}
+}
+
+#exitWide{display:none}.wide #exitWide{display:flex}
+.tag{display:flex;align-items:center;white-space:nowrap}
+.author{display:inline-flex;align-items:center;color:var(--teal);font-size:1.08em;font-weight:680;letter-spacing:.06em}
+.author:after{content:"";height:.95em;width:1px;background:#96b7b9;margin-inline:.78em}
+.credit{display:flex;align-items:center;gap:.32em;font-size:clamp(13px,1.02vw,17px);letter-spacing:.07em;line-height:1.25;font-weight:630;white-space:nowrap;color:#447578;pointer-events:none;user-select:none;-webkit-user-select:none}
+.credit svg{height:1.44em;width:1.56em}
+.modelInfo .credit{display:none}
+#scene .credit{position:absolute;left:2.55%;bottom:11px;opacity:.77;text-shadow:0 1px 2px #fff}
+@media(max-width:1120px){
+ #scene .credit{display:none}
+ .modelInfo .credit{display:flex;font-size:11px;letter-spacing:.05em;color:#4b7778;gap:.2em}
+ .modelInfo .credit svg{width:1.28em;height:1.16em}
+ .modelInfo .modelname{line-height:1.42;margin-bottom:2px}
+}
+@media(max-width:650px){
+ .chapter{display:none}
+ .tag{font-size:11px}
+ .author:after{margin-inline:.61em}
+}
+@media(max-width:600px){
+ .modelInfo .credit{font-size:10px}
+ .modelInfo .modelname{margin-bottom:1px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="brand"><div class="logo"><svg width="52" height="54" viewBox="0 0 52 54" fill="none" aria-hidden="true"><rect x="0" y="1" width="52" height="52" rx="16" fill="#086f68"/><g stroke-linecap="round" stroke-linejoin="round"><path d="M26 13C19 9 12 11 12 19C12 24 15 26 16 32C17 43 21 46 23 37C25 29 27 29 29 37C32 46 35 43 36 32C37 26 40 24 40 19C40 12 34 9 26 13ZM26 13L30 15" stroke="white" stroke-width="2.45"/><path d="M7 27Q18 23 27 26T45 23" stroke="#f9b26f" stroke-width="2.9"/></g></svg></div><div><div class="tag"><b class="author">呼伦贝尔新羊羊</b>口腔修复学 · 第 9 版<span class="chapter">　/　第五章 第三节</span></div><h1>可摘局部义齿的模型观测</h1></div></div>
+<div class="headerActions"><button class="btn" id="quizBtn" data-act="quiz"><i data-ico="quiz"></i><span>随堂</span>练习</button><button class="btn ico" id="full" data-act="full" title="全屏演示" aria-label="全屏演示"><i data-ico="full"></i></button></div>
+</header>
+<main>
+<nav aria-label="四个学习环节" id="tabs"></nav>
+<div class="board">
+<section class="visual" aria-label="交互模型">
+<div class="top"><div class="modelInfo"><div class="modelname"><i data-ico="cube"></i><span id="modelname"></span></div><div class="credit" aria-hidden="true"><svg viewBox="0 0 32 30" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12c-3-2-2-7 2-7 2-4 6-4 8-2 3-2 6-1 7 3 4 1 3 6-1 7-2 1-4 0-5-1-2 2-5 2-7 0-1 .8-3 .9-4 0Z"/><path d="M6 11C2 11 1 15 2 18c2 1 4 0 6-3m18-4c4 0 5 4 4 7-2 1-4 0-6-3M8 13c0 7 1 14 8 14s8-7 8-14M12 17v1m8-1v1m-5 3 1 1 1-1"/></svg>呼伦贝尔新羊羊</div></div><div class="viewbar" id="views"></div></div>
+<div id="scene"><div id="ground"></div><canvas id="gl" tabindex="0" aria-label="用鼠标拖动或方向键旋转模型，滚轮或双指缩放"></canvas><svg id="anno" aria-hidden="true"></svg><div class="credit" aria-hidden="true"><svg viewBox="0 0 32 30" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12c-3-2-2-7 2-7 2-4 6-4 8-2 3-2 6-1 7 3 4 1 3 6-1 7-2 1-4 0-5-1-2 2-5 2-7 0-1 .8-3 .9-4 0Z"/><path d="M6 11C2 11 1 15 2 18c2 1 4 0 6-3m18-4c4 0 5 4 4 7-2 1-4 0-6-3M8 13c0 7 1 14 8 14s8-7 8-14M12 17v1m8-1v1m-5 3 1 1 1-1"/></svg>呼伦贝尔新羊羊</div><div id="status"></div></div>
+<div class="toolset"><button id="exitWide" data-act="exitWide" title="退出全屏演示" aria-label="退出全屏演示"><i data-ico="x"></i></button><button data-act="zoomIn" title="放大" aria-label="放大"><i data-ico="plus"></i></button><button data-act="zoomOut" title="缩小" aria-label="缩小"><i data-ico="minus"></i></button><button data-act="labels" title="显示或隐藏标注" aria-label="显示或隐藏标注" aria-pressed="true"><i data-ico="tag"></i></button><button data-act="resetView" title="还原视角" aria-label="还原视角"><i data-ico="restore"></i></button></div>
+<div class="visualBottom"><div class="legend" id="legend"></div><div class="help"><i data-ico="orbit"></i>拖动旋转视角 · 滚轮或双指缩放 · 拖动不会改变导线</div></div>
+<div id="pathDock"></div>
+</section>
+<aside id="aside">
+<div class="page"><i data-ico="book"></i><span id="page"></span></div><h2 id="question"></h2><div class="intro" id="intro"></div>
+<div id="panel"></div>
+<div id="footbar"><div class="bar"><button data-act="reset"><i data-ico="reset"></i>重置本节</button><button id="next" data-act="next"></button></div></div>
+</aside>
+</div>
+</main>
+<footer><span>教学示意模型 · 尺寸和受力均作简化，仅用于理解观测原理</span><button data-act="notes"><i data-ico="book"></i>教材索引与操作说明</button></footer>
+</div>
+<dialog id="dialog"><div class="row"><span id="diagTitle" class="page"></span><button class="btn ico" data-act="close" aria-label="关闭"><i data-ico="x"></i></button></div><section id="dialogBody"></section></dialog>
+<noscript>请将此文件保存在本机，用启用 JavaScript 的浏览器打开，即可操作三维模型。</noscript>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), canvas=$('gl'), slot=$('scene'), svg=$('anno');
+const {sin,cos,sqrt,abs,min,max,exp,atan2,acos,PI,pow,tan}=Math, TAU=2*PI,rad=PI/180;
+const clamp=(a,b,c)=>min(c,max(a,b)),lerp=(a,b,t)=>a+(b-a)*t,SQ=x=>x*x,soft=(t)=>{let u=clamp(t,0,1);return u*u*(3-2*u)},gauss=(x,z)=>exp(-x*x-z*z);
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],mul=(a,s)=>[a[0]*s,a[1]*s,a[2]*s],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],unit=a=>mul(a,1/(sqrt(dot(a,a))||1)),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],blend=(a,b,t)=>a.map((x,i)=>lerp(x,b[i],t)),rgb=(h,f=1)=>[(h>>16)/255*f,((h>>8)&255)/255*f,(h&255)/255*f];
+const U=[0,1,0],X=[1,0,0],Z=[0,0,1],O=[0,0,0],I=[X,U,Z],idT={r:I,t:O};
+function rot(p=0,b=0) {
+ p*=rad;b*=rad;
+ return [[cos(p),-sin(p),0],[sin(p)*cos(b),cos(p)*cos(b),sin(b)],[-sin(p)*sin(b),-cos(p)*sin(b),cos(b)]];
+}
+const mv=(r,p)=>[dot(r[0],p),dot(r[1],p),dot(r[2],p)],tr=r=>[mv(r,X),mv(r,U),mv(r,Z)],mm=(a,b)=>a.map(v=>mv(tr(b),v)),tf=(r=I,t=O)=>({r,t}),turn=(M,p)=>add(mv(M.r,p),M.t),join=(M,N)=>tf(mm(M.r,N.r),turn(M,N.t));
+const cast=(p,b=0)=>tf(tr(rot(p,b)));
+let W=1,H=1,pixelRatio=1,cam=[],viewCenter=O,scale=1,passes=[],frame=0,contexts=[],sceneCache=new Map();
+let gl=canvas.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:true,preserveDrawingBuffer:true}),software,program,loc;
+function initGL(){
+ if(!gl){software=canvas.getContext('2d');return}
+ const v='attribute vec3 P,N,C; attribute float M; uniform mat3 B; uniform vec3 S,T; varying vec3 norm,col; varying float mat; void main(){vec3 q=B*P+T;gl_Position=vec4(q*S,1.);norm=B*N;col=C;mat=M;}';
+ const f=`precision highp float;
+ varying vec3 norm,col; varying float mat;
+ void main(){
+ vec3 n=normalize(norm);
+ vec3 l=normalize(vec3(-.53,.82,.66)),fill=normalize(vec3(.81,.27,.35)),halfway=normalize(l+vec3(0.,0.,1.));
+ float d=dot(l,n),side=max(0.,dot(fill,n)),fres=pow(1.-clamp(n.z,0.,1.),3.);
+ vec3 light=vec3(.634,.656,.682)+vec3(.334,.31,.278)*max(-.35,d)+side*.116+n.y*.031;
+ float shine=max(0.,dot(n,halfway));
+ vec3 c=col*light;
+ if(mat<-.5){c=col;}
+ else if(mat>1.05 && mat<1.48){
+   vec3 e=reflect(vec3(0.,0.,-1.),n);
+   vec3 w=normalize(vec3(-.65,.71,.93));
+   float base=dot(w,n);
+   float wrap=smoothstep(-.72,1.,base);
+   float rim=pow(1.-max(0.,n.z),2.);
+   float sky=smoothstep(-.75,1.,n.y);
+   float back=pow(max(0.,dot(n,normalize(vec3(.9,.46,.15)))),4.);
+   vec3 light2=vec3(.58,.575,.57)+vec3(.31,.321,.333)*wrap+.087*sky+.085*back;
+   c=col*light2+vec3(.058,.048,.041)*max(0.,1.-base*base);
+   float g1=exp(-pow(abs(e.x+.63)/.148,2.1)-pow(abs(e.y-.36)/.374,3.1));
+   float g2=exp(-pow(abs(e.x-.76)/.17,2.45)-pow(abs(e.y-.31)/.288,2.7));
+   float g3=exp(-pow(abs(e.x+.07)/.54,2.)-pow(abs(e.y-.86)/.095,2.));
+   float spec=.183*g1+.087*g2+.121*g3+.033*pow(shine,8.);
+   c+=vec3(.86,.94,1.)*spec+rim*vec3(.028,.044,.058);
+   c-=max(c-vec3(.89),vec3(0.))*.45;
+ }
+ else if (mat>1.5){
+   vec3 r=reflect(vec3(0,0,-1),n);
+   float env=.49+.15*r.y+.21*smoothstep(-.62,-.21,r.y)+.37*exp(-pow(abs(r.y-.55)*6.,2.))+.38*exp(-pow(abs(r.x+.52)*7.,2.))-.26*exp(-pow(abs(r.x-.48)*6.,2.));
+   c=col*env+vec3(.23)*pow(shine,55.)+vec3(.07)*fres;
+ } else {
+   c+=mat*(.14*pow(shine,56.)+.054*pow(shine,12.)+.125*pow(max(0.,dot(n,normalize(vec3(.61,.5,.56)))),68.));
+   c-=max(c-vec3(.9),vec3(0))*.49;
+   c=mix(c,vec3(.77,.91,.96),fres*.16);
+ }
+ gl_FragColor=vec4(c,1.);}`;
+ function shader(type,src){let o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o}
+ program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,v));gl.attachShader(program,shader(gl.FRAGMENT_SHADER,f));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error('Shader link');
+ gl.useProgram(program);loc={};
+ for(let k of ['S','B','T'])loc[k]=gl.getUniformLocation(program,k);
+ for(let k of ['P','N','C','M']){loc[k]=gl.getAttribLocation(program,k);gl.enableVertexAttribArray(loc[k])}
+ gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.clearColor(0,0,0,0)
+}
+initGL();
+function resize(){
+ W=slot.clientWidth;H=slot.clientHeight;pixelRatio=gl?min(2.5,max(1.55,window.devicePixelRatio||1)):min(1,670/W);
+ canvas.width=Math.round(W*pixelRatio);canvas.height=Math.round(H*pixelRatio);svg.setAttribute('viewBox','0 0 '+W+' '+H);request()
+}
+const toView=p=>mv(cam,sub(p,viewCenter)),pr=p=>{let a=toView(p);return [a[0]*scale+W/2,H/2-a[1]*scale,a[2]]};
+function camera(look,width,height){
+ const a=state.yaw*rad,e=state.el*rad;
+ cam=[[cos(a),0,-sin(a)],[-sin(e)*sin(a),cos(e),-sin(e)*cos(a)],[cos(e)*sin(a),sin(e),cos(e)*cos(a)]];
+ viewCenter=look;scale=min(W/width,H/height)*state.zoom;
+}
+let scratch=[],ix=[],cycle=0,paint=M=>M;
+function grid(u,v,f,clr,mat=.25,flip=false,wrap=true,override=null){
+ const ofs=scratch.length/10;let pts=[];
+ for(let j=0;j<=v;j++)for(let i=0;i<=u;i++)pts.push(f(i/u,j/v));
+ const at=(i,j)=>pts[(u+1)*j+i];
+ for(let j=0;j<=v;j++)for(let i=0;i<=u;i++){
+  const p=at(i,j),a=at(i===0?(wrap?u-1:0):i-1,j),b=at(i===u?(wrap?1:u):i+1,j),dv=sub(at(i,min(j+1,v)),at(i,max(j-1,0)));
+  let n=unit(cross(dv,sub(b,a)));if(override)n=override(i/u,j/v,p,n);if(flip)n=mul(n,-1);
+  let c=typeof clr==='function'?clr(i/u,j/v,p):clr;
+  scratch.push(p[0],p[1],p[2],...n,c[0],c[1],c[2],c[3]??mat);
+  if(i<u&&j<v){let s=ofs+j*(u+1)+i;ix.push(s,s+u+1,s+1,s+1,s+u+1,s+u+2)}
+ }
+}
+function mesh(fn){
+ scratch=[];ix=[];fn();if(scratch.length/10>65534)throw Error('mesh vertex budget');
+ return {v:new Float32Array(scratch),i:new Uint16Array(ix)}
+}
+function put(M,fn,key){
+ let o=key?sceneCache.get(key):null;
+ if(!o){o=mesh(fn);if(key)sceneCache.set(key,o)}
+ o.last=frame;
+ passes.push({M,o,temp:!key})
+}
+function dispose(o){if(gl&&o.buf){gl.deleteBuffer(o.buf);gl.deleteBuffer(o.ind);o.buf=null}}
+function render(){
+ if(!gl){softwareDraw();for(let [k,o] of sceneCache)if(frame-o.last>3&&sceneCache.size>18)sceneCache.delete(k);return}
+ gl.viewport(0,0,canvas.width,canvas.height);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.uniform3f(loc.S,scale*2/W,scale*2/H,-1/170);
+ for(let {M,o,temp} of passes){
+  if(!o.i.length)continue;
+  const b=mm(cam,M.r),t=toView(M.t);
+  gl.uniformMatrix3fv(loc.B,false,tr(b).flat());gl.uniform3fv(loc.T,t);
+  const upload=!o.buf;if(upload){o.buf=gl.createBuffer();o.ind=gl.createBuffer()}
+  gl.bindBuffer(gl.ARRAY_BUFFER,o.buf);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,o.ind);
+  if(upload){gl.bufferData(gl.ARRAY_BUFFER,o.v,gl.STATIC_DRAW);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,o.i,gl.STATIC_DRAW)}
+  for(const [k,s,z]of [['P',3,0],['N',3,12],['C',3,24],['M',1,36]])gl.vertexAttribPointer(loc[k],s,gl.FLOAT,false,40,z);
+  gl.drawElements(gl.TRIANGLES,o.i.length,gl.UNSIGNED_SHORT,0);
+  if(temp)dispose(o)
+ }
+ for(let [k,o] of sceneCache)if(frame-o.last>3&&sceneCache.size>18){dispose(o);sceneCache.delete(k)}
+}
+// Independent orthographic, depth-buffered fallback for classrooms with GPU acceleration disabled.
+function softwareDraw(){
+ const width=canvas.width,height=canvas.height,pic=software.createImageData(width,height),d=pic.data,zbuf=new Float32Array(width*height).fill(-999),s=scale*pixelRatio;
+ for(let {M,o} of passes){
+ const V=o.v,b=mm(cam,M.r),t=toView(M.t),p=new Float32Array(V.length*.6);
+ for(let i=0,j=0;i<V.length;i+=10,j+=6){
+  let x=V[i],y=V[i+1],z=V[i+2],dx=x*b[0][0]+y*b[0][1]+z*b[0][2],dy=x*b[1][0]+y*b[1][1]+z*b[1][2];
+  p[j]=(dx+t[0])*s+width/2;p[j+1]=height/2-(dy+t[1])*s;p[j+2]=x*b[2][0]+y*b[2][1]+z*b[2][2]+t[2];
+  let n=mv(b,[V[i+3],V[i+4],V[i+5]]),k=V[i+9],l=k<0?1:.72+.33*max(-.32,dot(n,[-.42,.69,.61]))+.07*n[1],h=k<0?0:pow(max(0,dot(n,[-.25,.4,.88])),28)*min(.4,k*.24);
+  for(let c=0;c<3;c++)p[j+3+c]=(V[i+6+c]*l+h)*255
+ }
+ for(let i=0;i<o.i.length;i+=3){
+  let a=o.i[i]*6,b=o.i[i+1]*6,c=o.i[i+2]*6,ax=p[a],ay=p[a+1],bx=p[b],by=p[b+1],cx=p[c],cy=p[c+1],det=(by-cy)*(ax-cx)+(cx-bx)*(ay-cy);
+  if(abs(det)<1e-5)continue;
+  let x1=max(0,Math.ceil(min(ax,bx,cx))),x2=min(width-1,Math.floor(max(ax,bx,cx))),y1=max(0,Math.ceil(min(ay,by,cy))),y2=min(height-1,Math.floor(max(ay,by,cy)));
+  for(let y=y1;y<=y2;y++)for(let x=x1;x<=x2;x++){
+   let l=((by-cy)*(x-cx)+(cx-bx)*(y-cy))/det,m=((cy-ay)*(x-cx)+(ax-cx)*(y-cy))/det,n=1-l-m;
+   if(l<-.0001||m<-.0001||n<-.0001)continue;
+   let z=p[a+2]*l+p[b+2]*m+p[c+2]*n,j=y*width+x;if(z<=zbuf[j])continue;zbuf[j]=z;
+   for(let h=0;h<3;h++)d[4*j+h]=p[a+3+h]*l+p[b+3+h]*m+p[c+3+h]*n;d[4*j+3]=255
+  }
+ }}
+ software.putImageData(pic,0,0)
+}
+function basis(d){let e=unit(cross(d,abs(d[2])>.85?X:Z));return [e,unit(cross(e,d))]}
+function ring(a,x,z,r=1){return add(mul(x,r*cos(a)),mul(z,r*sin(a)))}
+function cyl(a,b,r1,r2,c,m=2,n=40,caps=true){
+ let d=sub(b,a),[x,z]=basis(d);
+ grid(n,1,(u,t)=>add(add(a,mul(d,t)),ring(u*TAU,x,z,lerp(r1,r2,t))),c,m);
+ if(caps)for(let j of [0,1])grid(n,1,(u,t)=>add(j?b:a,ring(u*TAU,x,z,lerp(j?r2:r1,.00001,t))),c,m,!j)
+}
+function lathe(a,b,r,c,m=2,n=60){cyl([0,a,0],[0,b,0],r,r,c,m,n)}
+function ball(p,r,c,m=.3,n=22){grid(n,12,(u,v)=>{let a=u*TAU,e=(v-.5)*(PI-.0002);return add(p,[r*cos(a)*cos(e),r*sin(e),r*sin(a)*cos(e)])},c,m)}
+function tube(f,r,c,m=.3,n=72,q=9){
+ let points=Array.from({length:n+1},(_,i)=>f(i/n)),bases=[],last;
+ for(let i=0;i<=n;i++){
+  let dir=unit(sub(points[min(i+1,n)],points[max(i-1,0)])),e=last?unit(sub(last,mul(dir,dot(dir,last)))):basis(dir)[0];
+  bases.push([e,unit(cross(e,dir))]);last=e
+ }
+ grid(q,n,(u,t)=>{let i=Math.round(n*t);return add(points[i],ring(u*TAU,...bases[i],typeof r==='function'?r(t):r))},c,m)
+}
+function box(p,d,c,m=1){
+ for(let k=0;k<3;k++)for(let s of [-1,1])grid(1,1,(u,t)=>{let a=[...p];a[k]+=d[k]*s/2;a[(k+1)%3]+=d[(k+1)%3]*(t-.5);a[(k+2)%3]+=d[(k+2)%3]*(u-.5);return a},c,m,s<0,false)
+}
+const metal=rgb(0xd6e1e5),teal=rgb(0x1d6069),deep=rgb(0x294756),amber=rgb(0xf99423),gold=rgb(0xffc25b),cobalt=rgb(0x366ac5),orange=rgb(0xf25d16),slate=rgb(0x435266);
+function arrow(a,b,w,c=cobalt){let p=sub(b,mul(unit(sub(b,a)),w*5));cyl(a,p,w,w,c,.1,20);cyl(p,b,w*2.9,.008,c,.1,26)}
+
+// Lower right posterior segment. Distal is -x, buccal is +z, occlusal is +y.
+// Adjacent surfaces share a true tangent profile with the magnified section.
+const mol={tag:'m',rx:5.6,rz:5.16,h:3.7,k:.0185,neck:.0179,n:3.16};
+const pre={tag:'p',rx:3.69,rz:4.13,h:3.75,k:.028,neck:.016,n:2.42};
+const art={tag:'a',rx:3.36,rz:4.21,h:3.76,k:.025,neck:.0159,n:2.65};
+const left=-4.2-mol.rx,right=4.2+pre.rx,margin=6.22;
+const cold=rgb(0x78d0c6),ivory=rgb(0xfff4dd),rose=rgb(0xec9b99),bright=rgb(0xfff9e8),berry=rgb(0xd83346),purple=rgb(0x8178bc);
+const G=(x,c,w)=>exp(-SQ((x-c)/w));
+function form(t,a){
+ const s=sin(a),c=cos(a),e=pow(pow(abs(c),t.n)+pow(abs(s),t.n),-1/t.n);
+ let u=c*e,v=s*e,m=t===mol,j=t===pre;
+ const cheek=soft((v-.25)/.75),tongue=soft((-v-.24)/.76);
+ let z=v,x=u,groove=0,ridge=0;
+ if(m){
+  // Two buccal developmental grooves, a smaller distal lobe and a more contracted lingual aspect.
+  groove=cheek*(G(u,.103,.071)+.78*G(u,-.546,.073))+tongue*G(u,.044,.065);
+  ridge=cheek*(.8*G(u,.454,.187)+.58*G(u,-.218,.166)+.44*G(u,-.707,.121))+tongue*(.67*G(u,.406,.177)+.52*G(u,-.363,.178));
+  z*=.99+.061*u-.053*u*u-.122*SQ(min(u,0))+.009*ridge-.0035*groove;
+  x*=1-.075*tongue-.06*cheek*soft(-u);
+ }else{
+  groove=cheek*(.59*G(u,.395,.124)+.54*G(u,-.435,.15))+(j?.38*G(u-.08,.36,.094):G(u,-.129,.087))*tongue;
+  ridge=cheek*G(u,j?.125:.08,.26)+.64*tongue*(j?G(u,.057,.19):G(u,.23,.21)+.8*G(u,-.365,.2));
+  x*=1-(j?.205:.091)*tongue;
+  z*=.973-.048*u+ridge*.024-.003*groove;
+ }
+ const h=t.h-(m?.935:1.055)*cheek-(j?.50:.36)*tongue+(m?.085:.075)*u*(cheek+tongue);
+ const top=lerp(t.k,m?.0109:.0104,cheek*.99+tongue*.74);
+ const low=lerp(t===mol?t.k:t.neck,m?.0135:.017,cheek*.98+tongue*.55);
+ return {x:x*t.rx,z:z*t.rz,h,top,low,groove,ridge,cheek,tongue}
+}
+function column(t,a){
+ const q=form(t,a),l=form(t,a-.0001),r=form(t,a+.0001);
+ for(let k of ['x','z','h','top','low'])q[k+'a']=(r[k]-l[k])*5000;
+ q.det=q.x*q.za-q.z*q.xa;return q
+}
+function basePoint(t,a){const q=form(t,a);return [q.x,0,q.z]}
+function wall(q,y){const f=1-(y<q.h?q.low:q.top)*SQ(y-q.h);return [q.x*f,y,q.z*f]}
+function wallN(q,y){
+ const v=y-q.h,k=v<0?q.low:q.top,ka=v<0?q.lowa:q.topa;
+ const w=(2*k*v*q.ha-ka*v*v)/(1-k*v*v);
+ return [(q.za+q.z*w)/q.det,2*k*v,(-q.xa-q.x*w)/q.det]
+}
+function normAt(t,a){let q=column(t,a);return wallN(q,q.h)}
+function tangent(q,u){
+ if(u[0]===0&&u[2]===0)return q.h;
+ let lo=-.9,hi=margin;
+ for(let i=0;i<27;i++){
+  let y=.5*(lo+hi);
+  if(dot(wallN(q,y),u)<0)lo=y;else hi=y
+ }
+ return .5*(lo+hi)
+}
+function level(t,a,u){return tangent(column(t,a),u)}
+function surface(t,a,y){return wall(form(t,a),y)}
+function onLine(t,a,u){let q=column(t,a);return wall(q,tangent(q,u))}
+function faceNormal(t,a,y){return unit(wallN(column(t,a),y))}
+// Each row describes a cusp, two slope widths and the direction of its triangular ridge.
+mol.tips=[[.462,.493,1.64,.385,.363,-.15],[-.216,.498,1.50,.345,.331,.045],[-.672,.266,1.17,.249,.263,-.38],[.434,-.575,1.89,.37,.334,.20],[-.362,-.548,1.74,.358,.317,-.1]];
+pre.tips=[[.114,.394,2.24,.536,.445,.13],[.008,-.548,.92,.434,.271,-.04]];
+art.tips=[[.041,.468,1.94,.535,.396,.065],[.212,-.505,1.47,.326,.33,.11],[-.364,-.442,1.05,.276,.289,-.18]];
+// Main and supplemental fissures follow different paths in the three occlusal tables.
+mol.pattern=[
+ [1,[[-.647,-.10],[-.517,-.058],[-.383,-.105],[-.203,-.056],[-.162,-.023],[-.069,-.035],[.011,.012],[.183,-.037],[.318,-.013],[.461,-.072],[.606,-.043]]],
+ [.96,[[.011,.012],[.056,.135],[.053,.234],[.098,.38],[.087,.544],[.116,.772]]],
+ [.93,[[.011,.012],[-.054,-.120],[.015,-.262],[.044,-.546],[.025,-.8]]],
+ [.87,[[-.383,-.105],[-.398,.063],[-.52,.156],[-.486,.243],[-.555,.393],[-.53,.69]]],
+ [.51,[[.464,-.072],[.591,-.245],[.672,-.329]]],
+ [.56,[[.46,-.072],[.568,.074],[.705,.172]]],
+ [.41,[[-.514,-.058],[-.637,.064],[-.718,.078]]],
+ [.49,[[-.385,-.105],[-.563,-.245],[-.605,-.382]]],
+ [.27,[[.07,.184],[.226,.236],[.289,.344]]],
+ [.28,[[-.17,-.034],[-.147,-.23],[-.239,-.364]]]
+];
+pre.pattern=[[.88,[[-.57,-.16],[-.422,-.202],[-.355,-.147],[-.201,-.121]]],[1,[[.224,-.13],[.385,-.164],[.503,-.117],[.568,-.16]]],[.74,[[.41,-.149],[.462,-.316],[.592,-.477],[.60,-.60]]],[.43,[[-.405,-.177],[-.547,.027],[-.65,.11]]],[.45,[[.412,-.141],[.54,.06],[.672,.136]]]];
+art.pattern=[[.99,[[-.594,-.039],[-.463,-.113],[-.25,-.056],[-.116,-.094],[.017,-.039],[.148,-.087],[.447,-.105],[.552,-.016]]],[.95,[[-.116,-.094],[-.15,-.243],[-.099,-.35],[-.131,-.64]]],[.53,[[.447,-.105],[.544,-.272],[.575,-.35]]],[.51,[[-.459,-.107],[-.49,.067],[-.602,.20]]],[.51,[[.446,-.10],[.501,.038],[.575,.158]]]];
+for(let t of [mol,pre,art]){
+ t.channels=[];
+ for(let [w,path]of t.pattern)for(let i=1;i<path.length;i++){
+  let [x,z]=path[i-1],[x1,z1]=path[i],dx=x1-x,dz=z1-z;
+  t.channels.push({x,z,dx,dz,len:1/(dx*dx+dz*dz),w,i,n:path.length-1})
+ }
+}
+function capDetails(t,x,z){
+ let ridge=0,h=0,fissure=0,fossa=0,j=t===pre,m=t===mol;
+ for(let [a,b,w,dx,dz,sk]of t.tips){
+  let d=x-a-sk*(z-b),e=z-b;
+  let distance=SQ(d/dx)+SQ(e/dz);
+  h+=w*exp(-1.04*(pow(.088+distance,.719)-.175));
+  ridge+=w*.132*G(d,0,dx*.34)*G(z,b*.62,.258);
+ }
+ for(let g of t.channels){
+  let X=x-g.x,Z=z-g.z,v=clamp((X*g.dx+Z*g.dz)*g.len,0,1),d=SQ(X-g.dx*v)+SQ(Z-g.dz*v);
+  if(d>.032)continue;
+  let strength=g.w*(.48+.52*soft(min(g.i-1+v,g.n-g.i+1-v)*2.35));
+  fissure=max(fissure,strength*(.63*exp(-d*2130)+.37*exp(-d*211)))
+ }
+ let morph=m?.695:j?.658:.674;
+ h+=.56*G(abs(x)+.31*SQ(z),morph,.137)*G(z,-.025,.34);
+ if(j)h+=.57*gauss((x-.011)/.195,(z+.033)/.402);
+ if(m)fossa=.49*gauss((x+.02)/.194,z/.14)+.44*gauss((x-.486)/.095,(z+.065)/.103)+.39*gauss((x+.445)/.123,(z+.089)/.103);
+ else fossa=.44*gauss((x-.425)/.135,(z+.13)/.131)+.52*gauss((x+.406)/.151,(z+.14)/.147);
+ const dent=(j?.223:.17)*fissure+.334*fossa;
+ let elevation=(m?6.34:j?6.61:6.46)+(m?.89:.9)*h+ridge-dent-.35*pow(abs(x),6)-(j?.46*soft(-z):0);
+ return {y:elevation,dark:fissure*.382+fossa*.26,shade:h+ridge}
+}
+function capPoint(t,q,v){
+ const edge=wall(q,margin),a=.48*v+.52*v*v;
+ const x=edge[0]*(1-a),z=edge[2]*(1-a)-(t===pre?.31:.095)*sin(v*PI);
+ let field=capDetails(t,x/t.rx,z/t.rz),k=2*q.top*(margin-q.h);
+ const ramp=.48*(1-q.top*SQ(margin-q.h))/k;
+ const shoulder=margin+(ramp*v)/(1+1.65*v)+(.123*q.ridge-.24*q.groove)*soft(v/.205);
+ const y=lerp(shoulder,field.y,soft(v/.361)),p=[x,y,z];
+ p.s=field.shade;p.dark=field.dark*soft(v/.31);return p
+}
+const enamelTint=rgb(0xfff9ed),neckTint=rgb(0xf5d69d),grooveTint=rgb(0xad7340);
+const TSEG=176;
+function occlusal(t){
+ const cols=Array.from({length:TSEG+1},(_,i)=>column(t,TAU*i/TSEG));
+ grid(TSEG,61,(u,v)=>capPoint(t,cols[Math.round(u*TSEG)],v),(u,v,p)=>{
+  let q=cols[Math.round(u*TSEG)],s=soft(v/.36);
+  let c=blend(t===art?bright:ivory,enamelTint,clamp(p.s*.51,0,1)*s);
+  c=blend(c,grooveTint,clamp(p.dark,0,.68));
+  return mul(c,(1-.062*q.groove*(1-s))*(1+s*(.034*p.s-.059)-p.dark*.135))
+ },1.24,false,true,(u,v,p,n)=>v===0?unit(wallN(cols[Math.round(u*TSEG)],margin)):n)
+}
+function crown(M,t,options={}){
+ const {line=true,shade=true,dashes=false,progress=1}=options,u=options.axis||M.r[1],base=t===art?bright:ivory;
+ const key=t.tag+':'+(shade?u.map(x=>x.toFixed(5)).join('/'):'plain');
+ put(M,()=>{
+  let cols=Array.from({length:TSEG+1},(_,i)=>{let q=column(t,TAU*i/TSEG);q.line=shade?tangent(q,u):q.h;return q});
+  const Q=v=>cols[Math.round(v*TSEG)];
+  for(let part=0;part<2;part++){
+   grid(TSEG,14,(v,j)=>{let q=Q(v);return wall(q,part?lerp(q.line,margin,j):lerp(t===art?.33:-1.35,q.line,j))},
+   (v,j,p)=>{
+    let y=p[1],q=Q(v),s=soft((y+.35)/4.55);
+    let c=shade&&!part?blend(rgb(0x239e9c),cold,.1+.9*j):blend(neckTint,base,s);
+    const occlusion=soft((y+.51-.4*pow(cos(TAU*v),4))/1.83);
+    let crease=soft((y-2.31)/2.15)*(1-.34*soft((y-5)/1.22))*.093*q.groove;
+    return mul(c,(.715+.285*occlusion)*(1-crease))
+   },1.16,false,true,(v,j,p,n)=>unit(wallN(Q(v),p[1])))
+  }
+ },'walls'+key);
+ put(M,()=>occlusal(t),'top'+t.tag);
+ if(dashes)put(M,()=>{
+    for(let i=0;i<51;i++)tube(s=>onLine(t,(i+s*.56)*TAU/51,U),.049,slate,-1,4,7)
+ },'dashes'+t.tag);
+ if(line&&progress>.0001)put(M,()=>{
+    tube(s=>onLine(t,1.23+s*TAU*progress,u),t===mol?.083:.078,orange,-1,Math.ceil(progress*167)+3,10)
+ },progress===1?'orange'+t.tag+u.map(x=>x.toFixed(5)).join('/'):undefined)
+}
+function outline(x,z,n,t){
+ let a=TAU*t,c=cos(a),s=sin(a),f=pow(pow(abs(c),n)+pow(abs(s),n),-1/n);
+ return [x*c*f,0,z*s*f]
+}
+function slab(rx,rz,n,ya,yb,b,c,m=.3){
+ const ring=(u,t,y)=>{let p=outline(rx-t,rz-t,n,u);p[1]=y;return p};
+ grid(100,8,(u,v)=>{
+  let k=abs(v-.5)*2,ang=PI*.5*(k-.0);
+  return ring(u,b*(1-cos(ang)),v<=.5?ya+b*(1-sin(ang)):yb-b*(1-sin(ang)))
+ },c,m);
+ for(let j of [0,1])grid(100,1,(u,v)=>{let p=mul(outline(rx-b,rz-b,n,u),1-v*.99999);p[1]=j?yb:ya;return p},c,m,!j)
+}
+function ridge(x,z,pair){
+ let crest=-.33-.81*SQ(z/6.24)-(pair?.22*G(x,.2,3.8):0),dark=0,swell=0;
+ for(let [center,t]of (pair?[[left,mol],[right,pre]]:[[0,mol]])){
+   let a=atan2(z/t.rz,(x-center)/t.rx),q=form(t,a),b=wall(q,.21);
+   let d=Math.hypot(x-center,z)-Math.hypot(b[0],b[2]),prox=pow(cos(a),4);
+   let valley=.54*prox+.09*sin(a*3+.15);
+   let s=(.877+valley)*G(d,.33,1.04)+.227*G(d,.192,.278)-.27*G(d,-.065,.113);
+   swell+=s+.182*G(d,1.64,1.6)*q.ridge;
+   dark+=.31*G(d,.02,.25)+.055*G(d,.55,.52);
+ }
+ return [crest+swell,1-dark]
+}
+function plaster(pair){
+ let rx=pair?17.16:7.96,rz=pair?7.37:7.06,n=pair?3.59:2.5;
+ slab(rx,rz,n,-3.62,-2.07,.175,rgb(0xece5d9));
+ slab(rx+.095,rz+.095,n,-3.79,-3.53,.08,metal,2);
+ slab(rx+.20,rz+.20,n,-4.4,-3.73,.16,teal);
+ slab(rx-.14,rz-.14,n,-4.56,-4.33,.1,deep);
+ grid(pair?232:164,115,(u,v)=>{
+   let X=(u*2-1)*.999999,Z=(1-v*2),x=X*(rx-.081),z=Z*(rz-.081)*pow(1-pow(abs(X),n),1/n);
+   let r=pow(pow(abs(X),n)+pow(abs(z/(rz-.081)),n),1/n),d=(1-r)*(rz+abs(X)*1.3);
+   let [y,shade]=ridge(x,z,pair),f=soft(sqrt(max(d,0))*.93);
+   let p=[x,lerp(-2.28,y-.36*soft((2-d)/2),f),z];p.sh=shade;p.f=f;return p
+ },(u,v,p)=>mul(blend(rgb(0xbf6270),rose,.18+.76*p.f),p.sh),.69,true,false)
+}
+function base(M,pair){put(M,()=>plaster(pair),'plaster'+pair)}
+function shaft(x,y,z,ymax,s=.195,marking=false){
+ let col=marking?rgb(0x3d4b50):metal;
+ cyl([x,y,z],[x,ymax-.67,z],s,s,col,marking?.4:2);
+ cyl([x,ymax-1.6,z],[x,ymax-.87,z],s*1.09,s*2,metal);
+ cyl([x,ymax-1.02,z],[x,ymax+.81,z],s*2.16,s*2.16,deep,.45);
+ for(let j=0;j<3;j++)cyl([x,ymax-.88+j*.19,z],[x,ymax-.82+j*.19,z],s*2.3,s*2.3,gold);
+ cyl([x,ymax+.77,z],[x,ymax+1.06,z],s*2.17,s*1.63,metal)
+}
+function contact(M,a){
+ const u=M.r[1],y=level(mol,a,u),p=turn(M,surface(mol,a,y)),n=mv(M.r,faceNormal(mol,a,y)),s=add(p,mul(n,.21));
+ return {p,s,n}
+}
+function surveyor(p){
+ const [x,,z]=p;
+ put(idT,()=>{
+  box([-4,-10.1,0],[49,1.95,23],deep,.6);
+  box([-4,-9.11,0],[48.3,.36,22.45],rgb(0x86a2a7));
+  for(let [a,b,r,col,m]of [[-9,-8.05,7,deep,.4],[-8.05,-7.8,6.6,metal,2],[-7.8,-5.7,2.56,teal,.4]])lathe(a,b,r,col,m);
+  ball([0,-5.2,0],1.99,metal,2);
+  for(let [a,b,r,c,m]of [[-9,-7.45,3.5,teal,.4],[-7.45,18.4,1.095,metal,2],[12.3,16.79,1.78,teal,.4],[17.6,18.95,1.28,slate,.4]])cyl([-24,a,-5],[-24,b,-5],r,r,c,m);
+  cyl([-24,14.65,-5],[x,14.65,z],1.13,1.13,teal,.52);
+  cyl([x,13.02,z],[x,16.17,z],1.43,1.43,deep,.5);
+  cyl([x,11.42,z],[x,18.4,z],.47,.47,metal);
+  cyl([x,18.33,z],[x,18.97,z],.86,.86,teal,.4);
+  cyl([x,12.03,z],[x,12.34,z],.63,.63,amber,.23)
+ },'stand'+p.join(','))
+}
+
+let state={},busy=false,playing=null,marks=[],extra='',ink='#255464',blueInk='#2559aa',redInk='#b12d3b',aInk='#aa4813',gInk='#006b6e';
+const at=(M,x,y=0,z=0)=>join(M,tf(I,[x,y,z]));
+function note(p,txt,fx,fy,col=ink,optional=false){
+ if(!state.labels||optional&&(W<490||H<295))return;
+ let [x,y]=pr(p);if(x<-4||x>W+4||y<-4||y>H+4)return;
+ marks.push({x,y,txt,fx,fy,col})
+}
+function overlay(){
+ const small=W<540||H<310,fs=small?12:W>980?17:15,h=fs+13,pad=small?7:10;
+ let occupied=[],lines='',labels='';
+ for(let m of marks){
+  let {x,y,txt,fx,fy,col}=m;
+  const w=Array.from(txt).reduce((s,t)=>s+(/[\x00-\x7f]/.test(t)?.54:1)*fs,0)+2*pad+2;
+  let left=clamp(fx*W-w/2,4,W-w-4),top=clamp(fy*H-h/2,4,H-h-39);
+  if(top+h>H-(W<590?88:170)&&left+w>W-(small?43:67))left=W-w-(small?43:67);
+  for(let j=0;j<8;j++){
+   let r=occupied.find(a=>a.l<left+w+3&&a.l+a.w+3>left&&abs(a.t-top)<h+3);
+   if(!r)break;
+   top=clamp(r.t+(top<H*.44?1:-1)*(h+5),5,H-h-35)
+  }
+  occupied.push({l:left,t:top,w});
+  let ax=clamp(x,left+9,left+w-9),ay=clamp(y,top+4,top+h-4);
+  lines+='<path d="M'+x+' '+y+' L'+ax+' '+ay+'" stroke="#ffffff" stroke-width="3" opacity=".75"/><path d="M'+x+' '+y+' L'+ax+' '+ay+'" stroke="'+col+'" stroke-width="1.3"/><circle cx="'+x+'" cy="'+y+'" r="4" fill="'+col+'" stroke="white" stroke-width="1.7"/>';
+  labels+='<g transform="translate('+left+' '+top+')"><rect y="1.6" width="'+w+'" height="'+h+'" rx="8" fill="#1d4559" opacity=".07"/><rect width="'+w+'" height="'+h+'" rx="8" fill="#ffffff" fill-opacity=".97" stroke="#cedfe2"/><text x="'+w/2+'" y="'+(h/2+fs*.35)+'" text-anchor="middle" fill="'+col+'" font-size="'+fs+'" font-weight="600">'+txt+'</text></g>'
+ }
+ svg.innerHTML=extra+lines+labels
+}
+function svgStroke(points,color,dashed=true,w=1.6){
+ const d='M'+points.map(p=>pr(p).slice(0,2).join(' ')).join(' L');
+ extra+='<path d="'+d+'" stroke="'+color+'" stroke-width="'+w+'" fill="none" '+(dashed?'stroke-dasharray="5 5"':'')+'/>'
+}
+function status(s,color){let t=$('status');if(t.textContent!==s)t.textContent=s;t.style.color=color||ink}
+function tripodPoint(t,x,a){
+ const q=column(t,a);
+ let u=0,v=.56,p;
+ for(let i=0;i<25;i++){
+  const j=(u+v)/2;p=capPoint(t,q,j);
+  if(p[1]<6.46)u=j;else v=j
+ }
+ return add(p,[x,0,0])
+}
+const tri=[tripodPoint(mol,left,2.13),tripodPoint(mol,left,-.91),tripodPoint(pre,right,1.08)];
+function surveyScene(){
+ let wide=state.mode===1,three=state.mode===2;
+ let M=cast(state.p,state.b);
+ if(wide)M.t=sub([0,-4.55,0],mv(M.r,[0,-4.55,0]));
+ let L=at(M,left),R=at(M,right),f=state.fraction;
+ camera(wide?[-3.2,3.4,0]:[0,three?2.2:3.4,0],wide?60:42,wide?42:25.7);
+ base(M,true);
+ crown(L,mol,{line:!three,shade:!three,progress:f});crown(R,pre,{line:!three,shade:!three});
+ if(three){
+  let pts=tri.map(p=>turn(M,p)),heights=pts.map(p=>p[1]);
+  put(M,()=>{for(let p of tri){
+   ball(p,.31,berry,-1);
+   for(let e of [X,Z])cyl(sub(p,mul(e,.73)),add(p,mul(e,.73)),.09,.09,berry,-1,10)
+  }},'tripod');
+  svgStroke([...pts,pts[0]],'#b43845');
+  const eq=pts.map(([x,y,z])=>[x,6.46,z]);
+  if(abs(state.p)+abs(state.b)>0){svgStroke([...eq,eq[0]],'#2770c7');pts.forEach((p,i)=>svgStroke([p,eq[i]],'#2770c7',false))}
+  pts.forEach((p,i)=>note(p,'ABC'[i]+'  '+(abs(p[1]-6.46)<.005?'等高':((p[1]>6.46?'+':'')+(p[1]-6.46).toFixed(2)+' mm')),[.16,.34,.82][i],[.65,.1,.22][i],redInk));
+  status((max(...heights)-min(...heights)<.01?'三点等高，回到记录的倾斜度':'三点最大高差  '+(max(...heights)-min(...heights)).toFixed(2)+' mm'),state.p||state.b?redInk:gInk);
+  return
+ }
+ const {p,s,n}=contact(L,1.23+TAU*f);
+ let [x,y,z]=s,head=wide?11.78:11.92;
+ put(idT,()=>{
+  shaft(x,y-2.41,z,head,.21,true);ball(p,.245,gold,-1);
+ });
+ if(wide){
+  surveyor(s);
+  note([-24,7,-5],'垂直杆',.105,.25);
+  note([(-24+x)*.5,14.65,(-5+z)*.5],'水平臂',.35,.07);
+  note([x,9,z],'碳标记杆',.72,.18,aInk);
+  note(turn(M,[12,-4,6]),'可倾斜观测台',.82,.69);
+  note([0,-10,11.45],'底座',.26,.86,ink,true)
+ }else{
+  put(idT,()=>{arrow([1,12,1],[1,3.1,1],.207)},'blueArrow');
+  note([x,8.7,z],'碳标记杆',.20,.105);
+  if(dot(cam[2],n)>-.06)note(p,'相切点',.105,.72,aInk);
+  note([1,9.5,1],'就位方向',.695,.109,blueInk);
+  note(turn(R,onLine(pre,1.3,R.r[1])),'导线',.86,.32,aInk);
+  note(turn(R,surface(pre,1.82,1.6)),'倒凹区',.71,.78,gInk,true)
+ }
+ status(f<.999?'沿牙面描记  '+Math.round(f*100)+'%'+(dot(cam[2],n)<0?'  ·  接触点在背面':''):(wide?'观测台可倾斜，工具始终平行于垂直杆':'后方为磨牙  ·  中间为缺隙  ·  前方为前磨牙'))
+}
+function lineScene(){
+ let m=cast(state.p,state.b),M=state.lock?idT:m,u=m.r[1];
+ camera([0,2.31,0],23.5,18.6);
+ base(M,false);crown(M,mol,{dashes:state.contour,axis:u});
+ let dirUp=mv(M.r,u),origin=turn(M,[-7.32,4.35,0]),aa=add(origin,mul(dirUp,3.15)),bb=sub(origin,mul(dirUp,3.15));
+ put(idT,()=>arrow(aa,bb,.142));
+ note(blend(aa,bb,.27),'就位方向',pr(origin)[0]>W/2?.86:.14,.095,blueInk);
+ let p=turn(M,[7.55,4.9,0]);
+ put(M,()=>{
+  for(let i=0;i<7;i++)cyl([6.96,.63+i*.79,0],[6.96,1+i*.79,0],.052,.052,slate,.25,9);
+  arrow([6.96,4.82,0],[8.29,4.82,0],.095,slate)
+ },'gap');
+ const toward=mv(M.r,X)[0]*cam[0][0]+mv(M.r,X)[1]*cam[0][1]+mv(M.r,X)[2]*cam[0][2];
+ let dir=toward>=0?1:-1;
+ note(p,'缺隙侧',.5+.368*dir,.102,ink);
+ const face=dot(cam[2],mv(M.r,Z))<0?-1:1;
+ let l=turn(M,onLine(mol,face*(PI-.59),u)),r=turn(M,onLine(mol,face*.59,u));
+ note(l,'远缺隙侧',.50-.38*dir,.416,aInk);
+ if(!(state.p===0&&state.b===0)){
+ note(r,'近缺隙侧',.50+.363*dir,.41,aInk);
+ let a=state.p>1?.82:state.p<-1?2.35:PI/2;
+ a*=face;
+ if(state.contour&&abs(state.el)<60)note(turn(M,onLine(mol,a,U)),'外形高点线',.5+(abs(a)>1.7?-.318:.273)*dir,.746,ink,true)
+ }else note(r,'两线重合',.5+dir*.33,.44,aInk);
+ const A=state.p>0?.73:state.p<0?2.45:1.54;
+ if(abs(state.el)<57)note(turn(M,surface(mol,A*face,level(mol,A*face,u)*.48)),'倒凹区',.50+(A>1.7?-.09:.05)*dir,.805,gInk,abs(state.el)>61);
+ status(state.p===0&&state.b===0?'牙长轴与观测方向平行':state.b&&!state.p?(state.b>0?'颊侧':'舌侧')+'的导线向咬合面移动':(state.p<0?'远缺隙侧':'近缺隙侧')+'的导线升高，倒凹区扩大')
+}
+function gaugeData(){
+ let d=state.depth,k=mol.rx*mol.k,drop=sqrt(d/k);
+ return {d,k,drop,y:mol.h-drop,theta:atan2(2*k*drop,1)/rad}
+}
+function gaugeScene(){
+ if(state.clasp){claspScene();return}
+ let {d,y}=gaugeData(),r=.178,x=mol.rx+r;
+ camera([1.25,2.54,0],22,17.1);
+ base(idT,false);crown(idT,mol);
+ put(idT,()=>{
+  shaft(x,y-.145,0,8.42,r);
+  cyl([x,y-.151,0],[x,y,0],r+d-.04,r+d,gold,.6,64);
+  cyl([x,y-.038,0],[x,y+.012,0],r+d,r+d,amber,-1,60);
+  ball([mol.rx,mol.h,0],.101,orange,-1);ball([mol.rx-d,y,0],.092,gold,-1)
+ },'gauge'+d);
+ note([x,7.8,0],'测量尺侧杆',.83,.105);
+ note([mol.rx,mol.h,0],'侧杆接触导线',.851,.35,aInk);
+ note([mol.rx-d,y,0],'圆盘接触牙面',.802,.686,'#8b5104');
+ note(surface(mol,2.13,1.63),'倒凹区',.138,.727,gInk,true);
+ status('水平倒凹深度  '+d.toFixed(2)+' mm',gInk)
+}
+// The rigid extension has a vertical outer border or a beveled gingival edge.
+// Test the closest point on the plate throughout insertion, in the jaw frame.
+const lowerEdge=2.10,capEdge=5.18,joinEdge=3.74,outside=4.05,trim=.66,gapSide=4.20;
+const edgeAt=(h,cut)=>outside-cut*clamp((joinEdge-h)/(joinEdge-lowerEdge),0,1);
+const adjTooth=s=>s<0?mol:pre;
+function closest(L,p,side,cut=0){
+ const t=adjTooth(side),dy=L*cos(rad*p),dx=L*sin(rad*p),K=t.k*t.rx,slope=cut/(joinEdge-lowerEdge);
+ let h=clamp(t.h-dy+slope/(2*K),lowerEdge,cut?joinEdge:capEdge);
+ let y=h+dy,wallX=gapSide+K*SQ(max(0,min(y,margin)-t.h));
+ let dist=wallX-edgeAt(h,cut)+side*dx;
+ return {y,h,x:side*edgeAt(h,cut)-dx,wallX:side*wallX,d:y>=margin?max(.001,dist):dist}
+}
+const clearance=(L,p,side,cut=0)=>closest(L,p,side,cut).d;
+function sweep(p,relieve,change=p<0?1:-1){
+ let stop=0,side=0,cuts=[0,0],narrow=Infinity;
+ for(let s of [-1,1]){
+  const t=adjTooth(s),idx=s<0?0:1,K=t.k*t.rx,a=cos(p*rad),b=-s*sin(p*rad);
+  let c=cuts[idx]=relieve&&change===s?trim:0;
+  let atMin=b<=0?0:max(0,((t.h-(c?joinEdge:lowerEdge))+b/(2*K*a))/a);
+  let z=clearance(atMin,p,s,c);
+  narrow=min(narrow,z);
+  if(z<-.0000001){
+   let lo=atMin,hi=(margin-lowerEdge)/a;
+   for(let i=0;i<32;i++){
+    let m=(lo+hi)/2;
+    if(clearance(m,p,s,c)<0)lo=m;else hi=m
+   }
+   if(hi>stop){stop=hi;side=s}
+  }
+ }
+ return {stop,side,cuts,narrow}
+}
+const reference=sweep(10,false),benchmark=reference.stop*cos(10*rad);
+const exam=()=>sweep(state.p,state.relief,state.cutSide);
+const referenceLift=()=>benchmark/cos(state.p*rad);
+const inCompare=()=>!state.manual&&abs(state.lift-referenceLift())<.006;
+const insDir=p=>p>0?'由后向前':p<0?'由前向后':'垂直向下';
+const plateCol=rgb(0x7161b3),cutCol=rgb(0x079c8f);
+function guide(side,cut){
+ const color=cut?cutCol:plateCol;
+ // Wrap the visible plate around the artificial crown. The greatest extension is at z=0.
+ function border(u,v,face){
+  let z=3.94*(u-.5),h=lerp(lowerEdge,capEdge,v);
+  let a=edgeAt(h,cut),width=lerp(.42,.77,soft((h-lowerEdge)/1.05));
+  let x=a-.33*SQ(z/1.97)-(face?0:width);
+  return [side*x,h,z]
+ }
+ const paint=(u,v,p)=>cut&&p[1]<=joinEdge?rgb(0x25ba9a):color;
+ const h0=(joinEdge-lowerEdge)/(capEdge-lowerEdge);
+ for(let [a,b]of [[0,h0],[h0,1]]){
+  for(let f of [0,1])grid(26,7,(u,v)=>border(u,lerp(a,b,v),f),paint,.74,(side===1)!==!!f,false);
+  for(let s of [0,1])grid(1,6,(u,v)=>border(s,lerp(a,b,v),u),paint,.85,(side===1)===!!s,false);
+ }
+ for(let v of [0,1])grid(26,1,(u,f)=>border(u,v,f),color,.86,(side===1)===!!v,false);
+ for(let j of [0,1]){
+  tube(k=>border(k,j,1),.048,color,.78,30);
+  tube(k=>border(j,k,1),.043,color,.78,26);
+ }
+ for(let s of [-1,1]){
+   let a=[side*2.26,1.09,s*1.32],b=[side*(outside-.51-cut*.86),2.17,s*1.32];
+   tube(q=>blend(a,b,q),.23,color,.63,6)
+ }
+}
+function prosthesis(T,cuts){
+ put(T,()=>{
+  for(let j of [-1,1])guide(j,cuts[j<0?0:1]);
+  slab(3.42,4.58,2.5,-.92,1.15,.43,rgb(0xe9a099),.63);
+  slab(3.24,4.09,2.64,1.06,1.32,.13,rgb(0xbf777d),.49);
+ },'art'+cuts.join('/'));
+ crown(T,art,{line:false,shade:false})
+}
+function markerAt(p,c){
+ const q=pr(p),r=W<504?9:12;
+ extra+='<g transform="translate('+q[0]+' '+q[1]+')"><circle r="'+r+'" stroke="white" stroke-width="5" fill="none"/><circle r="'+r+'" stroke="'+c+'" stroke-width="2.8" fill="'+c+'" fill-opacity=".09"/><circle r="3.5" fill="'+c+'" stroke="white" stroke-width="1.2"/></g>'
+}
+function pathScene(){
+ if(state.film){filmScene();return}
+ const {stop,side,cuts}=exam(),held=stop>0&&state.lift<=stop+.005,p=state.p,paired=!state.manual;
+ const m=cast(p),M=state.fixed?idT:m,dir=mv(M.r,m.r[1]),L=max(state.lift,stop),ref=inCompare(),seated=L<.005;
+ let T=join(M,tf(I,mul(m.r[1],L)));
+ camera([-.68,5.82,0],paired?39:40,paired?28.0:28.2);
+ base(M,true);
+ for(let [x,t]of [[left,mol],[right,pre]]){
+  let R=at(M,x);crown(R,t,{line:false,shade:false});
+  put(R,()=>tube(s=>onLine(t,s*TAU,m.r[1]),.068,orange,-1,142),'path'+p+t.tag)
+ }
+ prosthesis(T,cuts);
+ let a=turn(M,[6.85,8.61,1.32]),b=add(a,mul(dir,9.76));
+ put(idT,()=>arrow(b,a,.224));
+ if(paired&&state.caseId===2&&state.labels){
+  const old=add(a,mul(mv(M.r,cast(10).r[1]),9.76));
+  svgStroke([old,a],'#b35551',true,2.3);
+  note(old,'原斜向',.535,.086,redInk,true)
+ }
+ note(blend(a,b,.52),insDir(p)+' '+abs(p)+'°',W<530?.83:.793,W<530?.15:.145,blueInk);
+ let s=side||(state.relief?state.cutSide:p<0?1:-1),cut=cuts[s<0?0:1];
+ let tip=turn(T,[s*edgeAt(lowerEdge,cut),lowerEdge,0]),shoulder=turn(T,[s*outside,joinEdge,.36]);
+ if(cut&&state.labels){
+  let original=[turn(T,[s*outside,joinEdge,0]),turn(T,[s*outside,lowerEdge,0]),tip];
+  svgStroke(original,'#c4453c',true,2.3)
+ }
+ let leftEdge=pr(tip)[0]<pr(T.t)[0];
+ let tagX=leftEdge?(W<520?.211:.227):(W<520?.69:.777);
+ if(held||ref){
+  markerAt(tip,held?'#d32e42':'#028574');
+  note(tip,held?'刚性片碰到基牙':cut?'下缘已内收':'已避开基牙',tagX,.219,held?redInk:gInk);
+ }else{
+  note(shoulder,cut?'内收侧刚性片':'刚性片',tagX,.175,cut?gInk:'#534090')
+ }
+ const post=turn(M,[-12.6,-1.39,5.56]),ant=turn(M,[11.8,-1.42,5.56]),k=pr(ant)[0]>pr(post)[0]?1:-1;
+ note(post,'后方',.5-k*.402,.788,ink,true);note(ant,'前方',.5+k*.362,.788,ink,true);
+ status(held?'受阻  ·  距终位 '+stop.toFixed(2)+' mm':seated?'刚性片通过，义齿已就位':ref?(cut?'同一高度  ·  斜向不变，下缘内收':'同一高度  ·  外形不变，改为垂直戴入'):(state.fixed?'固定下颌  ·  '+insDir(p):'固定观测方向  ·  '+pitchText(p)),held?redInk:seated||ref?gInk:ink)
+}
+function draw(){
+ if(!W||!H)return;
+ frame++;passes=[];marks=[];extra='';
+ [surveyScene,lineScene,gaugeScene,pathScene][state.tab]();
+ render();overlay();
+ const wide=state.tab===0&&state.mode===1,single=state.tab===1||state.tab===2;
+ const ground=$('ground'),[x,y]=pr([wide?-4:0,wide?-11.3:-4.65,0]),radius=single?8:wide?26:18;
+ let rx=(.5+.5*abs(cos(state.yaw*rad)))*radius*scale;
+ ground.style.cssText='width:'+rx*2.26+'px;height:'+(2+7*abs(sin(state.el*rad)))*scale+'px;left:'+x+'px;top:'+(y+.55*scale)+'px;opacity:'+clamp(.42-state.el/138,0,.44);
+}
+function request(){if(!busy){busy=true;requestAnimationFrame(()=>{busy=false;draw()})}}
+
+// Local geometrical envelope of a flexible clasp tip, not a force model.
+function tipData(){
+ const {d,drop}=gaugeData(),f=state.phase/100;
+ let y=mol.h+drop*(1-2*f),delta=4*f*(1-f)*d;
+ return {d,drop,f,y,delta}
+}
+function claspScene(){
+ const {drop,d,f,y,delta}=tipData();
+ camera([.34,2.76,0],22.7,18.2);
+ base(idT,false);crown(idT,mol);
+ const target=surface(mol,0,mol.h-drop),end=surface(mol,0,y);
+ function arc(t){
+  const a=t*2.46,R=.172+.19*t,neutral=mol.h-drop+(drop+1.3)*soft(t/.84),now=neutral+y-mol.h+drop;
+  let q=form(mol,a),h=max(1-(neutral<q.h?q.low:q.top)*SQ(neutral-q.h),1-(now<q.h?q.low:q.top)*SQ(now-q.h)),p=mul(basePoint(mol,a),h);
+  p[1]=now;
+  let normal=unit(normAt(mol,a)),lift=.15*soft((t-.64)/.36);
+  return add(p,mul(normal,R+lift))
+ }
+ put(idT,()=>{
+  tube(arc,t=>.172+.19*t,rgb(0xedad39),.9,86,14);
+  let a=arc(1);ball(a,.367,rgb(0xe8aa3e));ball(arc(0),.182,gold,.8);ball(target,.11,rgb(0x2162bf),-1);
+  let b=arc(0);cyl(a,add(a,[0,1.11,0]),.348,.35,metal);cyl(add(a,[0,1.1,0]),add(a,[0,1.1,-1.7]),.35,.35,metal);
+ });
+ let tip=arc(0);
+ note(tip,f<.96?'弹性臂尖':'臂尖已进入倒凹',.819,.295,'#85520a');
+ if(f<.96)note(target,'选定的固位点',.80,.707,blueInk);
+ 
+ note(onLine(mol,2.88,U),'导线',.124,.33,aInk);
+ note(surface(mol,2.33,1.53),'倒凹区',.154,.718,gInk,true);
+ status(f>=.997?'臂尖回弹，进入选定的倒凹':f<.002?'刚接触牙面':abs(f-.5)<.016?'经过最大突度，向外偏移最大':f<.5?'向外弹性变形，接近导线':'越过导线后，臂尖逐渐回弹',gInk)
+}
+function claspDiagram(){
+ const {d,drop,f,y,delta}=tipData();
+ const x=169,Y=81,s=24,cy=Y+s*(mol.h-y),cx=x-64*(d-delta),neutral=x-64*d;
+ let curve='M'+(x-64*mol.rx*mol.k*SQ(81/s))+' 0';
+ for(let j=1;j<=162;j++)curve+=' L'+(x-64*mol.rx*mol.k*SQ((j-Y)/s))+' '+j;
+ let out='<path d="'+curve+'H0V0Z" fill="#d9efea"/><path d="'+curve+'" fill="none" stroke="#24817e" stroke-width="2"/>'+
+ '<path d="M18 81H169" stroke="#d85b23" stroke-dasharray="4 3" stroke-width="1.6"/>'+
+ '<path d="M'+neutral+' 10V155" stroke="#295d9f" stroke-dasharray="3 4" stroke-width="1.6"/>'+
+ '<circle cx="'+neutral+'" cy="'+(Y+s*drop)+'" r="4.5" fill="#2a68c1"/>'+
+ '<path d="M'+neutral+' '+cy+' H'+cx+'" stroke="#ac3430" stroke-width="3.5"/>'+
+ '<path d="M'+(cx+7)+' '+cy+' Q'+(cx+30)+' '+cy+' '+(cx+44)+' '+(cy-24)+'" fill="none" stroke="#d89a32" stroke-width="12" stroke-linecap="round"/>'+
+ '<circle cx="'+(cx+6)+'" cy="'+cy+'" r="6.5" fill="#ffc95b" stroke="#99611b" stroke-width="1"/>'+
+ '<g font-size="13" font-weight="580" fill="#244d58"><text x="13" y="20">局部剖面</text><text x="13" y="72" fill="#a04617">导线高度</text>'+
+ '<text x="223" y="59">臂尖向外偏移</text><text x="223" y="83" fill="#a33423" font-size="18">'+delta.toFixed(2)+' mm</text><text x="223" y="115" fill="#255ba0">蓝虚线为</text><text x="223" y="133" fill="#255ba0">未弯曲的位置</text></g>';
+ dom('measure',out);$('measure').setAttribute('aria-label','臂尖局部剖面，横向放大，向外偏移 '+delta.toFixed(2)+' 毫米')
+}
+function syncClasp(){
+ const {f,d}=tipData();
+ position('phase',state.phase,(f<.01?'初接触':f>=.997?'已就位':abs(f-.5)<.01?'最大突度':(f<.5?'导线上方':'导线下方')));
+ dom('claspPlay',playing?icon('pause')+'暂停':icon('play')+(f>=.999?'反向摘出':f<=.001?'演示戴入':state.reverse?'继续摘出':'继续戴入'));
+ claspDiagram();
+ explain('倒凹深度 '+d.toFixed(2)+' mm · 观察臂尖的弹性位移','固位臂尖经过最大突度时向外偏移最多，进入倒凹后回弹。摘出时需再次越过导线。剖面横向放大，仅示意位移。')
+}
+
+// Frame conversion for a lower jaw. Positive x is anterior; positive y is occlusal.
+// During the change of reference the denture, cast and path rotate as ONE rigid group.
+const DEMOS=[
+ {name:'前倾',p:10,end:'前端',from:'后',to:'前',course:'由后向前',result:'向前下方戴入'},
+ {name:'后倾',p:-10,end:'后端',from:'前',to:'后',course:'由前向后',result:'向后下方戴入'},
+ {name:'平放',p:0,end:'两端',course:'垂直向下',result:'垂直向下戴入'}
+];
+const upTravel=12.15,transitionLength=1770;
+const demoDuration=i=>i===2?7300:9550;
+const whichPhase=t=>t<.30?0:t<.61?1:2;
+const segment=(x,a,b)=>soft((x-a)/(b-a));
+const isFilm=()=>state.tab===3&&state.film;
+function freshFilm(){return {i:0,t:0,rewind:0,all:true,slow:false,pristine:true,ended:false}}
+function moviePose(i,t,rewind=0){
+ const item=DEMOS[i],p=item.p;
+ // Change inclination on the table first. Lock that path, then re-express it in the mouth.
+ const pick=segment(t,.038,.206),turnBack=segment(t,.318,.554);
+ const chosen=p*pick*(1-segment(rewind,.62,.99));
+ const angle=chosen*(1-turnBack);
+ const M=cast(angle),axis=cast(chosen).r[1],D=mv(M.r,axis);
+ const L=upTravel*(rewind>0?segment(rewind,0,.65):1-segment(t,.635,.886));
+ const T=join(M,tf(I,mul(axis,L)));
+ return {item,p,chosen,angle,turnBack,phase:whichPhase(t),M,D,T,L,axis,tilt:chosen-angle}
+}
+function moduleSelector(){
+ return '<div class="seg lessonTabs">'+button('lesson','方向动画',2)+button('lesson','受阻对照',0)+button('lesson','自由试戴',1)+'</div>'
+}
+function motionIcon(a){
+ const down=a.p>0?40:a.p<0?-40:0;
+ let shape='<g transform="rotate('+a.p+' 54 27)"><rect x="12" y="24" width="84" height="10" rx="4" fill="#43827f"/>'+
+ '<path d="M22 24C16 6 26 5 31 8Q34 10 37 8C44 6 49 8 43 24ZM67 24C64 12 66 10 74 6Q89 8 85 24Z" fill="#fef4dc" stroke="#997e50" stroke-width="1.35"/>'+
+ (a.p?'<circle cx="'+(54+down)+'" cy="29" r="4.6" stroke="white" stroke-width="1.5" fill="#d37322"/>':'')+'</g>';
+ return '<svg class="motionIcon" viewBox="0 0 153 51" aria-hidden="true"><path d="M4 27H104" stroke="#788e98" stroke-width="1.5" stroke-dasharray="3 3"/>'+shape+
+ '<path d="M122 5V45" stroke="#8497a0" stroke-dasharray="3 3" stroke-width="1.4"/><g transform="rotate('+(-a.p)+' 122 5)"><path d="M122 6V37" stroke="#2567be" stroke-width="4" stroke-linecap="round"/><path d="M115 33H129L122 46Z" fill="#2567be"/></g></svg>'
+}
+function movieMenu(){
+ return '<div class="motionCards">'+DEMOS.map((item,i)=>button('direction',motionIcon(item)+'<span><b>'+item.name+'</b><em>'+item.course+'</em></span>',i,'movieCard')).join('')+'</div>'
+}
+function moviePanel(){
+ dom('pathDock',movieMenu());
+ set('page','教材第 129 页 · 图 5-3-5');
+ set('question','模型倾斜，义齿往哪边戴入？');
+ dom('intro','以下颌为例。先找模型<b>较低的一端</b>，再看蓝点往哪边走。点下方小图可单独播放。');
+ legend([['low','倾向侧'],['path','戴入方向'],['dot','参考线']]);
+ return moduleSelector()+
+ '<div id="filmCue"><span id="filmWhich"></span><span id="filmState"></span></div>'+
+ '<div class="filmButtons">'+button('filmAll',icon('play')+'三种连播','','action','filmAll')+button('filmOne','单段播放','','btn','filmOne')+'</div>'+
+ '<div class="movieTrack"><div class="controltop"><label for="movieTime">本段进度</label><span class="val" id="movieTimeVal"></span></div>'+
+ '<input type="range" min="0" max="1000" step="1" id="movieTime"><div class="movieSteps">'+['看模型','换视角','看戴入'].map((txt,i)=>button('freeze',txt,i)).join('')+'</div></div>'+
+ '<div class="timing"><span>播放速度</span>'+seg('tempo',['正常','慢放'])+'</div>'
+}
+function filmText(d,f,phase){
+ if(f.rewind>0)return ['准备下一段','先沿原路提起义齿，再观察下一种模型位置。'];
+ if(!d.p){
+  if(phase===0)return ['平放 · 前后两端等高','看看水平虚线。前端和后端一样高，模型没有向前或向后倾斜。'];
+  if(phase===1)return ['模型已水平 · 方向保持竖直','转到口内观察时，无须再转动模型。蓝箭头和竖直参考线重合。'];
+  return ['平放 · 由上向下','下颌义齿从缺隙正上方垂直落下，前后位置保持不变。']
+ }
+ if(phase===0)return [d.name+' · 看'+d.end,'观测方向始终竖直。模型'+d.name+'时，橙色标出的'+d.end+'下降。留意它与水平虚线的位置关系。'];
+ if(phase===1)return ['一起转动 · 保持原来的夹角','把模型、义齿和蓝箭头一起转到牙列水平。就位道相对牙列的方向始终相同。'];
+ return [d.name+' · '+d.course,'义齿从偏'+d.from+'方开始，沿蓝箭头'+d.result+'。它朝着刚才降低的'+d.end+'移动。']
+}
+function syncFilm(){
+ const f=state.movie,d=DEMOS[f.i],phase=whichPhase(f.t),progress=Math.round(f.t*100);
+ const running=playing&&playing.film;
+ pressed('lesson',2);pressed('direction',f.i);pressed('freeze',f.rewind?-1:phase);pressed('tempo',f.slow?1:0);
+ set('modelname',f.rewind?'过渡 · 提起义齿':['观测台视角','转到口内视角','口内视角'][phase]);
+ set('filmWhich',d.name+(d.p?' 10°':' 0°')+'　'+d.course);
+ set('filmState',f.all?'第 '+(f.i+1)+' / 3 段':'单段演示');
+ const word=(all,go,resume,replay)=>f.all===all?(running?'暂停':f.pristine?go:f.ended?replay:resume):go;
+ const captionAll=word(true,'三种连播','继续连播','重新连播'),captionOne=word(false,'单段播放','继续本段','重播本段');
+ const labels=[['filmAll',captionAll],['filmOne',captionOne]];
+ for(const [id,label] of labels){
+  const el=$(id);
+  if(el.dataset.caption!==label){el.innerHTML=icon(label==='暂停'?'pause':'play')+label;el.dataset.caption=label}
+  el.className=((id==='filmAll')===f.all)?'action':'btn'
+ }
+ position('movieTime',Math.round(f.t*1000),progress+'%');
+ let [head,desc]=filmText(d,f,phase);explain(head,desc);
+}
+function playFilm(all,startOver=false){
+ const f=state.movie;
+ if(!startOver&&playing&&playing.film&&f.all===all){cancel();sync();return}
+ cancel();
+ if(startOver||f.all!==all||f.ended||f.pristine){
+  if(all){f.i=0;resetCamera()}
+  f.t=0;f.rewind=0;
+ }
+ f.all=all;f.pristine=false;f.ended=false;
+ const run=playing={id:0,film:true};
+ let prev=performance.now();
+ function tick(now){
+  if(playing!==run)return;
+  let dt=clamp(now-prev,0,120)*(f.slow?.55:1);prev=now;
+  if(!document.hidden){
+   if(f.t<1)f.t=min(1,f.t+dt/demoDuration(f.i));
+   else if(f.all&&f.i<2){
+    f.rewind+=dt/transitionLength;
+    if(f.rewind>=1){f.i++;f.rewind=0;f.t=0}
+   }else{f.ended=true;playing=null}
+   sync()
+  }
+  if(playing===run)run.id=requestAnimationFrame(tick)
+ }
+ run.id=requestAnimationFrame(tick);sync()
+}
+function chooseDirection(i){
+ cancel();let f=state.movie;f.i=i;resetCamera();playFilm(false,true)
+}
+function seekFilm(t){
+ cancel();let f=state.movie;f.t=clamp(t,0,1);f.rewind=0;f.pristine=false;f.ended=f.t===1&&(!f.all||f.i===2);sync()
+}
+function enterPathMode(mode){
+ const film=mode===2,manual=mode===1,wasFilm=state.film;
+ if(state.film===film&&state.manual===manual)return;
+ cancel();state.film=film;state.manual=manual;state.fixed=true;
+ if(film)state.movie=freshFilm();
+ else if(manual){
+  state.lift=10;
+  if(wasFilm){
+    state.p=DEMOS[state.movie.i].p;state.relief=false;state.cutSide=state.p<0?1:-1
+  }
+ }else{state.caseId=0;state.p=10;state.relief=false;state.cutSide=-1;state.lift=reference.stop}
+ resetCamera();build()
+}
+// The orange level mark belongs to the cast. Dashed guides are screen annotations only.
+function filmGuide(m,f){
+ const {M,D,T,L,item:d,p,turnBack,angle,phase,tilt}=m;
+ const narrow=W<560,sw=narrow?1.65:2.1;
+ const line=(a,b,color,w=1.6,dash='')=>'<path d="M'+a[0]+' '+a[1]+'L'+b[0]+' '+b[1]+'" fill="none" stroke-linecap="round" stroke="'+color+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>';
+ const point=(a,r,fill,stroke='#fff')=>'<circle cx="'+a[0]+'" cy="'+a[1]+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.5"/>';
+ const amberInk='#ac4d0e',pale='#75909c',low='#e38323',guideBlue='#185bbc';
+ const projected=(x,y,z)=>pr(turn(M,[x,y,z]));
+ 
+ // Do not mislabel the directions when viewed from the lingual side.
+ const center=turn(M,[0,-3.55,6.85]),A=pr(center);
+ const R=mv(M.r,X),projectAxis=dot(cam[0],R);
+ const facing=abs(projectAxis)>.47&&abs(state.el)<57;
+ let shown=f.rewind>0?0:p,lowSide=Math.sign(shown);
+ let cr=turn(M,[9.35,10.37,.45]),origin=add(cr,mul(D,10.48));
+ put(idT,()=>arrow(origin,cr,.248,cobalt));
+ if(!state.labels)return;
+ const flow=f.rewind?1-f.rewind:phase===0?Math.min(1,f.t/.29):phase===1?(f.t-.30)/.31:1-L/upTravel;
+ if(flow>0&&flow<1){
+  const loc=pr(blend(origin,cr,.025+.856*flow));
+  extra+=point(loc,narrow?2.65:3.4,'#edf8ff',guideBlue)
+ }
+ if(!facing){
+  note(blend(origin,cr,.43),'就位道',.75,.125,blueInk);
+  note(turn(M,[14,-2.66,5.5]),'前方（近中）',.80,.74);
+  note(turn(M,[-14,-2.66,5.5]),'后方（远中）',.18,.74);
+  return
+ }
+ // Horizontal is fixed on the survey table. The solid joining line rotates with the model.
+ let ends=[-1,1].map(s=>projected(s*14.4,-3.55,6.85));
+ let ref=[-1,1].map(s=>pr(add(center,mul(X,s*16.6))));
+ if(phase>0&&shown&&turnBack>.08){
+   const old=mv(cast(p).r,X);
+   let u=pr(sub(center,mul(old,14.4))),v=pr(add(center,mul(old,14.4)));
+   extra+=line(u,v,'#be6a27',sw,'5 5');
+   let remembered=p>0?v:u;
+   extra+=point(remembered,narrow?3.1:4.1,'#fbe3c7','#b76726')
+ }
+ extra+=line(ref[0],ref[1],'#ffffffc9',sw+1.5,'6 5')+line(ref[0],ref[1],p?pale:'#078a7e',sw-.2,'6 5');
+ extra+=line(ends[0],ends[1],'#fcfcf8',sw+1)+line(ends[0],ends[1],'#31716d',sw-.2);
+ const lowEnd=lowSide===1?ends[1]:ends[0];
+ if(p&&abs(angle)>1){
+  const u=[lowEnd[0],A[1]];
+  extra+=line(u,lowEnd,low,sw)+line([u[0]-4,u[1]],[u[0]+4,u[1]],low,sw);
+ }
+ const pill=(a,msg,fill,bg)=>{
+  let size=narrow?12:W>900?17:15,w=msg.length*size+15,h=size+10;
+  let x=clamp(a[0]-w/2,4,W-w-5),y=clamp(a[1]-h/2,5,H-h-3);
+  if(x+w>W-(narrow?49:68)&&y>H-(narrow?109:178))x=W-w-(narrow?49:68);
+  return '<g transform="translate('+x+' '+y+')"><rect width="'+w+'" height="'+h+'" rx="7" fill="'+bg+'" stroke="'+fill+'" stroke-opacity=".23"/><text x="'+w/2+'" y="'+(h/2+size*.35)+'" text-anchor="middle" font-size="'+size+'" font-weight="650" fill="'+fill+'">'+msg+'</text></g>'
+ };
+ for(let j=0;j<2;j++){
+  const sign=j?1:-1,lowNow=sign===lowSide,isStart=phase===0&&abs(angle)>.5;
+  const end=ends[j],topWord=(j?'前':'后')+(isStart&&lowNow?'端低':'方');
+  const labelAt=[end[0]+Math.sign(end[0]-A[0])*(narrow?12:24),end[1]-(narrow?29:36)];
+  const tone=lowNow?amberInk:ink;
+  extra+=line(end,labelAt,tone,1.35)+point(end,lowNow?(narrow?4.5:6):4,lowNow?low:'#327372')+pill(labelAt,topWord,tone,lowNow?'#fff1d9':'#fffffff5');
+ }
+ const arrowTop=pr(origin),arrowEnd=pr(cr);
+ if(!p&&phase===0){
+  const u=segment(f.t,.018,.275);
+  extra+=line(ends[0],blend(ends[0],ends[1],u),'#028f79',sw+.7)+point(blend(ends[0],ends[1],u),narrow?3.8:5,'#08816c')
+ }
+ if(abs(tilt)>.36){
+  let topRef=pr(add(cr,mul(U,10.48)));
+  extra+='<path d="M'+arrowEnd.slice(0,2).join(' ')+'L'+topRef.slice(0,2).join(' ')+'L'+arrowTop.slice(0,2).join(' ')+'Z" fill="#2b79b3" fill-opacity=".105"/>';
+  extra+=line(arrowEnd,topRef,'#6d879a',sw-.22,'4 5');
+  let ix=lerp(arrowEnd[0],topRef[0],.77),iy=lerp(arrowEnd[1],topRef[1],.77);
+  extra+=line([ix,iy],[lerp(arrowEnd[0],arrowTop[0],.77),lerp(arrowEnd[1],arrowTop[1],.77)],'#4876b1',sw-.4)
+ }
+ const isRight=arrowEnd[0]>A[0];
+ const arrowWord=f.rewind?'原戴入方向':phase===0?'观测方向':phase===1&&turnBack<.96?(p?'随模型转动':'保持竖直'):d.course;
+ note(blend(origin,cr,.52),arrowWord,isRight?(narrow?.878:.846):(narrow?.122:.151),narrow?.169:.193,guideBlue);
+ if(phase===0&&!f.rewind){
+   note(turn(T,[-.08,5.18,4.09]),'示意义齿',isRight?.275:.724,.128,ink,true)
+ }
+ if((phase>=1||f.t>.217)&&!f.rewind){
+   const marker=[0,.975,4.9];
+   const start=pr(add(turn(M,marker),mul(D,upTravel))),target=pr(turn(M,marker)),live=pr(turn(T,marker));
+   const vert=[start[0],target[1]];
+   extra+=line(start,target,'#ffffffc2',sw+2.7)+line(start,target,guideBlue,sw,'5 4');
+   if(p&&turnBack>.21){
+     extra+=line(start,vert,'#6b849d',1.35,'3 4');
+     if(abs(vert[0]-target[0])>9){
+      let e=Math.sign(target[0]-vert[0]);
+      extra+=line(vert,target,guideBlue,2.65)+line(target,[target[0]-e*5,target[1]-3.5],guideBlue,2)+line(target,[target[0]-e*5,target[1]+3.5],guideBlue,2)
+     }
+   }
+   extra+=line(start,live,'#1d6ac1',sw+.4)+point(start,3.1,'white',guideBlue)+point(target,4.15,'white',guideBlue)+point(live,narrow?4.15:5.25,guideBlue)
+ }
+}
+function filmScene(){
+ const f=state.movie,m=moviePose(f.i,f.t,f.rewind),{M,T,p,item:d,phase,angle}=m;
+ camera([0,6.62,0],W<560?43.2:42.2,34.6);
+ base(M,true);
+ for(const [x,t]of [[left,mol],[right,pre]])crown(at(M,x),t,{line:false,shade:false});
+ // Both lower edges have identical relief in all three shots to isolate the path of insertion.
+ prosthesis(T,[trim,trim]);
+ filmGuide(m,f);
+ let msg=f.rewind?'沿原路提起，准备下一段':
+ phase===0?(p?(abs(angle)<.12?'模型平放，准备'+d.name:d.name+' '+Math.round(abs(angle))+'°  ·  '+d.end+'降低'):'平放  ·  前后等高'):
+ phase===1?(p?'转到口内视角  ·  箭头随模型转动':'前后等高  ·  蓝箭头保持竖直'):
+ d.name+'  ·  '+d.result;
+ if(f.pristine)msg='先看前端  ·  点击“三种连播”';
+ if(abs(state.el)>57||abs(cos(state.yaw*rad))<.47)msg='切回颊面可看清前后方向';
+ status(msg,phase===2?blueInk:gInk)
+}
+
+const planLabels=['原方案','只改外形','只改方向'];
+function magnify(i){
+ // Same sagittal slice, coordinate system and abutment height for all three alternatives.
+ const X0=70,Y0=73,S=39.5,y0=benchmark+lowerEdge,goal=left+mol.rx*(1-mol.k*SQ(y0-mol.h));
+ const xy=(x,y)=>(X0+(x-goal)*S).toFixed(2)+' '+(Y0-(y-y0)*S).toFixed(2);
+ let crownD='M-4 120';
+ for(let j=0;j<=40;j++){
+  let y=lerp(y0-1,margin,j/40);crownD+='L'+xy(left+surface(mol,0,y)[0],y)
+ }
+ let col=column(mol,0);
+ for(let j=1;j<=50;j++){
+  let [x,y]=capPoint(mol,col,.426*j/50);crownD+='L'+xy(left+x,y)
+ }
+ const dx=i===2?0:benchmark*tan(10*rad),cut=i===1?trim:0,edge=h=>-edgeAt(h,cut)-dx;
+ let plate='';
+ for(let f of [0,1])for(let j=0;j<=20;j++){
+   let h=lowerEdge+(f?20-j:j)*.10;
+   let width=lerp(.42,.77,soft((h-lowerEdge)/1.05));
+   plate+=(plate?'L':'M')+xy(edge(h)+width*f,h+benchmark)
+ }
+ const cutX=X0+S*(edge(lowerEdge)-goal),past='M70 -5V73h17',c=i===1?'#129787':'#7466b2';
+ let ar=i===2?0:12.85;
+ let s='<svg viewBox="0 0 198 96" role="img" aria-label="'+planLabels[i]+'，'+(i===0?'刚性片下缘碰到磨牙':i===1?'下缘内收后留出空隙':'垂直方向戴入时下缘避开牙面')+'">'+
+ '<path d="'+crownD+'L-6 -8Z" fill="#fae7bf" stroke="#a27a42" stroke-width="1.8"/>'+
+ '<path d="'+plate+'Z" fill="'+c+'" stroke="'+(i===1?'#05645c':'#514383')+'" stroke-width="1.7" stroke-linejoin="round"/>';
+ if(i>0)s+='<path d="'+past+'" stroke="#ba5361" stroke-width="2" fill="none" stroke-dasharray="5 3"/><path d="M70 77v12M'+cutX+' 77v12M70 83h'+(cutX-70)+'" stroke="#008376" stroke-width="2"/><circle cx="'+cutX+'" cy="73" r="3.8" fill="#0a8874" stroke="white" stroke-width="1.6"/>';
+ else s+='<circle cx="70" cy="73" r="9" stroke="#cc304a" stroke-width="3.1" fill="#fbe6e5"/><circle cx="70" cy="73" r="3.6" fill="#be2e47"/>';
+ if(i===2)s+='<path d="M159 9L172 82" stroke="#b75b60" stroke-width="2.1" stroke-dasharray="4 4"/>';
+ s+='<g transform="translate(171 82) rotate('+(ar?-10:0)+')"><path d="M0 -73V-11" stroke="#285cb2" stroke-width="4.7" stroke-linecap="round" transform="scale(-1 1)"/><path d="M-8 -15H8L0 1Z" fill="#285cb2"/></g>';
+ return s+'</svg>'
+}
+let zoomCards='';
+function compareCards(){
+ if(!zoomCards)zoomCards='<div class="detailHead"><span>受阻高度的局部放大</span><span class="detailGuide">红虚线为原边缘　蓝箭头为戴入方向</span><button class="enlarge" data-act="enlarge">放大对照 ↗</button></div><div class="snapshots">'+planLabels.map((s,i)=>button('plan',magnify(i)+'<span class="cropLabel">'+s+'<span>'+(i===0?'相碰':i===1?'下缘内收':'垂直戴入')+'</span></span>',i,'cutView')).join('')+'</div>';
+ return zoomCards
+}
+function lessonTable(){
+ return '<div class="compareTable"><div class="tableHead"><span>方案</span><span>刚性片</span><span>戴入方向</span></div>'+
+ planLabels.map((s,i)=>button('plan','<b>'+s+'</b><span class="'+(i===1?'changed':'')+'">'+(i===1?'下缘内收':'原外形')+'</span><span class="'+(i===2?'changed':'')+'">'+(i===2?'垂直 0°':'斜向 10°')+'</span>',i,'planRow')).join('')+'</div>'
+}
+function insertionPanel(){
+ document.body.classList.toggle('film',state.film);
+ if(state.film){document.body.classList.remove('compare');return moviePanel()}
+ const manual=state.manual;
+ document.body.classList.toggle('compare',!manual);
+ set('modelname','右下颌后牙 · 45 缺失');
+ set('question',manual?'哪个方向能顺利戴入？':'同一处受阻，怎样才能通过？');
+ dom('intro',manual?'先用原外形试戴，再单独调节倾斜度或改变刚性片。切换参照物，观察下颌与义齿的相对运动。':'看磨牙旁的<b>刚性片下缘</b>。切换方案时，义齿回到同一高度。看清差别后，再试着戴到底。');
+ dom('pathDock',manual?'':compareCards());
+ const free=seg('pathPreset',[['后倾 10°','由前向后'],['平放','垂直向下'],['前倾 10°','由后向前']])+range('p','模型前后倾斜',-10,10,'后倾','前倾','平放')+seg('shape',['原外形','磨牙侧内收','前磨牙侧内收'])+seg('fixed',['固定下颌','固定观测杆方向']);
+ legend(manual?[['','导线'],['clasp','刚性片'],['path','就位方向'],['dot2','干扰']]:[['enamel','基牙'],['clasp','原刚性片'],['trim','改形后'],['path','戴入方向']]);
+ return moduleSelector()+(manual?free:lessonTable())+
+ range('travel','就位进度',0,100,'提起','终位','',.01)+'<div class="bigrow">'+button('trial',icon('play')+'试戴','','action','trial')+button('rewind','提起义齿','','btn','rewind')+'</div>'
+}
+function switchPlan(i){
+ cancel();state.caseId=i;state.p=i===2?0:10;state.relief=i===1;state.fixed=true;state.cutSide=-1;state.lift=referenceLift();sync()
+}
+function syncPath(){
+ if(state.film){syncFilm();return}
+ const {p,lift,manual,caseId,relief}=state;
+ const {stop,side}=exam(),held=stop>0&&lift<=stop+.003,seated=lift<.002,ref=inCompare(),name=side>0?'前磨牙':'磨牙';
+ pressed('lesson',manual?1:0);pressed('plan',caseId);pressed('shape',relief?(state.cutSide<0?1:2):0);
+ pressed('pathPreset',[-10,0,10].indexOf(p));pressed('fixed',state.fixed?0:1);
+ position('travel',100-10*lift,(100-10*lift).toFixed(0)+'%'+(held?' · 受阻':seated?' · 到位':ref?' · 对照高度':''));
+ dom('trial',playing?icon('pause')+'暂停':icon('play')+(held||seated?'重播试戴':lift<9.99?'继续戴入':'开始试戴'));
+ set('rewind',manual||ref?'提起义齿':'回到对照高度');
+ if(!manual){
+  if(held)explain('原方案 · 刚性片下缘受阻','由后向前斜着戴入时，刚性片下缘先碰到磨牙。选“只改外形”或“只改方向”，对照红圈处。',true);
+  else if(caseId===1)explain(seated?'已到位 · 戴入方向保持不变':'只改刚性片，仍斜向戴入','绿色下缘向内收，红虚线标出原来的边缘。基牙和人工牙的牙冠都保持原形，蓝箭头仍斜向前方。');
+  else if(caseId===2)explain(seated?'已到位 · 刚性片保持原外形':'只改就位道，保留原刚性片','模型平放，义齿从正上方垂直戴入。在原来受阻的高度，紫色刚性片已与磨牙分开。');
+  else explain('先看哪一侧会先接触','模型前倾 10°，义齿由后向前斜向戴入。注意看磨牙旁的紫色刚性片，遇到阻挡时动画会停住。')
+ }else{
+  if(held)explain(name+'侧刚性片受阻','保留刚性片原形并减小倾斜度，或只让受阻侧的刚性片下缘内收。一次只改一项，比较哪项能解除阻挡。',true);
+  else if(seated)explain('示意义齿到达终位','共同就位道要求各刚性部件沿同一方向通过。这里只检查两侧刚性片，临床还需评价其他软硬组织、固位与美观。');
+  else if(!p)explain('模型平放 · 垂直向下戴入','均凹法使各基牙的倒凹分配较均匀。调凹法使倒凹适当集中于某些基牙或其某一侧。');
+  else explain(p>0?'模型前倾 · 由后向前':'模型后倾 · 由前向后',(p>0?'后牙游离缺失时可考虑适当前倾。':'前牙缺失且唇侧组织倒凹较大时可考虑适当后倾。')+'本例为两端有基牙的缺隙，倾角只用于示范方向。')
+ }
+}
+function tryPath(){
+ if(playing){cancel();sync();return}
+ let end=exam().stop;
+ if(state.lift<=end+.005)state.lift=10;
+ animate('lift',end,max(600,355*(state.lift-end)))
+}
+function lookCloser(){
+ let details=[
+  '沿蓝箭头斜着戴入。紫色刚性片的下缘正好碰到米色的磨牙，无法继续向下。',
+  '保留原斜向，只把刚性片的下缘向内收。对照红虚线，刚性片上部保持原位，下缘让出了空间。',
+  '保留紫色刚性片的原外形，改由正上方垂直戴入。同一高度下，整片与磨牙分开。'
+ ];
+ let items=planLabels.map((title,i)=>'<div class="largeSection">'+magnify(i)+'<div><b>'+title+'</b><p>'+details[i]+'</p></div></div>').join('');
+ openDialog('下颌第一磨牙邻面 · 同一高度','<h3>看下缘的位置，再看蓝箭头</h3>'+items+'<div class="sectionNote">红虚线标出原来的边缘或方向。绿色横线标出下缘让出的空间。这里只改变义齿的示意部件或戴入方向，基牙外形始终相同。</div>'+button('close','返回三维模型','','action'))
+}
+
+const paths={
+ quiz:'M6 5H4v16h16V5h-2 M8 3h8v4H8z M8 12h8 M8 16h6', full:'M3 9V3h6 M15 3h6v6 M21 15v6h-6 M9 21H3v-6',
+ cube:'M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5',
+ plus:'M5 12h14M12 5v14',minus:'M5 12h14',tag:'M3 4h9l9 9-8 8-10-10zM8 8h.5v.5H8z',restore:'M3 4v6h6M4 9a8.5 8.5 0 1 1 1 8M9 12h6M12 9v6',
+ orbit:'M3 10C0 17 18 19 21 13M17 11l4 3 1-5M12 4a8 8 0 1 1-.01 0',book:'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14',
+ reset:'M3 5v6h6M4 10a8.5 8.5 0 1 1 1 7',x:'M5 5l14 14M19 5 5 19',play:'M6 4v16l13-8z',pause:'M8 5v14M16 5v14',next:'M3 12h17m-7-7 7 7-7 7',ok:'M4 12l5 5L20 6'
+};
+const icon=k=>'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[k]+'"/></svg>';
+document.querySelectorAll('i[data-ico]').forEach(e=>e.outerHTML=icon(e.dataset.ico));
+const tabs=['模型观测','导线','倒凹','就位道'],titles=['导线是怎样画出来的？','牙形没变，导线为何会变？','倒凹深度量的是哪一段？','义齿能沿这个方向戴入吗？'];
+const dom=(k,s)=>{let e=$(k);if(e&&e.innerHTML!==s)e.innerHTML=s},set=(k,s)=>{let e=$(k);if(e&&e.textContent!==s)e.textContent=s};
+const button=(act,label,v='',cls='',id='')=>'<button data-act="'+act+'" data-v="'+v+'" class="'+cls+'" '+(id?'id="'+id+'"':'')+'>'+label+'</button>';
+const seg=(key,arr)=>'<div class="seg">'+arr.map((a,i)=>button(key,typeof a==='string'?a:'<strong>'+a[0]+'</strong><span>'+a[1]+'</span>',i,typeof a==='string'?'':'dual')).join('')+'</div>';
+const range=(id,name,lo,hi,left,right,mid='',step=1)=>'<div class="track"><div class="controltop"><label for="'+id+'">'+name+'</label><span class="val" id="'+id+'Val"></span></div><input id="'+id+'" type="range" min="'+lo+'" max="'+hi+'" step="'+step+'"><div class="row ticks"><span>'+left+'</span><span>'+mid+'</span><span>'+right+'</span></div></div>';
+const info='<div class="learn" id="learn" aria-live="polite"><strong id="fact"></strong><p id="why"></p></div>';
+const explain=(title,detail,warn=false)=>{set('fact',title);dom('why',detail);$('learn').classList.toggle('danger',warn)};
+const pressed=(key,n)=>document.querySelectorAll('button[data-act="'+key+'"]').forEach(e=>e.setAttribute('aria-pressed',String(e.dataset.v===String(n))));
+const position=(id,value,label)=>{
+ let e=$(id);if(!e)return;
+ e.value=value;e.style.setProperty('--fill',clamp((value-e.min)/(e.max-e.min)*100,0,100)+'%');
+ set(id+'Val',label);e.setAttribute('aria-valuetext',label)
+};
+const pitchText=(a,l='后倾',r='前倾')=>a===0?'0°':(a<0?l:r)+' '+abs(a)+'°';
+const poseNames=['立体','颊面','舌面','咬合面'];
+function resetCamera(v=0){
+ let p=state.tab===0?[[10,20],[14,13],[7,51]][state.mode]:[null,[7,15],[4,8],[1,16]][state.tab];
+ if(isFilm())p=[0,4];
+ if(v===1)p=[0,0];if(v===2)p=[180,0];if(v===3)p=[0,87];
+ [state.yaw,state.el]=p;state.zoom=1;pressed('view',v);request()
+}
+function legend(entries){dom('legend',entries.map(([key,txt])=>'<span class="leg"><i class="sw '+key+'"></i>'+txt+'</span>').join(''))}
+function build(){
+ const i=state.tab,m=state.mode;
+ document.body.classList.toggle('onPath',i===3);if(i!==3){document.body.classList.remove('compare','film');dom('pathDock','')}
+ $('aside').classList.toggle('compact',i>=2);
+ document.querySelectorAll('#tabs button').forEach((b,j)=>{if(i===j)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+ set('page','教材第 '+['126～127','127～128','128','128～130'][i]+' 页');
+ set('question',i===0&&m?(m===1?'哪些部件决定观测方向？':'怎样找回原来的模型位置？'):titles[i]);
+ dom('next',(i===3?'随堂练习':'下一节 · '+tabs[i+1])+icon('next'));
+ let content='',ranges=range('p','模型前后倾斜',-14,14,'后倾 14°','前倾 14°','平放');
+ const angle=range('b','颊舌向倾斜',-14,14,'舌倾 14°','颊倾 14°','直立');
+ if(i===0){
+  set('modelname',['下颌后牙段','模型观测仪','三点定位'][m]);
+  dom('intro',[
+   '缺隙两侧的支撑牙称为基牙。让碳标记杆<b>平行于拟定就位道</b>，沿磨牙表面移动。所有相切点连成导线。',
+   '分析杆检查牙面间的平行关系，碳标记杆画导线，倒凹测量尺量深度。<b>更换工具，方向保持一致。</b>',
+   '本例在模型平放时定好三个分散、<b>不在同一直线</b>上的等高点。试着调节角度，让三点再次等高。'
+  ][m]);
+  content=seg('mode',['局部观测','观测仪','三点定位'])+ranges+(m===2?angle+button('restoreTri','恢复三点等高','','action'):button('trace',icon('play')+'沿牙面画导线','','action','trace'));
+  legend(m===2?[['dot2','定位点'],['path','原等高面参考线']]:[['','导线'],['area','倒凹区'],m?['gauge','夹持端']:['path','就位方向']])
+ }else if(i===1){
+  set('modelname','单颗基牙');
+  dom('intro','<b>外形高点线</b>以牙长轴为准，<b>导线</b>以拟定就位道为准。固定基牙，切换三种类型，看橙线向哪一侧升高。');
+  content=seg('type',[['Ⅰ 型','背离缺隙'],['Ⅱ 型','倾向缺隙'],['Ⅲ 型','颊舌向倾斜']])+range('p','基牙相对观测方向',-14,14,'远离缺隙','靠近缺隙','直立')+angle+seg('lock',['固定基牙','固定观测杆方向'])+'<div class="bigrow">'+button('upright','摆正模型','','btn')+button('contour','隐藏外形高点线','','btn','contour')+'</div>';
+  legend([['','导线'],['dot','外形高点线'],['area','倒凹区'],['path','就位方向']])
+ }else if(i===2){
+  set('modelname',state.clasp?'固位臂末端':'倒凹测量尺');
+  let choices=seg('method',['量倒凹','看卡环越线']);
+  if(state.clasp){
+   set('question','卡环臂尖怎样进入倒凹？');
+   dom('intro','切换“量倒凹”选择深度，再看<b>弹性臂尖</b>如何越过导线。拖动进度，观察臂尖的弯曲和回弹。');
+   content=choices+range('phase','固位臂尖的位置',0,100,'初接触','就位','经过导线',.1)+'<div class="bigrow">'+button('claspPlay','演示戴入','','action','claspPlay')+button('crest','停在导线处','','btn')+'</div><svg id="measure" viewBox="0 0 335 164" role="img"></svg>';
+   legend([['','导线'],['area','倒凹区'],['gauge','固位臂'],['path','固位点']])
+  }else{
+  dom('intro','侧杆贴住导线，圆盘边缘同时贴住牙面。两接触点之间沿<b>垂直于就位道</b>方向的距离，就是水平倒凹深度。');
+  content=choices+seg('depthSet',[['0.25 mm','钴铬合金铸造'],['0.50 mm','贵金属合金'],['0.75 mm','冷弯不锈钢丝']])+range('depth','水平倒凹深度',.10,.8,'0.10 mm','0.80 mm','',.01)+'<svg id="measure" viewBox="0 0 335 164" role="img"></svg>';
+  legend([['','导线'],['area','倒凹区'],['gauge','测量圆盘']])
+  }
+ }else{
+  content=insertionPanel()
+
+ }
+ dom('panel',content+info);
+ sync()
+}
+function sync(){
+ const {tab:i,p,b,mode:m}=state;
+ position('p',p,i===1?pitchText(p,'远离','靠近'):pitchText(p));
+ position('b',b,pitchText(b,'舌倾','颊倾'));
+ if(i===0){
+  pressed('mode',m);
+  if(m===2)explain(!p&&!b?'已恢复原来的观测位置':'用同一高度核对 A、B、C',!p&&!b?'保持垂直臂高度不变，工具尖端应能依次接触三个标记。实际记录时，原始模型可以处于倾斜状态。':'蓝色虚线代表原来记录的高度，红色三角形随模型移动。只核对两点，模型仍能绕两点连线转动。');
+  else{
+   dom('trace',playing?icon('pause')+'暂停描记':icon('play')+(state.fraction<1?'继续描记':'沿牙面画导线'));
+   if(m===1)explain('固定方向，改变模型的位置','垂直杆提供参考方向，水平臂带动工具移动。倾斜观测台后，牙长轴与工具的夹角随之改变。');
+   else if(playing||state.fraction<1)explain('跟着黄色接触点看','橙线由碳标记杆侧面描出。看不到接触点时，暂停后拖动模型，就能转到牙齿的另一面。');
+   else explain(p?'观察两颗牙朝向缺隙的一面':'先拖动画面，再调节倾斜度',p?(p>0?'模型前倾，磨牙近缺隙侧的导线升高，前磨牙近缺隙侧的导线降低。':'模型后倾，磨牙近缺隙侧的导线降低，前磨牙近缺隙侧的导线升高。'):'拖动画面只改变视角。调节模型倾斜度才会改变牙与标记杆的相对方向，橙色导线会随之移动。')
+  }
+ }else if(i===1){
+  let k=!b&&p<0?0:!b&&p>0?1:!p&&b?2:-1;
+  pressed('lock',state.lock?0:1);pressed('type',k);set('contour',state.contour?'隐藏外形高点线':'显示外形高点线');
+  $('legend').children[1].classList.toggle('dim',!state.contour);
+  if(k===0)explain('Ⅰ 型 · 远缺隙侧倒凹较大','基牙背离缺隙倾斜，导线在远缺隙侧较高，在近缺隙侧较低。导线龈方的青绿色区域为倒凹区。');
+  else if(k===1)explain('Ⅱ 型 · 近缺隙侧倒凹较大','基牙向缺隙倾斜，近缺隙侧导线更靠近咬合面。与Ⅰ型对照，观察青绿色区域怎样转移。');
+  else if(k===2)explain((abs(b)<9?'颊舌向倾斜 · 看':'Ⅲ 型 · 看')+(b>0?'颊':'舌')+'侧的两端','明显颊舌向倾斜时，倾向侧的导线靠近咬合面，近、远缺隙侧均可有明显倒凹。'+(b<0?'点上方“舌面”观察。':'可切换颊面视角比较。'));
+  else if(!p&&!b)explain('牙长轴平行于就位道','两条线重合。导线的咬合面一侧为非倒凹区，龈方为倒凹区。改变观测方向，牙本身的形态保持不变。');
+  else explain('两个方向的倾斜会叠加','先辨认缺隙，再看颊、舌两面。临床根据实际导线和可利用的倒凹设计卡环，混合倾斜不必硬套单一类型。')
+ }else if(i===2){
+  pressed('method',state.clasp?1:0);if(state.clasp){syncClasp();request();return}
+  const {d,drop,theta}=gaugeData();let n=[.25,.5,.75].indexOf(d);
+  pressed('depthSet',n);position('depth',d,d.toFixed(2)+' mm');diagram();
+  explain('龈向距离 '+drop.toFixed(2)+' mm · 局部坡度约 '+theta.toFixed(0)+'°','坡度取牙面切线与侧杆的夹角。'+(n<0?'上方三档为教材中的材料示例。':'教材以'+['钴铬合金铸造卡环','贵金属合金卡环','冷弯不锈钢丝卡环'][n]+'约 '+d.toFixed(2)+' mm 为例。')+'实际还要结合臂长、截面和弹性。')
+ }else{
+  syncPath()
+ }
+ request()
+}
+function diagram(){
+ const {d,k,drop,theta}=gaugeData(),X0=195,Y0=32,S=39,y=Y0+S*drop,x=X0-S*d,s=2*k*drop,t=theta*rad;
+ let path='',txt=(a,b,str,c=ink,sz=12,anchor='start')=>'<text x="'+a+'" y="'+b+'" font-size="'+sz+'" text-anchor="'+anchor+'" fill="'+c+'" font-weight="560">'+str+'</text>';
+ const line=(a,b,c,e,col,w=1.3,dash='')=>'<path d="M'+a+' '+b+'L'+c+' '+e+'" stroke="'+col+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'" fill="none"/>';
+ const circ=(a,b,c)=>'<circle cx="'+a+'" cy="'+b+'" r="3.4" stroke="white" stroke-width="1" fill="'+c+'"/>';
+ for(let i=0;i<=164;i+=2)path+=' L'+(X0-k*SQ(i-Y0)/S)+' '+i;
+ let h='<path d="M0 0'+path+'H0Z" fill="#d7efec" stroke="none"/><path d="'+path.trim().replace('L','M')+'" stroke="#168b87" stroke-width="2.3" fill="none"/>';
+ h+='<rect x="'+X0+'" y="0" width="13" height="'+y+'" fill="#b0c0c8"/>'+line(X0,0,X0,y+12,ink,1.6);
+ h+='<rect x="'+x+'" y="'+y+'" width="'+(13+2*(X0-x))+'" height="6" rx="1" fill="#e79c29"/>';
+ h+=line(49,Y0,X0,Y0,'#648693',1,'4 4')+line(49,y,x,y,'#648693',1,'4 4')+line(55,Y0,55,y,ink,1.3)+line(50,Y0,60,Y0,ink)+line(50,y,60,y,ink);
+ h+=txt(12,20,'放大剖面',gInk,13)+txt(64,(Y0+y)/2-2,'龈向距离')+txt(64,(Y0+y)/2+14,drop.toFixed(2)+' mm');
+ h+=line(x,y+12,x,y-41,'#6c5662',1.1,'3 3')+line(x-s*14,y+14,x+s*42,y-42,'#aa4813',1.5);
+ let radius=28;
+ h+='<path d="M'+x+' '+(y-radius)+' A28 28 0 0 1 '+(x+radius*sin(t))+' '+(y-radius*cos(t))+'" stroke="#aa4813" stroke-width="1.6" fill="none"/>';
+ h+=line(x,y,X0,y,'#b0372d',3.6)+circ(X0,Y0,'#ee6224')+circ(x,y,'#ae322c');
+ h+=line(207,Y0,226,Y0,ink)+txt(231,Y0+4,'侧杆与牙相切',ink,13);
+ h+=txt(x-7,y-22,'α','#8e3c16',15,'end')+txt(12,154,'α 为倒凹坡度','#8e3c16',12);
+ h+=line(X0+2,y-2,232,y-11,'#b0372d',1.25)+txt(237,y-13,'水平深度','#9c3022',13)+txt(237,y+5,d.toFixed(2)+' mm','#9c3022',15);
+ dom('measure',h);$('measure').setAttribute('aria-label','放大剖面，水平倒凹深度 '+d.toFixed(2)+' 毫米，沿杆向龈方 '+drop.toFixed(2)+' 毫米，倒凹坡度 '+theta.toFixed(0)+' 度')
+}
+function cancel(){
+ if(playing)cancelAnimationFrame(playing.id);
+ playing=null
+}
+function animate(key,end,duration){
+ cancel();let from=state[key],start=performance.now(),run=playing={id:0};
+ function tick(now){
+  if(playing!==run)return;
+  let t=clamp((now-start)/duration,0,1);
+  state[key]=lerp(from,end,key==='lift'?soft(t):t);
+  if(t===1){state[key]=end;playing=null}else run.id=requestAnimationFrame(tick);
+  sync()
+ }
+ run.id=requestAnimationFrame(tick);sync()
+}
+function openSection(i,go=false){
+ cancel();
+ state={tab:i,film:i===3,movie:freshFilm(),caseId:0,manual:false,cutSide:-1,lock:true,clasp:false,phase:0,reverse:false,mode:0,p:[0,-14,0,10][i],b:0,depth:.25,labels:true,contour:true,lift:i===3?reference.stop:10,fraction:1,fixed:true,relief:false};
+ document.querySelector('[data-act="labels"]').setAttribute('aria-pressed','true');
+ resetCamera();build();
+ if(go&&$('tabs').getBoundingClientRect().top<0)$('tabs').scrollIntoView({block:'start'})
+}
+function setTilt(p,b=0){
+ cancel();state.p=p;state.b=b;state.fraction=1;
+ if(state.tab===3){if(!state.relief)state.cutSide=p<0?1:-1;state.lift=max(exam().stop,state.lift)}
+ sync()
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('dialog').open)document.body.classList.remove('wide')});
+function toggleFull(){
+ const doc=document,root=doc.documentElement;
+ if(doc.fullscreenElement||doc.webkitFullscreenElement){(doc.exitFullscreen||doc.webkitExitFullscreen).call(doc)}
+ else if(root.requestFullscreen||root.webkitRequestFullscreen){
+  let p=(root.requestFullscreen||root.webkitRequestFullscreen).call(root);if(p&&p.catch)p.catch(()=>doc.body.classList.toggle('wide'))
+ }else doc.body.classList.toggle('wide')
+}
+const zoom=f=>{state.zoom=clamp(state.zoom*f,.56,2.45);request()};
+$('tabs').innerHTML=tabs.map((t,i)=>button('tab','<span class="n">0'+(i+1)+'</span>'+t,i)).join('');
+$('views').innerHTML=poseNames.map((t,i)=>button('view',t,i)).join('');
+$('panel').addEventListener('input',e=>{
+ let {id,valueAsNumber:v}=e.target;
+ if(id==='p')setTilt(v,state.b);
+ if(id==='b')setTilt(state.p,v);
+ if(id==='depth'){state.depth=v;sync()}
+ if(id==='phase'){cancel();state.phase=v;state.reverse=false;sync()}
+ if(id==='movieTime')seekFilm(v/1000);
+ if(id==='travel'){cancel();state.lift=max(exam().stop,10-v/10);sync()}
+});
+document.addEventListener('click',e=>{
+ let btn=e.target.closest('[data-act]');if(!btn)return;
+ let {act,v}=btn.dataset;v=Number(v);
+ switch(act){
+  case 'tab':openSection(v);break;
+  case 'next':if(state.tab===3)quizStart();else openSection(state.tab+1,true);break;
+  case 'view':resetCamera(v);break;
+  case 'mode':
+   cancel();state.mode=v;state.fraction=1;state.b=v===2?-4:0;state.p=v===2?8:v===1?6:0;
+   resetCamera();build();break;
+  case 'trace':
+   if(playing){cancel();sync();break}
+   if(state.fraction>=1)state.fraction=0;
+   animate('fraction',1,max(400,7400*(1-state.fraction)));break;
+  case 'restoreTri':case 'upright':setTilt(0);break;
+  case 'lock':state.lock=v===0;sync();break;
+  case 'type':setTilt([-14,14,0][v],v===2?14:0);resetCamera();break;
+  case 'contour':state.contour=!state.contour;sync();break;
+  case 'method':cancel();state.clasp=!!v;state.phase=0;state.reverse=false;resetCamera();build();break;
+  case 'crest':cancel();state.phase=50;state.reverse=false;sync();break;
+  case 'claspPlay':{
+    if(playing){cancel();sync();break}
+    if(state.phase>=99.95)state.reverse=true;
+    if(state.phase<=.05)state.reverse=false;
+    let end=state.reverse?0:100;
+    animate('phase',end,max(400,abs(end-state.phase)*38));break
+  }
+  case 'depthSet':state.depth=[.25,.5,.75][v];sync();break;
+  case 'pathPreset':setTilt([-10,0,10][v]);break;
+  case 'fixed':state.fixed=v===0;sync();break;
+  case 'enlarge':lookCloser();break;
+  case 'lesson':enterPathMode(v);break;
+  case 'direction':chooseDirection(v);break;
+  case 'freeze':seekFilm([.237,.575,.91][v]);break;
+  case 'filmAll':playFilm(true);break;
+  case 'filmOne':playFilm(false);break;
+  case 'tempo':state.movie.slow=!!v;sync();break;
+  case 'plan':switchPlan(v);break;
+  case 'trial':tryPath();break;
+  case 'rewind':cancel();state.lift=state.manual||inCompare()?10:referenceLift();sync();break;
+  case 'shape':cancel();state.relief=v!==0;state.cutSide=v===2?1:-1;state.lift=max(exam().stop,state.lift);sync();break;
+  case 'zoomIn':zoom(1.18);break;
+  case 'zoomOut':zoom(1/1.18);break;
+  case 'labels':state.labels=!state.labels;btn.setAttribute('aria-pressed',String(state.labels));request();break;
+  case 'resetView':resetCamera();break;
+  case 'reset':openSection(state.tab);break;
+  case 'full':toggleFull();break;
+  case 'exitWide':document.body.classList.remove('wide');break;
+  case 'quiz':quizStart();break;
+  case 'answer':checkQuiz(v);break;
+  case 'qnext':questionNo++;showQuiz();break;
+  case 'review':$('dialog').close();openSection(v,true);break;
+  case 'notes':showNotes();break;
+  case 'close':$('dialog').close();break
+ }
+});
+function orbit(dx,dy){
+ state.yaw=(state.yaw-dx*.43+360)%360;state.el=clamp(state.el+dy*.39,-33,89.8);
+ pressed('view',-1);request()
+}
+let fingers=new Map();
+const gap=()=>{let [a,b]=[...fingers.values()];return Math.hypot(a.x-b.x,a.y-b.y)};
+canvas.addEventListener('pointerdown',e=>{
+ if(e.pointerType==='mouse'&&e.button!==0)return;
+ canvas.setPointerCapture(e.pointerId);fingers.set(e.pointerId,{x:e.clientX,y:e.clientY})
+});
+canvas.addEventListener('pointermove',e=>{
+ let p=fingers.get(e.pointerId);if(!p)return;
+ let d=fingers.size===2?gap():0,dx=e.clientX-p.x,dy=e.clientY-p.y;
+ p.x=e.clientX;p.y=e.clientY;
+ if(d>4)zoom(gap()/d);else if(fingers.size===1)orbit(dx,dy)
+});
+for(let name of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(name,e=>fingers.delete(e.pointerId));
+canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(exp(-clamp(e.deltaY,-130,130)*.00195))},{passive:false});
+canvas.addEventListener('keydown',e=>{
+ if(!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','+','=','-','0','Home'].includes(e.key))return;
+ e.preventDefault();if(e.key==='Home'||e.key==='0')resetCamera();
+ else if(e.key==='-'||e.key==='='||e.key==='+')zoom(e.key==='-'?.84:1.19);
+ else orbit(e.key==='ArrowLeft'?-15:e.key==='ArrowRight'?15:0,e.key==='ArrowUp'?15:e.key==='ArrowDown'?-15:0)
+});
+const quiz=[
+ [0,'只拖动画面旋转视角，模型与观测杆的夹角保持不变。导线会怎样？',['沿牙面向龈方移动','仍经过原来的牙面接触点','变成牙长轴方向的直线'],1,'眼睛换了位置，观测方向没有改变。改变模型与观测杆的夹角，才会改变相切点。','127'],
+ [1,'缺隙在右，基牙向右倾斜，右侧导线比左侧高。属于哪一型？',['Ⅰ 型，远缺隙侧倒凹较大','Ⅲ 型，两侧倒凹都明显','Ⅱ 型，近缺隙侧倒凹较大'],2,'先找缺隙，再比较导线。本题右侧就是近缺隙侧，较高的导线下方有较大的倒凹区。','127～128'],
+ [2,'量尺侧杆和圆盘边缘同时接触牙面。0.25 mm 表示哪段距离？',['垂直于就位道的水平距离','沿侧杆向龈方的距离','沿牙面从导线到臂尖的弧长'],0,'水平倒凹深度是牙面测量点到平行于就位道、经过导线的切线的距离。沿侧杆方向量到的是龈向距离。','128'],
+ [2,'其他条件合适时，教材中冷弯不锈钢丝卡环的倒凹深度示例是哪一档？',['0.25 mm','0.50 mm','0.75 mm'],2,'教材分别以钴铬合金铸造卡环约 0.25 mm、贵金属合金卡环约 0.50 mm、冷弯不锈钢丝卡环约 0.75 mm 举例。设计时还要看弹性、长度和截面。','128'],
+ [3,'前牙缺失且唇侧组织倒凹较大，教材举例可采用哪种调整？',['模型前倾，由后向前就位','模型后倾，由前向后就位','只转动观察视角，保持就位方向'],1,'模型适当后倾，使义齿由前向后就位，有助于减少唇侧组织的阻挡。还要结合其他基牙和基托边界。','129～130'],
+ [3,'沿拟定就位道试戴时，刚性部件被基牙阻挡。接下来应怎样判断？',['加大力量让刚性部件进入倒凹','只要有一个卡环能固位即可','重新检查共同就位道和相关部件外形'],2,'所有刚性部件都要能通过。固位臂的弹性末端可以跨过导线进入适量倒凹，两者作用不同。','128～130']
+];
+let questionNo=0,answers=[];
+function openDialog(title,body){
+ cancel();sync();set('diagTitle',title);dom('dialogBody',body);
+ if(!$('dialog').open)$('dialog').showModal();
+ $('dialog').scrollTop=0
+}
+function quizStart(){questionNo=0;answers=[];showQuiz()}
+function showQuiz(){
+ if(questionNo>=quiz.length){
+  let misses=quiz.map((a,i)=>answers[i]===a[3]?-1:i).filter(i=>i>=0);
+  openDialog('练习结果','<h3>答对 '+(quiz.length-misses.length)+' / '+quiz.length+' 题</h3>'+(misses.length?'<p>可回到相应模型，再看一次。</p>'+misses.map(i=>button('review','第 '+(i+1)+' 题 · '+tabs[quiz[i][0]]+icon('next'),quiz[i][0],'opt')).join(''):'<p>试着给同桌演示一次，从调整模型、画导线到量倒凹，再解释义齿为什么会受阻。</p>')+'<div class="bar">'+button('close','返回模型')+button('quiz','再练一次')+'</div>');return
+ }
+ let [i,q,opts]=quiz[questionNo];
+ openDialog('随堂练习　'+(questionNo+1)+' / '+quiz.length+'　·　'+tabs[i],'<h3>'+q+'</h3>'+opts.map((o,j)=>button('answer','<b>'+'ABC'[j]+'</b>'+o,j,'opt')).join('')+'<div id="feedback" aria-live="polite"></div>')
+}
+function checkQuiz(v){
+ if(answers[questionNo]!==undefined)return;
+ let [i,q,opts,k,detail,page]=quiz[questionNo];answers.push(v);
+ document.querySelectorAll('.opt').forEach((e,j)=>{e.disabled=true;if(j===k)e.classList.add('good');else if(j===v)e.classList.add('bad')});
+ dom('feedback','<p><b>'+(v===k?'回答正确':'正确选项为 '+'ABC'[k])+'</b>　'+detail+'</p><div class="bar">教材第 '+page+' 页'+button('qnext',(questionNo+1===quiz.length?'查看结果':'下一题')+icon('next'))+'</div>');document.querySelector('[data-act="qnext"]').focus()
+}
+function showNotes(){
+ openDialog('《口腔修复学》第 9 版 · 第五章 第三节','<h3>可摘局部义齿的模型观测</h3>'+
+ '<p><b>第 126～127 页　模型观测与记录</b><br>见图 5-3-1 至图 5-3-3。选定模型位置，检查平行关系，描记导线。三点定位用于再次装回模型时找回同一观测方向。</p>'+
+ '<p><b>第 127～128 页　导线与倒凹</b><br>见图 5-3-4。导线也称观测线。应区分固位可利用的倒凹和仅因改变观测角度而显出的倒凹。倾斜模型本身不能保证获得有效固位。</p>'+
+ '<p><b>第 128～130 页　共同就位道</b><br>见图 5-3-5 至图 5-3-7。均凹法又称平均倒凹法，可参考两端基牙长轴夹角的平分线。调凹法使可利用的倒凹适当集中。除固位和稳定外，还要兼顾摘戴方便及美观。</p><p><b>下颌示例的方向</b><br>平放时由上向下就位。前倾时模型前端降低，义齿由后向前就位。后倾时模型后端降低，义齿由前向后就位。前后牙均缺失时可考虑适当后倾，以减少前牙人工牙与邻牙间的空隙。</p>'+
+ '<p><b>方向动画</b><br>点“三种连播”依次观看前倾、后倾、平放。点模型下方的小图可单独演示，点进度条下的文字可停在关键位置。换视角时，模型和就位道一起转动。为单独演示方向，三段使用同一副两侧刚性片下缘均已内收的示意义齿。10° 是演示角度。</p>'+
+ '<p><b>课堂操作</b><br>拖动或用方向键旋转，滚轮、双指或加减键缩放。标签按钮隐藏引线，回转箭头还原视角。转到咬合面时，杆或就位箭头会沿视线缩短。</p>'+
+ '<p><b>示意范围</b><br>牙形参考《画牙图册》右下颌 44、45、46 的多面图。45 为人工牙。对照图取磨牙邻面的同一剖面。示例仅将义齿刚性片下缘内收，保留基牙形态。倾角和刚性片改形幅度仅供比较，不能作为临床设计参数。卡环演示用几何位移说明弹性变形。剖面数据由示意牙面计算，试戴只检查两侧刚性片与相邻牙面的几何干扰，未作材料力学、黏膜受力和完整义齿模拟。仅供教学。</p>'+button('close','回到模型','','action'))
+}
+$('dialog').addEventListener('click',e=>{if(e.target!==$('dialog'))return;let r=$('dialog').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('dialog').close()});
+canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();cancel()});
+canvas.addEventListener('webglcontextrestored',()=>{sceneCache.clear();initGL();sync()});
+openSection(['#path','#motion'].includes(location.hash)?3:0);new ResizeObserver(resize).observe(slot);resize();
+
+</script>
+</body>
+</html>
