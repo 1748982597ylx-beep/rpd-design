@@ -1,0 +1,1605 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>全口义齿的平衡咬合 | 呼伦贝尔新羊羊</title>
+<meta name="author" content="呼伦贝尔新羊羊">
+<meta name="description" content="用上下颌全口义齿模型观察正中、前伸及侧方平衡。查看接触点与五因素的相互关系，练习排牙和选磨。">
+<meta name="theme-color" content="#086f68">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2252%22%20height%3D%2254%22%20viewBox%3D%220%200%2052%2054%22%20fill%3D%22none%22%20aria-hidden%3D%22true%22%3E%3Crect%20x%3D%220%22%20y%3D%221%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2216%22%20fill%3D%22%23086f68%22%2F%3E%3Cg%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M26%2013C19%209%2012%2011%2012%2019C12%2024%2015%2026%2016%2032C17%2043%2021%2046%2023%2037C25%2029%2027%2029%2029%2037C32%2046%2035%2043%2036%2032C37%2026%2040%2024%2040%2019C40%2012%2034%209%2026%2013ZM26%2013L30%2015%22%20stroke%3D%22white%22%20stroke-width%3D%222.45%22%2F%3E%3Cpath%20d%3D%22M7%2027Q18%2023%2027%2026T45%2023%22%20stroke%3D%22%23f9b26f%22%20stroke-width%3D%222.9%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<style>*{box-sizing:border-box}
+:root{font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;--ink:#123342;--deep:#284753;--soft:#496572;--green:#006e66;--line:#d6e3e6;--pale:#e8f6f3;--muted:#627e87;--size:clamp(14px,1.07vw,18px);color:var(--ink);background:#eef4f5;font-variant-numeric:tabular-nums}
+body,p,h1,h2,h3,h4{margin:0}
+button,input{font:inherit;color:inherit;cursor:pointer}
+button{background:#fff;border:1px solid #cedfe1;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 15px;line-height:1.35;color:var(--deep);min-height:40px;font-weight:570;font-size:15px;touch-action:manipulation;transition:background .16s,border-color .16s}
+button:hover{background:#eef9f7;border-color:#b2d6d4}
+button:active{transform:translateY(1px)}
+button:focus-visible,canvas:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #de9226;outline-offset:2px}
+button:disabled{cursor:default;transform:none}
+i{display:inline-flex;flex:none;align-items:center;justify-content:center}
+i svg{display:block;width:18px;height:18px;flex:none}
+#course{width:min(100%,1710px);padding:0 clamp(18px,3.45vw,64px) 9px;margin:auto}
+header,.brand,.imprint,.headTools,.row,.top,.sheetTop,footer,.trackLabel,.ref,.deck,.readout,.actions,.credit,.seg,.tools,#legend,#legend span{display:flex;align-items:center}
+header,.row,.top,footer,.trackLabel,.sheetTop{justify-content:space-between}
+header{padding:clamp(12px,2.1vh,24px) 0;gap:10px}
+.brand{gap:14px}.brand>svg{width:51px;height:auto}
+.imprint{gap:.7em;letter-spacing:.045em;color:var(--soft);font-size:clamp(12px,.91vw,15px)}
+.imprint b{font-weight:700;color:var(--green);font-size:1.06em;letter-spacing:.07em}
+.imprint span:before{content:"";display:inline-block;margin-right:.7em;vertical-align:-.04em;width:1px;height:.94em;background:#a5bfbe}
+h1{font-size:clamp(22px,1.91vw,31px);line-height:1.38;letter-spacing:.01em;margin-top:2px}
+.headTools{gap:9px}.headTools button{color:var(--green);gap:0;min-height:42px}.headTools button i{margin-right:6px}
+.headTools .square{min-width:42px;padding:6px}.headTools .square i{margin:0}
+main{background:white;border-radius:21px;border:1px solid #d1e1e3;overflow:clip;box-shadow:0 4px 16px #14464e04}
+nav{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+nav button{border:0;border-radius:0;position:relative;gap:14px;background:white;padding:14px 6px;text-align:left;line-height:1.4;color:#455f6a}
+nav button:not(:first-child):before{content:"";position:absolute;left:0;height:50%;width:1px;background:var(--line)}
+nav svg{width:55px;height:39px}
+nav b{display:block;font-size:clamp(17px,1.29vw,22px);letter-spacing:.045em}
+nav small{display:block;font-size:clamp(12px,.94vw,16px);font-weight:490;color:var(--soft)}
+nav [aria-pressed=true]{color:var(--green);background:#f1faf8;box-shadow:inset 0 -3px #00867b}
+nav [aria-pressed=true] small{color:var(--green)}
+.board{display:grid;grid-template-columns:minmax(0,1fr) clamp(383px,31vw,505px);min-height:clamp(550px,calc(100svh - 213px),945px)}
+#stage{display:flex;flex-direction:column;min-width:0;position:relative;isolation:isolate;background:radial-gradient(ellipse at 51% 40%,#fcfefe 5%,#ebf4f5 67%,#e1eef0 100%)}
+#stage:before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(#356b741a .88px,transparent .93px);background-size:18px 18px;mask-image:linear-gradient(to top,#000,transparent 93%)}
+.top{gap:7px;padding:16px 20px 0;color:var(--soft);font-size:14px;line-height:1.35}
+#modelname{display:block;font-weight:620;color:#2f5767;font-size:clamp(14px,1.05vw,18px)}
+.credit{color:#47787a;margin-top:4px;font-weight:600;gap:.27em;font-size:clamp(11px,.88vw,15px);letter-spacing:.06em;line-height:1.22;user-select:none;pointer-events:none}
+.credit svg{width:1.45em;height:1.28em}
+.seg,.tools{border:1px solid var(--line);padding:3px;border-radius:11px;background:#ffffffef;gap:3px}
+.seg button,.tools button{border:none;padding:6px 10px;min-height:33px;font-size:14px;border-radius:7px;white-space:nowrap}
+button[aria-pressed=true]:not(nav button){background:#def2ee;color:#016c63;font-weight:660}
+.tools{flex-direction:column;position:absolute;right:15px;top:44%;transform:translateY(-50%);box-shadow:0 2px 7px #184e5305}
+.tools button{width:35px;height:34px;padding:0}
+#scene{width:100%;flex:1;min-height:325px;position:relative;overflow:hidden}
+canvas,#anno{position:absolute;inset:0;width:100%;height:100%;display:block}
+canvas{touch-action:none;cursor:grab;outline-offset:-3px!important}
+canvas:active{cursor:grabbing}#anno{pointer-events:none;overflow:hidden}
+.readout{justify-content:center;gap:9px;margin:3px 9px;color:#153e4d;min-height:32px;text-align:center}
+#flag{background:#ffeddf;color:#93401e;font-weight:650;font-size:13px;border-radius:6px;padding:3px 10px;flex:none}
+.fixed #flag{background:#d2eee6;color:#00675c}
+.readout strong{font-size:clamp(14px,1.1vw,19px);font-weight:620;line-height:1.4}
+#legend{font-size:13px;color:#405865;justify-content:center;gap:18px;padding:7px 0 13px;font-weight:550}
+#legend span{gap:6px}#legend span:before{content:"";width:14px;height:10px;display:block;background:#32a79f;border-radius:3px}
+#legend .push:before{background:#c64c28;width:18px;border-radius:0;height:11px;clip-path:polygon(0 37%,55% 37%,55% 0,100% 50%,55% 100%,55% 64%,0 64%)}
+#legend .axis:before,#legend .origin:before{height:0;width:22px;background:transparent;border-radius:0;border-top:3px dashed #6954ad}
+#legend .origin:before{border-color:#54697b}
+#legend .move:before{background:#325ab2;width:9px;height:9px;border-radius:50%}
+#legend [hidden]{display:none}
+.deck{padding:12px 20px;gap:20px;background:#f6fbfb;border-top:1px solid #d6e5e6}
+.track{flex:1;min-width:0}.trackLabel{font-size:13.5px;font-weight:540;color:#365563;line-height:1.3}
+.track b{color:var(--green)}
+input[type=range]{display:block;appearance:none;width:100%;min-width:0;margin:1px 0 0;height:23px;background:transparent;touch-action:pan-y}
+input::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(to right,#078379 var(--val),#d8e6e8 var(--val))}
+input::-webkit-slider-thumb{appearance:none;width:19px;height:19px;border:4px solid #01776b;border-radius:50%;background:#fff;margin-top:-6.5px;box-shadow:0 2px 6px #15434029}
+input::-moz-range-track{height:6px;background:#d2e3e7}input::-moz-range-progress{background:var(--green);height:6px}
+.solid{background:#00776e;color:white;border-color:#00776e;font-weight:650}
+.solid:hover{background:#00685f;color:white;border-color:#00685f}
+#play{min-width:128px}
+aside{border-left:1px solid var(--line);padding:clamp(18px,1.85vw,32px);display:flex;flex-direction:column;gap:clamp(12px,1.74vh,22px);min-width:0;font-size:var(--size);line-height:1.67}
+.ref{font-size:.93em;gap:7px;color:var(--green);font-weight:590}
+h2{font-size:clamp(21px,1.64vw,28px);line-height:1.36;letter-spacing:.01em;margin:-.18em 0}
+aside p{color:#365362}aside b{color:var(--green)}
+#variants:empty{display:none}
+#variants{display:flex;flex-direction:column;gap:7px}aside .seg button{flex:1;min-width:0;white-space:normal;min-height:38px;padding:6px 3px;font-size:.975em}
+#mechanics{border-radius:13px;background:#f1f7f7;padding:12px 14px;display:flex;flex-direction:column;gap:6px;line-height:1.55;color:#294c58;font-size:.964em}
+#diagram{display:grid;place-items:center}#diagram svg{width:100%;height:clamp(88px,12.1vh,139px);overflow:visible}
+#mechanism strong{color:#0a635f}
+.plan{border-top:1px solid #e1eaec;padding-top:12px;flex:1;display:flex;flex-direction:column;gap:10px}
+h3{font-size:1.11em;line-height:1.35}
+.row button,footer button{min-height:25px;padding:0 1px;background:transparent;color:var(--green);border:none;font-size:.94em;gap:2px}
+.row button svg{width:15px}
+.actions{gap:9px}
+.actions button{flex:1;min-height:44px;padding:9px 6px;font-size:1em}
+footer{font-size:13px;color:#506973;margin:9px 2px 0;gap:12px}
+footer button{flex:none;font-size:13px;gap:5px}
+dialog{border:0;max-width:min(680px,95vw);width:670px;padding:0;border-radius:19px;color:var(--ink);max-height:88svh;box-shadow:0 20px 80px #05253540}
+dialog::backdrop{background:#17394480;backdrop-filter:blur(4px)}
+.sheetTop{padding:15px 24px;background:white;border-bottom:1px solid #d4e3e5;position:sticky;top:0;gap:6px;z-index:2}
+.sheetTop strong{font-size:19px}
+.sheetTop button{padding:5px;min-width:32px;min-height:32px}
+#dialogBody{padding:18px 24px 24px;font-size:16px;line-height:1.74;color:#36525f}
+#dialogBody h3{color:var(--green);font-size:18px;line-height:1.55;margin-bottom:6px}
+#dialogBody h3:not(:first-child){margin-top:1em}
+#dialogBody b{color:#174859}#dialogBody p+p{margin-top:8px}
+#dialogBody .ans{display:flex;width:100%;text-align:left;justify-content:flex-start;margin-top:9px;padding:12px 14px;min-height:45px}
+#dialogBody .yes{background:#def4ef;border-color:#369283}
+#dialogBody .no{background:#ffefe9;border-color:#d48b6c}
+#dialogBody .solid{margin-top:16px;min-width:140px}
+#dialogBody .sub{font-size:14px;color:#58717b}
+#dialogBody a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+#dialogBody .feedback{margin:14px 0 0;background:#f1f7f7;border-radius:10px;padding:14px}
+body.wide #course,:fullscreen #course{max-width:none;padding-inline:1.3vw}
+body.wide header,.wide footer{padding-block:5px}
+@media(max-height:830px) and (min-width:901px){
+ header{padding:9px 0}.brand>svg{width:43px}h1{font-size:22px}.imprint{font-size:11.5px}
+ nav button{padding:8px 5px}.board{min-height:max(510px,calc(100svh - 179px))}
+ aside{padding:16px 21px;gap:10px;font-size:14.5px;line-height:1.57}
+ .top{padding:11px 16px 0}.plan{gap:7px;padding-top:9px}
+ #diagram svg{height:91px}#mechanics{padding:9px 11px;gap:4px}
+ .deck{padding:10px 16px}.actions button{min-height:40px}
+ aside .seg button{min-height:34px}footer{margin-top:6px}
+}
+@media(max-width:1170px){
+ #course{padding-inline:14px}.board{grid-template-columns:minmax(0,1fr) 364px}
+ .top{padding-inline:12px}#views button{font-size:13px;padding:5px 7px}
+ aside{padding-inline:17px}.deck{padding-inline:11px;gap:12px}
+ .tools{right:7px}.tools button{width:31px;height:31px}
+}
+@media(max-height:744px) and (min-width:901px){
+ header{padding:7px 0}h1{font-size:21px}.brand>svg{width:40px}nav svg{width:48px;height:34px}
+ nav button{padding:6px 4px}.board{min-height:max(489px,calc(100svh - 163px))}
+ aside{font-size:14px;padding-block:13px;gap:8px}#mechanics{padding-block:8px}#diagram svg{height:79px}
+ .deck{padding-block:7px}.plan{padding-top:7px;gap:6px}
+ .actions button{min-height:39px}#legend{padding-bottom:8px}#course{padding-bottom:3px}
+}
+@media(max-width:900px){
+ header{padding:11px 0}.brand{gap:8px}.brand>svg{width:40px}.imprint{font-size:11px}h1{font-size:21px}.chapter{display:none}
+ .headTools{gap:6px}.headTools button{padding:6px 9px;min-height:37px}
+ nav button{padding:9px 0;gap:7px}nav b{font-size:16px}nav svg{width:41px;height:31px}
+ .board{display:block}
+ #stage{height:clamp(405px,54svh,620px);position:sticky;top:0;z-index:4;box-shadow:0 3px 6px #20475409}
+ #scene{min-height:0}.top{padding-top:9px}#legend{padding:4px 0 9px;gap:14px}
+ .deck{padding-block:8px}aside{border:0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;align-content:start;align-items:start;gap:10px 20px;font-size:15px;padding:17px}
+ .ref,h2,#why,#variants{grid-column:1}#mechanics{grid-column:2;grid-row:1/5;align-self:stretch;justify-content:center}
+ .plan,.actions{grid-column:1/-1}.plan{padding-top:10px}aside *{scroll-margin-top:56svh}
+}
+@media(max-width:660px){
+ #course{padding:0 7px 9px}header{padding:9px 3px}.brand>svg,.headTools span{display:none}.imprint{font-size:10px;gap:.45em;letter-spacing:.01em}
+ .imprint span:before{margin-right:.48em}h1{font-size:clamp(15px,4.2vw,21px)}.headTools{gap:4px}
+ .headTools button{font-size:13px;padding:6px;min-height:34px}.headTools button i{display:none}.headTools .square{display:none}
+ main{border-radius:15px}nav button{padding:8px 1px;gap:4px}nav svg{width:clamp(24px,7.8vw,41px);height:24px}nav b{font-size:14px}nav small{display:none}
+ #modelname{font-size:12px}.credit{font-size:10px;margin-top:2px}.top{gap:3px;padding:8px 8px 0}
+ #views{gap:1px;padding:2px}#views button{font-size:12px;min-height:30px;padding:4px 6px}
+ #stage{height:clamp(348px,52svh,485px)}.tools{right:4px;gap:1px;top:45%;padding:2px}
+ .tools button{width:26px;height:28px;min-height:28px}.tools svg{width:16px;height:16px}.tools .zoom{display:none}
+ .readout{gap:6px;margin:0 3px;min-height:24px}.readout strong{font-size:12px}#flag{font-size:11px;padding:3px 6px}
+ #legend{font-size:11px;gap:10px;padding:4px 3px 7px}#legend span{gap:4px}#legend .axis:before,#legend .origin:before{width:15px;border-width:2px}
+ .deck{gap:10px;padding:6px 9px}.deck button{min-height:36px;font-size:13px;padding:5px 8px}#play{min-width:92px}.trackLabel{font-size:11.5px}
+ input[type=range]{height:20px;margin:0}input::-webkit-slider-thumb{width:17px;height:17px}
+ aside{display:flex;gap:10px;padding:14px;align-items:stretch;font-size:14.5px}
+ aside .seg button{min-height:38px}#variants{gap:8px}h2{font-size:20px;margin:0}
+ #diagram svg{height:102px}.plan{gap:9px}#mechanics{padding:10px 12px}
+ footer{gap:6px;font-size:11px;line-height:1.4}footer button{font-size:11px}.sheetTop{padding:11px 14px}.sheetTop strong{font-size:16px}
+ #dialogBody{font-size:15px;padding:14px}#dialogBody h3{font-size:16px}
+}
+@media(max-width:360px){
+ header{gap:2px}.headTools button{font-size:12px;padding-inline:5px}
+ #modelname{font-size:11px}#views button{font-size:11px;padding:4px}
+ #legend{gap:7px;font-size:10.5px}.readout strong{font-size:11.5px}
+}
+@media(max-height:601px) and (max-width:900px){#stage{position:relative;min-height:383px}}
+button>svg:not(nav svg){width:18px;height:18px;flex:none}#diagram svg{overflow:hidden}
+@media(max-height:810px) and (min-width:901px){
+ aside{gap:9px;padding:14px 19px}#diagram svg{height:82px}
+ #variants{gap:5px}#variants button{min-height:32px}
+ .plan{padding-top:8px;gap:7px}.ref{font-size:13px}
+}
+@media(max-height:740px) and (min-width:901px){
+ aside{gap:8px;padding:13px 16px}#diagram svg{height:74px}#mechanics{gap:2px;padding:6px 10px}
+}
+
+nav{grid-template-columns:repeat(5,1fr)}
+nav button{gap:10px}nav b{font-size:clamp(16px,1.23vw,22px);letter-spacing:.014em}nav svg{width:48px}
+#stage{overflow:hidden}#stage .top{z-index:2}
+#scene{min-height:295px}
+#legend span:before{height:10px;width:10px;border-radius:50%}
+#legend .normal:before{background:#007b70}
+#legend .free:before{height:8px;width:8px;border:2px solid #547283;background:#fff}
+#legend .balance:before{background:#6150a7}
+#legend .bad:before{background:#bc4b22}
+#legend .dir:before{width:19px;height:10px;border-radius:0;background:#23549d;clip-path:polygon(0 36%,57% 36%,57% 0,100% 50%,57% 100%,57% 64%,0 64%)}
+#flag{background:#d9efea;color:#00645c}
+.notice #flag{background:#feeddd;color:#983f17}
+#diagram svg{height:clamp(134px,17.3vh,178px)}
+#mechanics{padding:10px 13px;gap:3px}
+#mechanism{font-size:.955em;line-height:1.55}
+#methods:not(:empty){display:grid;gap:5px}
+#methods:empty{display:none}
+#stops{display:flex;align-items:center;justify-content:space-between}
+#stops button{padding:2px 1px;min-height:20px;font-size:12.5px;font-weight:540;border:none;background:transparent;color:#46616c;line-height:1.22}
+#stops button:hover{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.deck{padding-block:11px}.deck button{min-height:42px}
+#play{min-width:130px}
+#tip .warn{color:#ae411d}
+aside{gap:clamp(10px,1.47vh,20px);line-height:1.63}
+aside h2{font-size:clamp(20px,1.52vw,26px)}
+aside .seg button{font-size:.947em}
+#compare{color:#08665f}
+#quint[hidden]{display:none}
+.theory #scene,.theory #stage>.top,.theory #stage>.readout,.theory #stage>#legend,.theory #stage>.deck{display:none}
+@media(max-height:840px) and (min-width:901px){
+ #diagram svg{height:124px}
+ #mechanics{padding:7px 12px}.deck{padding-block:8px}
+ aside{font-size:14px;line-height:1.54;gap:9px;padding:15px 19px}
+ .plan{padding-top:8px;gap:7px}
+ aside .seg button{min-height:32px;font-size:13.8px}
+ .top{padding-top:12px}
+}
+@media(max-height:744px) and (min-width:901px){
+ #diagram svg{height:112px}
+ aside{padding:12px 16px;gap:7px;font-size:13.8px}aside .seg button{min-height:31px;font-size:13.5px}
+ .plan{gap:6px;padding-top:6px}.ref{font-size:12.5px}
+}
+@media(max-width:1170px){nav button{gap:5px}nav svg{width:42px}aside{padding-inline:15px}.top{gap:5px}#views button{padding-inline:6px}}
+@media(max-width:900px){
+ .board{position:relative}#scene{min-height:0}
+ #stage{height:clamp(409px,56svh,675px)}.deck{padding-block:7px}
+ aside{gap:11px 15px}
+ nav svg{width:35px}nav b{font-size:14.8px}nav small{font-size:11px}
+ .top{padding-top:8px}aside *{scroll-margin-top:57svh}
+ #diagram svg{height:142px}.actions{align-self:stretch}
+}
+@media(max-width:740px){nav small{display:none}nav button{flex-direction:column;gap:2px;padding:7px 0}nav svg{width:37px;height:26px}nav b{font-size:clamp(11px,3.23vw,14px);font-weight:610;letter-spacing:0}}
+@media(max-width:660px){
+ .imprint{font-size:10.7px}.headTools button{padding-inline:7px}
+ .readout strong{font-size:clamp(11.5px,3.15vw,14px)}
+ #legend{gap:11px}
+ #stage{height:clamp(343px,50.5svh,482px)}
+ #modelname{font-size:11.5px;letter-spacing:0}.credit{font-size:10.5px}
+ .seg#views button{padding-inline:5px}
+ .deck{padding:5px 8px;gap:9px}.deck button{min-height:37px}
+ #play{min-width:89px}#play svg{width:16px}#stops button{font-size:10.8px;min-height:16px}
+ aside *{scroll-margin-top:54svh}
+ #diagram svg{height:144px}#mechanics{padding:9px 12px}
+}
+@media(max-width:368px){
+ .deck{gap:6px}.deck button{padding:5px 6px;font-size:12px}#play{min-width:77px;gap:3px}
+ #modelname{font-size:10.7px}#views.seg button{font-size:10.6px;padding:4px}
+ #legend{gap:7px}#diagram svg{height:121px}
+ #stops button{font-size:10.5px}aside{padding-inline:12px}nav b{font-size:11px}
+}
+@media(max-height:600px) and (max-width:900px){#stage{position:relative;min-height:369px}}
+#quint{display:flex;flex-direction:column;justify-content:space-between;flex:1;padding:20px clamp(18px,2.3vw,45px);gap:13px}
+.qtop{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.qtop>div>strong{font-size:clamp(18px,1.46vw,24px);letter-spacing:.01em}
+.qtop .seg button{font-size:15px;padding-inline:15px}
+.instruction{text-align:center;font-size:15px;color:#3d606e;font-weight:550}
+.fraction{display:flex;flex:1;flex-direction:column;justify-content:center;gap:17px}
+.frow{display:flex;align-items:center;justify-content:center;gap:clamp(8px,1.42vw,28px)}
+.rule{height:2.5px;width:97%;max-width:694px;margin:0 auto;border-radius:2px;background:#3e6571}
+.frow>b{color:#67848e;font-size:20px}
+.factor{display:flex;flex-direction:column;gap:5px;padding:11px 4px;border-radius:14px;width:28%;max-width:190px;border:1.5px solid #c4dadc;font-size:clamp(15px,1.23vw,20px);min-width:0}
+.factor span{color:#234451;font-weight:600}
+.factor svg:not(nav svg){width:94%;height:clamp(50px,7.7vh,85px);display:block}
+.factor.primary{border-color:#04746c;box-shadow:inset 0 0 0 1px #04746c}
+.factor.paired{border-color:#77a6ae}
+.factor .up{color:#007362}.factor .down{color:#39589d}
+.factor strong{font-size:.91em}
+.theory #stage{background:#f0f7f7}
+.ruleNote{display:flex;gap:6px;align-items:center;justify-content:space-around;text-align:center;font-size:clamp(12px,1.01vw,16px);color:var(--soft)}
+.ruleNote b{margin-left:6px;color:var(--green)}
+#methods .seg.pairOptions{display:grid;grid-template-columns:1fr 1fr}
+.theory #diagram svg{height:clamp(75px,10vh,117px)}
+@media(min-width:901px) and (max-height:790px){
+ .fraction{gap:12px}#quint{padding-block:15px}.factor{padding:9px 4px;gap:4px}
+}
+@media(max-width:900px){
+ .theory #stage{height:clamp(377px,53svh,520px)}
+ .fraction{gap:10px}.factor{gap:2px;padding:7px 2px}
+ .factor svg:not(nav svg){height:50px}#quint{gap:7px;padding:11px 15px}
+ .qtop>div>strong{font-size:16px}.instruction{font-size:13.5px}
+ .qtop .seg button{font-size:13.5px;padding-inline:10px}
+}
+@media(max-width:660px){
+ .frow{gap:4px}.frow>b{font-size:13px}
+ .factor{width:30%;padding:7px 1px;font-size:clamp(11.2px,3.3vw,15.5px);gap:3px;border-radius:9px}
+ .qtop .seg button{padding-inline:7px}
+ .factor svg:not(nav svg){height:clamp(32px,5.1vh,52px)}
+ .theory #stage{height:clamp(352px,50.5svh,450px)}
+ .ruleNote{font-size:11px}.ruleNote b{display:block;margin:0}
+ .instruction{font-size:12px}#quint{padding:10px 7px}.fraction{gap:9px}.qtop>div>strong{font-size:15px}
+}
+
+@media(max-width:368px){.actions button{font-size:12px;gap:3px;padding-inline:3px}.actions svg{width:14px}}
+</style>
+</head>
+<body>
+<div id="course">
+<header>
+ <div class="brand"><svg width="52" height="54" viewBox="0 0 52 54" fill="none" aria-hidden="true"><rect x="0" y="1" width="52" height="52" rx="16" fill="#086f68"/><g stroke-linecap="round" stroke-linejoin="round"><path d="M26 13C19 9 12 11 12 19C12 24 15 26 16 32C17 43 21 46 23 37C25 29 27 29 29 37C32 46 35 43 36 32C37 26 40 24 40 19C40 12 34 9 26 13ZM26 13L30 15" stroke="white" stroke-width="2.45"/><path d="M7 27Q18 23 27 26T45 23" stroke="#f9b26f" stroke-width="2.9"/></g></svg><div><div class="imprint"><b>呼伦贝尔新羊羊</b><span>口腔修复学 · 第 9 版</span><span class="chapter">第六章 第五节</span></div>
+ <h1>全口义齿的平衡咬合</h1></div></div>
+ <div class="headTools"><button data-act="notes"><i data-ico="book"></i><span>教材</span>要点</button><button data-act="quiz"><i data-ico="quiz"></i><span>随堂</span>练习</button><button class="square" data-act="full" aria-label="全屏演示" title="全屏演示"><i data-ico="full"></i></button></div>
+</header>
+<main>
+ <nav id="tabs" aria-label="选择平衡咬合学习内容"></nav>
+ <div class="board">
+  <section id="stage" aria-label="三维动态模型">
+   <div class="top"><div><b id="modelname"></b><div class="credit" aria-hidden="true"><svg viewBox="0 0 32 30" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12c-3-2-2-7 2-7 2-4 6-4 8-2 3-2 6-1 7 3 4 1 3 6-1 7-2 1-4 0-5-1-2 2-5 2-7 0-1 .8-3 .9-4 0Z"/><path d="M6 11C2 11 1 15 2 18c2 1 4 0 6-3m18-4c4 0 5 4 4 7-2 1-4 0-6-3M8 13c0 7 1 14 8 14s8-7 8-14M12 17v1m8-1v1m-5 3 1 1 1-1"/></svg>呼伦贝尔新羊羊</div></div><div id="views" class="seg"></div></div>
+   <div id="scene">
+    <canvas id="gl" tabindex="0" aria-label="拖动旋转模型，滚轮或双指缩放，按 Home 还原视角"></canvas>
+    <svg id="anno" aria-hidden="true"></svg>
+    <div class="tools">
+     <button class="zoom" data-act="plus" title="放大" aria-label="放大"><i data-ico="plus"></i></button>
+     <button class="zoom" data-act="minus" title="缩小" aria-label="缩小"><i data-ico="minus"></i></button>
+     <button data-act="tags" title="显示或隐藏标注" aria-label="显示或隐藏标注" aria-pressed="true"><i data-ico="tag"></i></button>
+     <button data-act="home" title="还原视角" aria-label="还原视角"><i data-ico="reset"></i></button>
+    </div>
+   </div>
+   <div id="quint" hidden></div>
+   <div class="readout"><span id="flag"></span><strong id="result"></strong></div>
+   <div id="legend"><span class="normal">接触</span><span class="free">未接触</span><span class="bad">早接触</span><span class="dir">下颌运动</span></div>
+   <div class="deck">
+    <button data-act="play" class="solid" id="play"></button>
+    <div class="track"><div class="trackLabel"><label for="amount" id="actionName">咬合进度</label><b id="value"></b></div><input type="range" id="amount" min="0" max="1000" step="1" value="1000">
+    <div id="stops"></div></div>
+    <button data-act="slow" aria-pressed="false" class="slow">慢放</button>
+   </div>
+  </section>
+  <aside>
+   <div class="ref"><i data-ico="book"></i><span id="page"></span></div>
+   <h2 id="title"></h2>
+   <p id="why"></p>
+   <div id="variants"></div>
+   <div id="mechanics"><div id="diagram"></div><div id="mechanism"></div></div>
+   <section class="plan">
+    <div class="row"><h3 id="focus"></h3><button id="detail" data-act="detail">展开讲解<i data-ico="next"></i></button></div>
+    <div id="methods"></div>
+    <p id="tip"></p>
+   </section>
+   <div class="actions"><button id="compare" data-act="compare"></button><button id="next" class="solid" data-act="next"></button></div>
+  </aside>
+ </div>
+</main>
+<footer><span>解剖式全口义齿教学模型 · 接触点为示意，间隙及翘动适度放大。拖动可旋转，双指或滚轮可缩放。</span><button data-act="reset"><i data-ico="reset"></i>重置本节</button></footer>
+</div>
+<dialog id="sheet"><div class="sheetTop"><strong id="dialogTitle"></strong><button data-act="close" aria-label="关闭"><i data-ico="close"></i></button></div><div id="dialogBody"></div></dialog>
+<noscript>请在启用 JavaScript 的浏览器里打开三维课件。</noscript>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), canvas=$('gl'), slot=$('scene'), svg=$('anno');
+const {sin,cos,sqrt,abs,min,max,exp,atan2,acos,PI,pow,tan}=Math, TAU=2*PI,rad=PI/180;
+const clamp=(a,b,c)=>min(c,max(a,b)),lerp=(a,b,t)=>a+(b-a)*t,SQ=x=>x*x,soft=(t)=>{let u=clamp(t,0,1);return u*u*(3-2*u)},gauss=(x,z)=>exp(-x*x-z*z);
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],mul=(a,s)=>[a[0]*s,a[1]*s,a[2]*s],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],unit=a=>mul(a,1/(sqrt(dot(a,a))||1)),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],blend=(a,b,t)=>a.map((x,i)=>lerp(x,b[i],t)),rgb=(h,f=1)=>[(h>>16)/255*f,((h>>8)&255)/255*f,(h&255)/255*f];
+const U=[0,1,0],X=[1,0,0],Z=[0,0,1],O=[0,0,0],I=[X,U,Z],idT={r:I,t:O};
+function rot(p=0,b=0) {
+ p*=rad;b*=rad;
+ return [[cos(p),-sin(p),0],[sin(p)*cos(b),cos(p)*cos(b),sin(b)],[-sin(p)*sin(b),-cos(p)*sin(b),cos(b)]];
+}
+const mv=(r,p)=>[dot(r[0],p),dot(r[1],p),dot(r[2],p)],tr=r=>[mv(r,X),mv(r,U),mv(r,Z)],mm=(a,b)=>a.map(v=>mv(tr(b),v)),tf=(r=I,t=O)=>({r,t}),turn=(M,p)=>add(mv(M.r,p),M.t),join=(M,N)=>tf(mm(M.r,N.r),turn(M,N.t));
+const cast=(p,b=0)=>tf(tr(rot(p,b)));
+let W=1,H=1,pixelRatio=1,cam=[],viewCenter=O,scale=1,passes=[],frame=0,contexts=[],sceneCache=new Map();
+let gl=canvas.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:true,preserveDrawingBuffer:true}),software,program,loc;
+function initGL(){
+ if(!gl){software=canvas.getContext('2d');return}
+ const v='attribute vec3 P,N,C; attribute float M; uniform mat3 B; uniform vec3 S,T; varying vec3 norm,col; varying float mat; void main(){vec3 q=B*P+T;gl_Position=vec4(q*S,1.);norm=B*N;col=C;mat=M;}';
+ const f=`precision highp float;
+ varying vec3 norm,col; varying float mat;
+ void main(){
+ vec3 n=normalize(norm);
+ vec3 l=normalize(vec3(-.53,.82,.66)),fill=normalize(vec3(.81,.27,.35)),halfway=normalize(l+vec3(0.,0.,1.));
+ float d=dot(l,n),side=max(0.,dot(fill,n)),fres=pow(1.-clamp(n.z,0.,1.),3.);
+ vec3 light=vec3(.634,.656,.682)+vec3(.334,.31,.278)*max(-.35,d)+side*.116+n.y*.031;
+ float shine=max(0.,dot(n,halfway));
+ vec3 c=col*light;
+ if(mat<-.5){c=col;}
+ else if(mat>1.05 && mat<1.48){
+   vec3 e=reflect(vec3(0.,0.,-1.),n);
+   vec3 w=normalize(vec3(-.65,.71,.93));
+   float base=dot(w,n);
+   float wrap=smoothstep(-.72,1.,base);
+   float rim=pow(1.-max(0.,n.z),2.);
+   float sky=smoothstep(-.75,1.,n.y);
+   float back=pow(max(0.,dot(n,normalize(vec3(.9,.46,.15)))),4.);
+   vec3 light2=vec3(.58,.575,.57)+vec3(.31,.321,.333)*wrap+.087*sky+.085*back;
+   c=col*light2+vec3(.058,.048,.041)*max(0.,1.-base*base);
+   float g1=exp(-pow(abs(e.x+.63)/.148,2.1)-pow(abs(e.y-.36)/.374,3.1));
+   float g2=exp(-pow(abs(e.x-.76)/.17,2.45)-pow(abs(e.y-.31)/.288,2.7));
+   float g3=exp(-pow(abs(e.x+.07)/.54,2.)-pow(abs(e.y-.86)/.095,2.));
+   float spec=.183*g1+.087*g2+.121*g3+.033*pow(shine,8.);
+   c+=vec3(.86,.94,1.)*spec+rim*vec3(.028,.044,.058);
+   c-=max(c-vec3(.89),vec3(0.))*.45;
+ }
+ else if (mat>1.5){
+   vec3 r=reflect(vec3(0,0,-1),n);
+   float env=.49+.15*r.y+.21*smoothstep(-.62,-.21,r.y)+.37*exp(-pow(abs(r.y-.55)*6.,2.))+.38*exp(-pow(abs(r.x+.52)*7.,2.))-.26*exp(-pow(abs(r.x-.48)*6.,2.));
+   c=col*env+vec3(.23)*pow(shine,55.)+vec3(.07)*fres;
+ } else {
+   c+=mat*(.14*pow(shine,56.)+.054*pow(shine,12.)+.125*pow(max(0.,dot(n,normalize(vec3(.61,.5,.56)))),68.));
+   c-=max(c-vec3(.9),vec3(0))*.49;
+   c=mix(c,vec3(.77,.91,.96),fres*.16);
+ }
+ gl_FragColor=vec4(c,1.);}`;
+ function shader(type,src){let o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o}
+ program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,v));gl.attachShader(program,shader(gl.FRAGMENT_SHADER,f));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error('Shader link');
+ gl.useProgram(program);loc={};
+ for(let k of ['S','B','T'])loc[k]=gl.getUniformLocation(program,k);
+ for(let k of ['P','N','C','M']){loc[k]=gl.getAttribLocation(program,k);gl.enableVertexAttribArray(loc[k])}
+ gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.clearColor(0,0,0,0)
+}
+initGL();
+function resize(){
+ W=slot.clientWidth;H=slot.clientHeight;pixelRatio=gl?min(2.25,max(1.35,window.devicePixelRatio||1)):min(1,670/W);
+ canvas.width=Math.round(W*pixelRatio);canvas.height=Math.round(H*pixelRatio);svg.setAttribute('viewBox','0 0 '+W+' '+H);request()
+}
+const toView=p=>mv(cam,sub(p,viewCenter)),pr=p=>{let a=toView(p);return [a[0]*scale+W/2,H/2-a[1]*scale,a[2]]};
+function camera(look,width,height){
+ const a=state.yaw*rad,e=state.el*rad;
+ cam=[[cos(a),0,-sin(a)],[-sin(e)*sin(a),cos(e),-sin(e)*cos(a)],[cos(e)*sin(a),sin(e),cos(e)*cos(a)]];
+ viewCenter=look;scale=min(W/width,H/height)*state.zoom;
+}
+let scratch=[],ix=[],cycle=0,paint=M=>M;
+function grid(u,v,f,clr,mat=.25,flip=false,wrap=true,override=null){
+ const ofs=scratch.length/10;let pts=[];
+ for(let j=0;j<=v;j++)for(let i=0;i<=u;i++)pts.push(f(i/u,j/v));
+ const at=(i,j)=>pts[(u+1)*j+i];
+ for(let j=0;j<=v;j++)for(let i=0;i<=u;i++){
+  const p=at(i,j),a=at(i===0?(wrap?u-1:0):i-1,j),b=at(i===u?(wrap?1:u):i+1,j),dv=sub(at(i,min(j+1,v)),at(i,max(j-1,0)));
+  let n=unit(cross(dv,sub(b,a)));if(override)n=override(i/u,j/v,p,n);if(flip)n=mul(n,-1);
+  let c=typeof clr==='function'?clr(i/u,j/v,p):clr;
+  scratch.push(p[0],p[1],p[2],...n,c[0],c[1],c[2],c[3]??mat);
+  if(i<u&&j<v){let s=ofs+j*(u+1)+i;ix.push(s,s+u+1,s+1,s+1,s+u+1,s+u+2)}
+ }
+}
+function mesh(fn){
+ scratch=[];ix=[];fn();if(scratch.length/10>65534)throw Error('mesh vertex budget');
+ return {v:new Float32Array(scratch),i:new Uint16Array(ix)}
+}
+function put(M,fn,key){
+ let o=key?sceneCache.get(key):null;
+ if(!o){o=mesh(fn);if(key)sceneCache.set(key,o)}
+ o.last=frame;
+ passes.push({M,o,temp:!key})
+}
+function dispose(o){if(gl&&o.buf){gl.deleteBuffer(o.buf);gl.deleteBuffer(o.ind);o.buf=null}}
+function render(){
+ if(!gl){softwareDraw();for(let [k,o] of sceneCache)if(frame-o.last>3&&sceneCache.size>68)sceneCache.delete(k);return}
+ gl.viewport(0,0,canvas.width,canvas.height);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.uniform3f(loc.S,scale*2/W,scale*2/H,-1/170);
+ for(let {M,o,temp} of passes){
+  if(!o.i.length)continue;
+  const b=mm(cam,M.r),t=toView(M.t);
+  gl.uniformMatrix3fv(loc.B,false,tr(b).flat());gl.uniform3fv(loc.T,t);
+  const upload=!o.buf;if(upload){o.buf=gl.createBuffer();o.ind=gl.createBuffer()}
+  gl.bindBuffer(gl.ARRAY_BUFFER,o.buf);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,o.ind);
+  if(upload){gl.bufferData(gl.ARRAY_BUFFER,o.v,gl.STATIC_DRAW);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,o.i,gl.STATIC_DRAW)}
+  for(const [k,s,z]of [['P',3,0],['N',3,12],['C',3,24],['M',1,36]])gl.vertexAttribPointer(loc[k],s,gl.FLOAT,false,40,z);
+  gl.drawElements(gl.TRIANGLES,o.i.length,gl.UNSIGNED_SHORT,0);
+  if(temp)dispose(o)
+ }
+ for(let [k,o] of sceneCache)if(frame-o.last>3&&sceneCache.size>68){dispose(o);sceneCache.delete(k)}
+}
+// Independent orthographic, depth-buffered fallback for classrooms with GPU acceleration disabled.
+function softwareDraw(){
+ const width=canvas.width,height=canvas.height,pic=software.createImageData(width,height),d=pic.data,zbuf=new Float32Array(width*height).fill(-999),s=scale*pixelRatio;
+ for(let {M,o} of passes){
+ const V=o.v,b=mm(cam,M.r),t=toView(M.t),p=new Float32Array(V.length*.6);
+ for(let i=0,j=0;i<V.length;i+=10,j+=6){
+  let x=V[i],y=V[i+1],z=V[i+2],dx=x*b[0][0]+y*b[0][1]+z*b[0][2],dy=x*b[1][0]+y*b[1][1]+z*b[1][2];
+  p[j]=(dx+t[0])*s+width/2;p[j+1]=height/2-(dy+t[1])*s;p[j+2]=x*b[2][0]+y*b[2][1]+z*b[2][2]+t[2];
+  let n=mv(b,[V[i+3],V[i+4],V[i+5]]),k=V[i+9],l=k<0?1:.72+.33*max(-.32,dot(n,[-.42,.69,.61]))+.07*n[1],h=k<0?0:pow(max(0,dot(n,[-.25,.4,.88])),28)*min(.4,k*.24);
+  for(let c=0;c<3;c++)p[j+3+c]=(V[i+6+c]*l+h)*255
+ }
+ for(let i=0;i<o.i.length;i+=3){
+  let a=o.i[i]*6,b=o.i[i+1]*6,c=o.i[i+2]*6,ax=p[a],ay=p[a+1],bx=p[b],by=p[b+1],cx=p[c],cy=p[c+1],det=(by-cy)*(ax-cx)+(cx-bx)*(ay-cy);
+  if(abs(det)<1e-5)continue;
+  let x1=max(0,Math.ceil(min(ax,bx,cx))),x2=min(width-1,Math.floor(max(ax,bx,cx))),y1=max(0,Math.ceil(min(ay,by,cy))),y2=min(height-1,Math.floor(max(ay,by,cy)));
+  for(let y=y1;y<=y2;y++)for(let x=x1;x<=x2;x++){
+   let l=((by-cy)*(x-cx)+(cx-bx)*(y-cy))/det,m=((cy-ay)*(x-cx)+(ax-cx)*(y-cy))/det,n=1-l-m;
+   if(l<-.0001||m<-.0001||n<-.0001)continue;
+   let z=p[a+2]*l+p[b+2]*m+p[c+2]*n,j=y*width+x;if(z<=zbuf[j])continue;zbuf[j]=z;
+   for(let h=0;h<3;h++)d[4*j+h]=p[a+3+h]*l+p[b+3+h]*m+p[c+3+h]*n;d[4*j+3]=255
+  }
+ }}
+ software.putImageData(pic,0,0)
+}
+function basis(d){let e=unit(cross(d,abs(d[2])>.85?X:Z));return [e,unit(cross(e,d))]}
+function ring(a,x,z,r=1){return add(mul(x,r*cos(a)),mul(z,r*sin(a)))}
+function cyl(a,b,r1,r2,c,m=2,n=40,caps=true){
+ let d=sub(b,a),[x,z]=basis(d);
+ grid(n,1,(u,t)=>add(add(a,mul(d,t)),ring(u*TAU,x,z,lerp(r1,r2,t))),c,m);
+ if(caps)for(let j of [0,1])grid(n,1,(u,t)=>add(j?b:a,ring(u*TAU,x,z,lerp(j?r2:r1,.00001,t))),c,m,!j)
+}
+function lathe(a,b,r,c,m=2,n=60){cyl([0,a,0],[0,b,0],r,r,c,m,n)}
+function ball(p,r,c,m=.3,n=22){grid(n,12,(u,v)=>{let a=u*TAU,e=(v-.5)*(PI-.0002);return add(p,[r*cos(a)*cos(e),r*sin(e),r*sin(a)*cos(e)])},c,m)}
+function tube(f,r,c,m=.3,n=72,q=9){
+ let points=Array.from({length:n+1},(_,i)=>f(i/n)),bases=[],last;
+ for(let i=0;i<=n;i++){
+  let dir=unit(sub(points[min(i+1,n)],points[max(i-1,0)])),e=last?unit(sub(last,mul(dir,dot(dir,last)))):basis(dir)[0];
+  bases.push([e,unit(cross(e,dir))]);last=e
+ }
+ grid(q,n,(u,t)=>{let i=Math.round(n*t);return add(points[i],ring(u*TAU,...bases[i],typeof r==='function'?r(t):r))},c,m)
+}
+function box(p,d,c,m=1){
+ for(let k=0;k<3;k++)for(let s of [-1,1])grid(1,1,(u,t)=>{let a=[...p];a[k]+=d[k]*s/2;a[(k+1)%3]+=d[(k+1)%3]*(t-.5);a[(k+2)%3]+=d[(k+2)%3]*(u-.5);return a},c,m,s<0,false)
+}
+const metal=rgb(0xd6e1e5),teal=rgb(0x1d6069),deep=rgb(0x294756),amber=rgb(0xf99423),gold=rgb(0xffc25b),cobalt=rgb(0x366ac5),orange=rgb(0xf25d16),slate=rgb(0x435266);
+function arrow(a,b,w,c=cobalt){let p=sub(b,mul(unit(sub(b,a)),w*5));cyl(a,p,w,w,c,.1,20);cyl(p,b,w*2.9,.008,c,.1,26)}
+
+// Lower right posterior segment. Distal is -x, buccal is +z, occlusal is +y.
+// Adjacent surfaces share a true tangent profile with the magnified section.
+const mol={tag:'m',rx:5.6,rz:5.16,h:3.7,k:.0185,neck:.0179,n:3.16};
+const pre={tag:'p',rx:3.69,rz:4.13,h:3.75,k:.028,neck:.016,n:2.42};
+const art={tag:'a',rx:3.36,rz:4.21,h:3.76,k:.025,neck:.0159,n:2.65};
+const left=-4.2-mol.rx,right=4.2+pre.rx,margin=6.22;
+const cold=rgb(0x78d0c6),ivory=rgb(0xfff4dd),rose=rgb(0xec9b99),bright=rgb(0xfff9e8),berry=rgb(0xd83346),purple=rgb(0x8178bc);
+const G=(x,c,w)=>exp(-SQ((x-c)/w));
+function form(t,a){
+ const s=sin(a),c=cos(a),e=pow(pow(abs(c),t.n)+pow(abs(s),t.n),-1/t.n);
+ let u=c*e,v=s*e,m=(t===mol||t===maxM||t===maxM2),j=(t===pre||t===maxP);
+ const cheek=soft((v-.25)/.75),tongue=soft((-v-.24)/.76);
+ let z=v,x=u,groove=0,ridge=0;
+ if(t===maxM||t===maxM2){
+   z*=.995+.028*u-.034*u*u; x+=.115*v-.040*v*v;groove=cheek*G(u,.05,.075)+tongue*G(u,-.07,.081);z*=1-.02*groove;
+ }else if(m){
+  // Two buccal developmental grooves, a smaller distal lobe and a more contracted lingual aspect.
+  groove=cheek*(G(u,.103,.071)+.78*G(u,-.546,.073))+tongue*G(u,.044,.065);
+  ridge=cheek*(.8*G(u,.454,.187)+.58*G(u,-.218,.166)+.44*G(u,-.707,.121))+tongue*(.67*G(u,.406,.177)+.52*G(u,-.363,.178));
+  z*=.99+.061*u-.053*u*u-.122*SQ(min(u,0))+.009*ridge-.0035*groove;
+  x*=1-.075*tongue-.06*cheek*soft(-u);
+ }else{
+  groove=cheek*(.59*G(u,.395,.124)+.54*G(u,-.435,.15))+(j?.38*G(u-.08,.36,.094):G(u,-.129,.087))*tongue;
+  ridge=cheek*G(u,j?.125:.08,.26)+.64*tongue*(j?G(u,.057,.19):G(u,.23,.21)+.8*G(u,-.365,.2));
+  x*=1-(j?.205:.091)*tongue;
+  z*=.973-.048*u+ridge*.024-.003*groove;
+ }
+ const h=t.h-(m?.935:1.055)*cheek-(j?.50:.36)*tongue+(m?.085:.075)*u*(cheek+tongue);
+ const top=lerp(t.k,m?.0109:.0104,cheek*.99+tongue*.74);
+ const low=lerp((t===mol||t===maxM||t===maxM2)?t.k:t.neck,m?.0135:.017,cheek*.98+tongue*.55);
+ return {x:x*t.rx,z:z*t.rz,h,top,low,groove,ridge,cheek,tongue}
+}
+function column(t,a){
+ const q=form(t,a),l=form(t,a-.0001),r=form(t,a+.0001);
+ for(let k of ['x','z','h','top','low'])q[k+'a']=(r[k]-l[k])*5000;
+ q.det=q.x*q.za-q.z*q.xa;return q
+}
+function basePoint(t,a){const q=form(t,a);return [q.x,0,q.z]}
+function wall(q,y){const f=1-(y<q.h?q.low:q.top)*SQ(y-q.h);return [q.x*f,y,q.z*f]}
+function wallN(q,y){
+ const v=y-q.h,k=v<0?q.low:q.top,ka=v<0?q.lowa:q.topa;
+ const w=(2*k*v*q.ha-ka*v*v)/(1-k*v*v);
+ return [(q.za+q.z*w)/q.det,2*k*v,(-q.xa-q.x*w)/q.det]
+}
+function normAt(t,a){let q=column(t,a);return wallN(q,q.h)}
+function tangent(q,u){
+ if(u[0]===0&&u[2]===0)return q.h;
+ let lo=-.9,hi=margin;
+ for(let i=0;i<27;i++){
+  let y=.5*(lo+hi);
+  if(dot(wallN(q,y),u)<0)lo=y;else hi=y
+ }
+ return .5*(lo+hi)
+}
+function level(t,a,u){return tangent(column(t,a),u)}
+function surface(t,a,y){return wall(form(t,a),y)}
+function onLine(t,a,u){let q=column(t,a);return wall(q,tangent(q,u))}
+function faceNormal(t,a,y){return unit(wallN(column(t,a),y))}
+// Each row describes a cusp, two slope widths and the direction of its triangular ridge.
+mol.tips=[[.462,.493,1.64,.385,.363,-.15],[-.216,.498,1.50,.345,.331,.045],[-.672,.266,1.17,.249,.263,-.38],[.434,-.575,1.89,.37,.334,.20],[-.362,-.548,1.74,.358,.317,-.1]];
+pre.tips=[[.114,.394,2.24,.536,.445,.13],[.008,-.548,.92,.434,.271,-.04]];
+art.tips=[[.041,.468,1.94,.535,.396,.065],[.212,-.505,1.47,.326,.33,.11],[-.364,-.442,1.05,.276,.289,-.18]];
+// Main and supplemental fissures follow different paths in the three occlusal tables.
+mol.pattern=[
+ [1,[[-.647,-.10],[-.517,-.058],[-.383,-.105],[-.203,-.056],[-.162,-.023],[-.069,-.035],[.011,.012],[.183,-.037],[.318,-.013],[.461,-.072],[.606,-.043]]],
+ [.96,[[.011,.012],[.056,.135],[.053,.234],[.098,.38],[.087,.544],[.116,.772]]],
+ [.93,[[.011,.012],[-.054,-.120],[.015,-.262],[.044,-.546],[.025,-.8]]],
+ [.87,[[-.383,-.105],[-.398,.063],[-.52,.156],[-.486,.243],[-.555,.393],[-.53,.69]]],
+ [.51,[[.464,-.072],[.591,-.245],[.672,-.329]]],
+ [.56,[[.46,-.072],[.568,.074],[.705,.172]]],
+ [.41,[[-.514,-.058],[-.637,.064],[-.718,.078]]],
+ [.49,[[-.385,-.105],[-.563,-.245],[-.605,-.382]]],
+ [.27,[[.07,.184],[.226,.236],[.289,.344]]],
+ [.28,[[-.17,-.034],[-.147,-.23],[-.239,-.364]]]
+];
+pre.pattern=[[.88,[[-.57,-.16],[-.422,-.202],[-.355,-.147],[-.201,-.121]]],[1,[[.224,-.13],[.385,-.164],[.503,-.117],[.568,-.16]]],[.74,[[.41,-.149],[.462,-.316],[.592,-.477],[.60,-.60]]],[.43,[[-.405,-.177],[-.547,.027],[-.65,.11]]],[.45,[[.412,-.141],[.54,.06],[.672,.136]]]];
+art.pattern=[[.99,[[-.594,-.039],[-.463,-.113],[-.25,-.056],[-.116,-.094],[.017,-.039],[.148,-.087],[.447,-.105],[.552,-.016]]],[.95,[[-.116,-.094],[-.15,-.243],[-.099,-.35],[-.131,-.64]]],[.53,[[.447,-.105],[.544,-.272],[.575,-.35]]],[.51,[[-.459,-.107],[-.49,.067],[-.602,.20]]],[.51,[[.446,-.10],[.501,.038],[.575,.158]]]];
+// Rhomboid maxillary molar table with a smaller distopalatal cusp and an oblique ridge.
+const maxM={tag:'M',rx:5.18,rz:5.49,h:3.7,k:.0155,neck:.0146,n:3.21,
+ tips:[[.395,.49,1.78,.405,.367,-.174],[-.395,.425,1.44,.372,.369,-.06],[.318,-.525,1.96,.415,.392,-.12],[-.466,-.46,1.45,.294,.319,.13]],
+ pattern:[[1,[[-.576,-.116],[-.362,-.11],[-.153,.027],[.152,.07],[.54,.021]]],[.97,[[.155,.067],[.123,.251],[.04,.657]]],[.856,[[-.44,.06],[-.24,-.18],[-.1,-.39],[-.085,-.68]]],[.47,[[.4,.026],[.54,-.155],[.64,-.21]]],[.62,[[-.13,.02],[-.22,.2],[-.44,.37]]]]};
+const maxM2={...maxM,tag:'D',rx:4.94,rz:5.27,tips:maxM.tips.map((t,i)=>i===3?[-.54,-.45,1.02,.295,.264,.13]:t)};
+const maxP={...pre,tag:'P',rx:3.46,rz:4.54,n:2.57,tips:[[.048,.51,1.92,.482,.389,.052],[-.013,-.46,1.83,.476,.378,-.082]],pattern:[[1,[[-.559,.03],[-.357,.027],[-.112,-.018],[.33,.012],[.534,.05]]],[.59,[[-.414,.011],[-.493,.18],[-.55,.28]]],[.45,[[.402,.01],[.54,-.216]]]]};
+
+for(let t of [mol,pre,art,maxP,maxM,maxM2]){
+ t.channels=[];
+ for(let [w,path]of t.pattern)for(let i=1;i<path.length;i++){
+  let [x,z]=path[i-1],[x1,z1]=path[i],dx=x1-x,dz=z1-z;
+  t.channels.push({x,z,dx,dz,len:1/(dx*dx+dz*dz),w,i,n:path.length-1})
+ }
+}
+function capDetails(t,x,z){
+ let ridge=0,h=0,fissure=0,fossa=0,j=(t===pre||t===maxP),m=(t===mol||t===maxM||t===maxM2);
+ for(let [a,b,w,dx,dz,sk]of t.tips){
+  let d=x-a-sk*(z-b),e=z-b;
+  let distance=SQ(d/dx)+SQ(e/dz);
+  h+=w*exp(-1.04*(pow(.088+distance,.719)-.175));
+  ridge+=w*.132*G(d,0,dx*.34)*G(z,b*.62,.258);
+ }
+ for(let g of t.channels){
+  let X=x-g.x,Z=z-g.z,v=clamp((X*g.dx+Z*g.dz)*g.len,0,1),d=SQ(X-g.dx*v)+SQ(Z-g.dz*v);
+  if(d>.032)continue;
+  let strength=g.w*(.48+.52*soft(min(g.i-1+v,g.n-g.i+1-v)*2.35));
+  fissure=max(fissure,strength*(.63*exp(-d*2130)+.37*exp(-d*211)))
+ }
+ let morph=m?.695:j?.658:.674;
+ h+=.56*G(abs(x)+.31*SQ(z),morph,.137)*G(z,-.025,.34);
+ if(t===maxM||t===maxM2)h+=.52*G(z+x*.95,-.04,.215)*G(x,0,.38);
+ if(j)h+=.57*gauss((x-.011)/.195,(z+.033)/.402);
+ if(m)fossa=.49*gauss((x+.02)/.194,z/.14)+.44*gauss((x-.486)/.095,(z+.065)/.103)+.39*gauss((x+.445)/.123,(z+.089)/.103);
+ else fossa=.44*gauss((x-.425)/.135,(z+.13)/.131)+.52*gauss((x+.406)/.151,(z+.14)/.147);
+ const dent=(j?.223:.17)*fissure+.334*fossa;
+ let elevation=(m?6.34:j?6.61:6.46)+(m?.89:.9)*h+ridge-dent-.35*pow(abs(x),6)-(j?.46*soft(-z):0);
+ return {y:elevation,dark:fissure*.382+fossa*.26,shade:h+ridge}
+}
+function capPoint(t,q,v){
+ const edge=wall(q,margin),a=.48*v+.52*v*v;
+ const x=edge[0]*(1-a),z=edge[2]*(1-a)-((t===pre||t===maxP)?.31:.095)*sin(v*PI);
+ let field=capDetails(t,x/t.rx,z/t.rz),k=2*q.top*(margin-q.h);
+ const ramp=.48*(1-q.top*SQ(margin-q.h))/k;
+ const shoulder=margin+(ramp*v)/(1+1.65*v)+(.123*q.ridge-.24*q.groove)*soft(v/.205);
+ const y=lerp(shoulder,field.y,soft(v/.361)),p=[x,y,z];
+ p.s=field.shade;p.dark=field.dark*soft(v/.31);return p
+}
+const enamelTint=rgb(0xfff9ed),neckTint=rgb(0xf5d69d),grooveTint=rgb(0xad7340);
+const TSEG=gl?76:40;
+function occlusal(t){
+ const cols=Array.from({length:TSEG+1},(_,i)=>column(t,TAU*i/TSEG));
+ grid(TSEG,gl?39:18,(u,v)=>capPoint(t,cols[Math.round(u*TSEG)],v),(u,v,p)=>{
+  let q=cols[Math.round(u*TSEG)],s=soft(v/.36);
+  let c=blend(t===art?bright:ivory,enamelTint,clamp(p.s*.51,0,1)*s);
+  c=blend(c,grooveTint,clamp(p.dark*1.17,0,.7));
+  return mul(c,(1-.062*q.groove*(1-s))*(1+s*(.034*p.s-.059)-p.dark*.135))
+ },1.24,false,true,(u,v,p,n)=>v===0?unit(wallN(cols[Math.round(u*TSEG)],margin)):n)
+}
+
+const set=(id,t)=>{$(id).textContent=t},html=(id,t)=>{$(id).innerHTML=t};
+const icons={
+ play:'M6 4L20 12 6 20Z',pause:'M8 5V19 M16 5V19',next:'M4 12H20M14 6L20 12L14 18',
+ full:'M3 9V3h6 M15 3h6v6 M21 15v6h-6 M9 21H3v-6',
+ book:'M12 5Q7 2 2 4V19Q7 17 12 20Q17 17 22 19V4Q17 2 12 5V20',
+ quiz:'M6 5H4v16h16V5h-2 M8 3h8v4H8z M8 12h8 M8 16h6',close:'M6 6L18 18 M6 18L18 6',
+ plus:'M5 12H19M12 5V19',minus:'M5 12H19',reset:'M3 11A9 9 0 1 1 5 18 M3 4V11H10',
+ tag:'M3 4H12L22 14L14 22L3 11ZM8 8H8.4',swap:'M3 7H21L16 2 M21 17H3L8 22'
+};
+const ico=name=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+(name==='pause'?3.5:1.85)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[name]+'"/></svg>';
+for(const i of document.querySelectorAll('[data-ico]'))i.innerHTML=ico(i.dataset.ico);
+const btn=(act,j,txt)=>'<button data-act="'+act+'" data-v="'+j+'">'+txt+'</button>',group=(id,labels)=>'<div class="seg">'+labels.map((x,i)=>btn(id,i,x)).join('')+'</div>';
+function active(act,v){for(let b of document.querySelectorAll('[data-act="'+act+'"]'))b.setAttribute('aria-pressed',String(Number(b.dataset.v)===v))}
+
+const point=(p)=>p.slice(0,2).map(x=>x.toFixed(2)).join(',');
+function stroke(a,b,c,w=2,dash='',o=1){
+ const A=point(a),B=point(b);
+ return '<path d="M'+A+'L'+B+'" stroke="'+c+'" stroke-width="'+w+'" fill="none" stroke-linecap="round" opacity="'+o+'" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>'
+}
+function disk(a,r,c,f='#fff',w=1.7){
+ return '<circle cx="'+a[0]+'" cy="'+a[1]+'" r="'+r+'" stroke="'+c+'" fill="'+f+'" stroke-width="'+w+'"/>'
+}
+function textBox(A,txt,c,bias=[0,0],pin=true){
+ spots.push({A,txt,c,bias,pin})
+}
+function arrow2(a,b,c,w=3.7){
+ let dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1,sz=min(w*3.3,l*.66),x=dx/l*sz,y=dy/l*sz;
+ let P=[b[0]-x,b[1]-y],m=[P[0]+y*.49,P[1]-x*.49],n=[P[0]-y*.49,P[1]+x*.49];
+ if(l<4)return disk(a,w*1.13,c);
+ return stroke(a,P,'#ffffffed',w+2.6)+stroke(a,P,c,w)+'<path d="M'+point(b)+'L'+point(m)+'L'+point(n)+'Z" fill="'+c+'" stroke="'+c+'" stroke-width=".95" stroke-linejoin="round"/>'
+}
+
+const canvasZoom=f=>{state.zoom=clamp(state.zoom*f,.54,2.75);request()};
+function orbit(dx,dy){
+ state.yaw=(state.yaw-dx*.43+360)%360;state.el=clamp(state.el+dy*.39,-50,89.9);
+ active('view',-1);state.free=true;request()
+}
+const fingers=new Map(),pinch=()=>{let [a,b]=[...fingers.values()];return Math.hypot(a.x-b.x,a.y-b.y)};
+canvas.addEventListener('pointerdown',e=>{
+ if(e.button!==0)return;canvas.setPointerCapture(e.pointerId);fingers.set(e.pointerId,{x:e.clientX,y:e.clientY})
+});
+canvas.addEventListener('pointermove',e=>{
+ let p=fingers.get(e.pointerId);if(!p)return;
+ let d=fingers.size===2?pinch():0,dx=e.clientX-p.x,dy=e.clientY-p.y;
+ p.x=e.clientX;p.y=e.clientY;
+ if(d>4)canvasZoom(pinch()/d);else if(fingers.size===1)orbit(dx,dy)
+});
+for(const name of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(name,e=>fingers.delete(e.pointerId));
+canvas.addEventListener('wheel',e=>{e.preventDefault();canvasZoom(exp(-clamp(e.deltaY,-120,120)*.0019))},{passive:false});
+canvas.addEventListener('keydown',e=>{
+ if(!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','+','=','-','0','Home'].includes(e.key))return;
+ e.preventDefault();if(e.key==='Home'||e.key==='0')pose(0);
+ else if(e.key==='-'||e.key==='='||e.key==='+')canvasZoom(e.key==='-'?.84:1.19);
+ else orbit(e.key==='ArrowLeft'?-15:e.key==='ArrowRight'?15:0,e.key==='ArrowUp'?15:e.key==='ArrowDown'?-15:0)
+});
+function full(){
+ const root=document.documentElement;
+ if(document.fullscreenElement||document.webkitFullscreenElement)return (document.exitFullscreen||document.webkitExitFullscreen).call(document);
+ if(document.body.classList.contains('wide'))return document.body.classList.remove('wide');
+ const req=root.requestFullscreen||root.webkitRequestFullscreen;
+ if(!req)document.body.classList.add('wide');else req.call(root)?.catch(()=>document.body.classList.add('wide'))
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('sheet').open)document.body.classList.remove('wide')});
+
+function dialog(title,body){
+ if(anim&&!anim.paused)pauseOrRun();
+ set('dialogTitle',title);html('dialogBody',body);
+ if(!$('sheet').open)$('sheet').showModal();
+ $('sheet').scrollTop=0
+}
+
+// Patient's left is +X. Occlusal direction for the mandible is +Y, anterior is +Z.
+// Outer flanges, festooned papillae, palate and artificial teeth are separate 3D surfaces.
+const centres=[[0,2.70,8.33,14.62,21.73,28.94,38.04,48.53],[0,4.11,11.54,18.63,25.92,32.84,41.42,51.44]];
+const width=[[0,2.713,2.94,3.38,3.61,3.57,5.5,4.92],[0,4.16,3.285,3.83,3.48,3.443,5.13,4.87]];
+const ht=[[0,8.6,8.18,8.84,7.9,7.78,7.45,7.36],[0,10.4,9.18,10.33,8.33,8.02,7.65,7.4]];
+const height=(j,s)=>.10+.94*SQ((abs(s)-22)/27)+.025*max(0,abs(s)-37);
+function jaw(j,s,w=0,y=0){
+ const r=j?21.18:18.89,k=j?1.423:1.41,a=clamp(s/r,-k,k),d=s-a*r,ca=cos(a),sa=sin(a);
+ return [(r+w)*sa+d*ca,y,(j?23.82:20.64)+(ca-1)*r-d*sa+w*ca+(j?-1.85:1.15)*soft((abs(s)-9)/29)]
+}
+function anatomy(j,s,y,scaleX=1,scaleY=1,scaleZ=1){
+ const r=j?21.18:18.89,a=clamp(s/r,j?-1.423:-1.41,j?1.423:1.41),k=-Math.sign(s);
+ return tf([[cos(a)*k*scaleX,0,sin(a)*scaleZ],[0,(j?-1:1)*scaleY,0],[-sin(a)*k*scaleX,0,cos(a)*scaleZ]],jaw(j,s,0,y))
+}
+const porcelain=rgb(0xfff5e2),trans=rgb(0xf6f6ef),cervix=rgb(0xeac697),pink=rgb(0xeb9491),deepRose=rgb(0xcf686e),pale=rgb(0xffc6b9);
+const interpolate=(a,b,t)=>a.map((v,i)=>lerp(v,b[i],t));
+function anterior(i,j){
+ const n=gl?56:34,canine=i===3,rx=width[j][i],rz=(canine?3.70:i===1?3.2:3.14)+(j?.19:0),h=ht[j][i];
+ function pc(u,v){
+  const theta=TAU*u,c=cos(theta),b=sin(theta),e=pow(pow(abs(c),3.36)+pow(abs(b),3.36),-1/3.36),x=c*e,z=b*e;
+  const crest=soft((v-.79)/.21),side=soft(-x);
+  const a=.72+.264*soft(v/.68)+.045*sin(PI*v)-.053*crest-.043*max(0,-z);
+  const px=rx*x*a;
+  const rel=canine?pow(abs(x-.045),1.24)*(j?2.08:1.86):(.39+.33*side+(i===2?.33:0))*pow(abs(x),5.4);
+  const lip=(.068*(G(x,-.54,.22)+G(x,.54,.21)+G(x,.02,.33))+.38*canine*G(x,.005,.395))*sin(v*PI)*soft(z);
+  const pz=z*rz*(.897+.107*sin(v*PI)-.714*pow(v,1.71)) + lip+(.56*G(v,.59,.245)*(1-.95*SQ(x))-.53*G(v,.315,.143))*soft(-z)+(j?.26:-.22)*v;
+  const py=-1.14+(h+1.14)*v-(rel+.225*SQ(z))*pow(v,3.21);
+  return [px,py,pz]
+ }
+ grid(n,gl?26:15,pc,(u,v,p)=>{
+   const c=blend(cervix,porcelain,soft((v-.063)/.501));
+   return mul(blend(c,trans,soft((v-.768)/.27)*.69),.82+.18*soft(v/.33)-.035*pow(abs(cos(TAU*u)),8))
+ },1.22);
+ grid(n,9,(u,v)=>{let p=pc(u,1);return [p[0]*(1-.9999*v),lerp(p[1],h+.16,soft(v))+.066*sin(PI*v),lerp(p[2],j?.26:-.22,v)]},trans,1.18)
+}
+function posterior(t){
+ let cols=Array.from({length:TSEG+1},(_,i)=>column(t,TAU*i/TSEG));
+ const Q=v=>cols[Math.round(v*TSEG)];
+ grid(TSEG,gl?22:12,(v,j)=>wall(Q(v),lerp(-1.4,margin,j)),(v,j,p)=>{
+  const c=blend(cervix,porcelain,soft((p[1]+.12)/4.17));
+  return mul(c,(.76+.236*soft((p[1]+.52)/1.93))*(1-.076*Q(v).groove*soft((p[1]-1.8)/3.84)))
+ },1.2,false,true,(v,j,p,n)=>unit(wallN(Q(v),p[1])));
+ occlusal(t)
+}
+const toothModels=new Map(),dental=[[],[]];
+function createTeeth(){
+ for(let j=0;j<2;j++)for(let i=1;i<=7;i++){
+  let key='t'+j+'-'+i,typ=i<=3?null:j?(i<6?maxP:i===6?maxM:maxM2):(i===4?pre:i===5?art:mol);
+  let obj=mesh(()=>typ?posterior(typ):anterior(i,j));
+  toothModels.set(key,obj);
+  for(let side of [-1,1]){
+   const s=side*centres[j][i],level=height(j,s);
+   let y=level+(j?1:-1)*(i<4?ht[j][i]:7.82);
+   if(i<=3)y=j?ht[j][i]+[-1,-.29,.17,.24][i]:-ht[j][i]+[0,.52,.38,-.218][i];
+   const M=anatomy(j,s,y,typ?width[j][i]/typ.rx*(i>=6?1:i>=4?(j?1.05:.97):1):(i===3&&j?1.032:1),typ?(i===4&&!j?.853:ht[j][i]/7.98):1,i===7?.954:1);
+   dental[j].push({id:i*side,i,j,side,s,M,obj,y,base:y})
+  }
+ }
+}
+function handleMesh(M,obj){
+ obj.last=frame;passes.push({M,o:obj,temp:false})
+}
+function gum(j){
+ const seg=gl?188:105,N=gl?46:26,span=j?61.45:58.92;
+ const sections=Array.from({length:seg+1},(_,i)=>{
+  let s=(i/seg*2-1)*span,u=abs(s),back=soft((u-10)/30),end=sqrt(1-.99996*SQ(soft((u-span+7.18)/7.18)));
+  let r=(j?5.05:4.68)+2.21*back;
+  let f=0,rise=0;
+  for(let k=1;k<=7;k++){
+    f+=G(u,centres[j][k],width[j][k]*.62);
+    rise+=G(u,centres[j][k],width[j][k]*.91)*(ht[j][k]-7.4)
+  }
+  const top=5.32+rise*.81+.68*f-.33*back,base=(j?16.8:15.47)+1.02*rise+.58*sin(u*.25)-1.3*G(s,0,1.4)-1.07*G(u,22,1.8)-1.72*back;
+  return {s,r,end,f,top,base,middle:(top+base)/2}
+ });
+ grid(N,seg,(u,v)=>{
+  let {s,r,end,f,top,base,middle}=sections[Math.round(v*seg)],a=u*TAU,c=cos(a),b=sin(a),e=pow(pow(abs(c),2.52)+pow(abs(b),2.52),-1/2.52);
+  const out=soft(c),ridge=out*(.49*f-.176)*G(b,-.14,.42);
+  const w=(r*c*e+ridge-.56*G(b,-.39,.4)*out)*end;
+  const y=height(j,s)+(j?1:-1)*(middle+b*e*(base-top)*.5*end-.62*SQ(c)*G(b,-.56,.34)*out);
+  return jaw(j,s,w,y)
+ },(u,v,p)=>{
+  const a=TAU*u,b=sin(a),q=sections[Math.round(seg*v)],g=soft((b+.41)/1.48);
+  return mul(blend(blend(pink,deepRose,g*.76),pale,.14*G(b,-.51,.264)*q.f),1-.25*soft((-b-.58)/.42)-.035*G(b,.54,.241))
+ },.415,!j);
+ // Smooth rounded hard-palate coverage of the upper complete denture.
+ if(j){
+  const roof=(u,v,h)=>{
+   const s=lerp(0,56.5,v),x=jaw(1,s,-2),t=u*2-1;
+   let z=x[2]-2.87*G(v,.98,.24)*(1-t*t);
+   let y=10.41+6.55*(1-pow(abs(t),2.65))*soft(v/.467)*(.91+.09*sin(v*PI))+.26*cos(t*5)*G(v,.43,.18);
+   return [x[0]*t,y+h,z]
+  };
+  for(let i=0;i<=1;i++)grid(56,42,(u,v)=>roof(u,v,i*1.68),i?pink:rgb(0xed9a9a),.38,!!i,false);
+  grid(56,4,(u,v)=>roof(u,1,v*1.68),deepRose,.34,false,false)
+ }
+}
+
+// Rasterize the facing surfaces of the maxillary arch once in its own horizontal plane.
+let field;
+const resolution=6,ncol=roundUp(resolution*77);
+function roundUp(n){return Math.ceil(n)}
+const px=x=>(x+38)*resolution;
+function stampUpper(){
+ field=new Float32Array(ncol*ncol).fill(50);
+ for(const {M,obj:o}of dental[1]){
+  const V=o.v,cache=new Float32Array(V.length/10*3);
+  for(let i=0,j=0;i<V.length;i+=10,j+=3){
+   let [x,y,z]=turn(M,[V[i],V[i+1],V[i+2]]);
+   cache[j]=px(x);cache[j+1]=px(z);cache[j+2]=y
+  }
+  for(let i=0;i<o.i.length;i+=3){
+   const a=o.i[i]*3,b=o.i[i+1]*3,c=o.i[i+2]*3;
+   let x=cache[a],z=cache[a+1],y=cache[a+2],vx=cache[b]-x,vz=cache[b+1]-z,wx=cache[c]-x,wz=cache[c+1]-z;
+   const det=vx*wz-wx*vz;if(abs(det)<.0001)continue;
+   const xmin=Math.ceil(x+min(0,vx,wx)),xmax=Math.floor(x+max(0,vx,wx));
+   const zmin=Math.ceil(z+min(0,vz,wz)),zmax=Math.floor(z+max(0,vz,wz));
+   for(let j=zmin;j<=zmax;j++)for(let k=xmin;k<=xmax;k++){
+    const f=((k-x)*wz-(j-z)*wx)/det,g=((j-z)*vx-(k-x)*vz)/det;
+    if(f<-.0001||g<-.0001||f+g>1.00001)continue;
+    const val=y+f*(cache[b+2]-y)+g*(cache[c+2]-y),h=j*ncol+k;if(val<field[h])field[h]=val
+   }
+  }
+ }
+}
+function surfaceHeight(x,z){
+ const i=px(x),j=px(z),u=Math.floor(i),v=Math.floor(j);
+ if(u<0||u+1>=ncol||v<0||v+1>=ncol)return 50;
+ const l=v*ncol+u,r=l+ncol;
+ return lerp(lerp(field[l],field[l+1],i-u),lerp(field[r],field[r+1],i-u),j-v)
+}
+function nodeList(t){
+ const V=t.obj.v,r=t.M.r,w=t.M.t,a=[];
+ for(let k=0;k<V.length;k+=10){
+  let y=V[k+1]*r[1][1]+w[1];if(y<-4)continue;
+  let x=V[k]*r[0][0]+V[k+2]*r[0][2]+w[0],z=V[k]*r[2][0]+V[k+2]*r[2][2]+w[2];a.push(x,y,z,k)
+ }
+ return new Float32Array(a)
+}
+function nearest(t,m=idT){
+ const v=t.nodes,r=m.r,w=m.t;let gap=50,best=0;
+ for(let n=0;n<v.length;n+=4){
+  const x=v[n],y=v[n+1],z=v[n+2],dx=r[0][0]*x+r[0][1]*y+r[0][2]*z+w[0],dz=r[2][0]*x+r[2][1]*y+r[2][2]*z+w[2];
+  const delta=surfaceHeight(dx,dz)-(r[1][0]*x+r[1][1]*y+r[1][2]*z+w[1]);
+  if(delta<gap){gap=delta;best=n}
+ }
+ return {gap,P:turn(m,[v[best],v[best+1],v[best+2]])}
+}
+function prepare(){
+ createTeeth();stampUpper();
+ for(let t of dental[0]){
+  t.nodes=nodeList(t);let g=nearest(t);
+  if(t.i>3||g.gap<.22){
+   const adjust=t.i>3?g.gap:g.gap-.26;
+   if(abs(adjust)<4)t.M.t[1]+=adjust;t.nodes=nodeList(t)
+  }
+ }
+}
+prepare()
+
+const state={tab:0,case:0,side:1,food:false,t:1,stage:0,change:0,mode:0,slow:false,pose:0,yaw:-32,el:5,zoom:1,free:false,labels:true,factor:0,direction:1,other:2};
+let overlay='',spots=[],lastDraw=null;
+function rx(a){let s=sin(a),c=cos(a);return [[1,0,0],[0,c,-s],[0,s,c]]}
+function ry(a){let s=sin(a),c=cos(a);return [[c,0,s],[0,1,0],[-s,0,c]]}
+function rz(a){let s=sin(a),c=cos(a);return [[c,-s,0],[s,c,0],[0,0,1]]}
+function hinge(r,p,d=O){return tf(r,add(sub(p,mv(r,p)),d))}
+const lower=i=>dental[0].find(o=>o.id===i);
+const guideSamples=Array.from({length:51},(_,k)=>-min(0,nearest(lower(1),tf(I,[0,0,k*3.56/50])).gap));
+const guide=f=>{let u=clamp(f,0,1)*50,i=min(49,Math.floor(u));return lerp(guideSamples[i],guideSamples[i+1],u-i)};
+const demoKeys=['centric','pro','lat','factors','adjust'];
+function treatment(){
+ const {case:c,stage:s,change:n}=state;
+ if(!n)return 0;
+ return (c===0?(s===0?1:-1):-1)===n?1:-1
+}
+function condition(){
+ let {tab:t,case:c,side}=state;
+ if(t===0)return ['center','premature','incisor'][c];
+ if(t===1)return ['three','many','all'][c];
+ if(t===2)return (c?'miss':'side')+(side>0?'L':'R');
+ return 'three'
+}
+function pathOf(key,t){
+ const lat=/^(side|miss)/.test(key),moving=['three','many','all'].includes(key);
+ if(lat){
+  const k=key.endsWith('L')?1:-1,ang=k*.044*t;
+  let m=hinge(ry(ang),[45*k,0,-60]);
+  const tilt=hinge(rz(.0091*k*t),[0,0,0],[0,-.83*t,0]);
+  return join(tilt,m)
+ }
+ if(moving){
+   const advance=t*3.56,drop=guide(t),pitch=(drop-1.47*t)/36.9;
+   return hinge(rx(pitch),[0,0,20.34],[0,-drop,advance])
+ }
+ return idT
+}
+function desired(key,id,t){
+ const i=abs(id),k=Math.sign(id);
+ if(key==='three'||key==='many'||key==='all'){
+  if(i===7||key==='all'||key==='many'&&i===6)return 0;
+  return (i===4?1.8:i===5?1.55:1.18)*soft(t/.72)
+ }
+ if(/^(side|miss)/.test(key))return i===4?1.22*soft(t/.57):i===5?.51*soft(t/.8):0;
+ return 0
+}
+// Each setup is a fixed model. Limit the cusp surfaces against a sampled sweep of
+// the opposing arch, then reuse the same rigid teeth throughout the excursion.
+const setups=new Map();
+function bake(t,key){
+ let V=new Float32Array(t.obj.v),ii=t.obj.i,v=t.nodes,sy=t.M.r[1][1];
+ const samples=Array.from({length:11},(_,k)=>pathOf(key,k/10)),targets=samples.map((_,k)=>desired(key,t.id,k/10));
+ let ceilings=new Float32Array(v.length/4).fill(35),s0=new Float32Array(ceilings.length),se=new Float32Array(ceilings.length);
+ for(let q=0;q<=10;q++){
+   const {r,t:offset}=samples[q],g=targets[q];
+   for(let n=0;n<v.length;n+=4){
+    const x=v[n],y=v[n+1],z=v[n+2];
+    const h=surfaceHeight(r[0][0]*x+r[0][1]*y+r[0][2]*z+offset[0],r[2][0]*x+r[2][1]*y+r[2][2]*z+offset[2]);
+    const lim=(h-g-r[1][0]*x-r[1][2]*z-offset[1])/r[1][1]-y;
+    const a=n>>2;
+    if(q===0)s0[a]=lim;if(q===10)se[a]=lim;
+    if(lim<ceilings[a])ceilings[a]=lim
+   }
+ }
+ const additions=[];
+ for(const contact of [s0,se]){
+   let best=-1,price=12;
+   for(let a=0;a<ceilings.length;a++){
+     let diff=contact[a]-ceilings[a],cost=diff*5+max(0,ceilings[a])+.065*abs(ceilings[a]);
+     if(cost<price){price=cost;best=a}
+   }
+   if(best>=0&&ceilings[best]>.024){
+    const a=best*4;
+    additions.push([v[a],v[a+2],min(2.28,ceilings[best]+.055)])
+   }
+ }
+ for(let n=0;n<v.length;n+=4){
+   let d=0;
+   for(const [x,z,h]of additions)d=max(d,h*exp(-.38*(SQ(v[n]-x)+SQ(v[n+2]-z))));
+   const y=V[v[n+3]+1];d*=soft((y-4.6)/2.03);
+   const a=ceilings[n>>2],dy=min(d,a);
+   V[v[n+3]+1]+=dy/sy;
+ }
+ // Refresh vertex normals only on changed surfaces.
+ let normals=new Float32Array(V.length);
+ for(let p=0;p<ii.length;p+=3){
+  const a=ii[p]*10,b=ii[p+1]*10,c=ii[p+2]*10;
+  if(max(V[a+1],V[b+1],V[c+1])<4.6)continue;
+  const u=V[b]-V[a],w=V[b+1]-V[a+1],k=V[b+2]-V[a+2],x=V[c]-V[a],y=V[c+1]-V[a+1],z=V[c+2]-V[a+2];
+  let nx=w*z-k*y,ny=k*x-u*z,nz=u*y-w*x;
+  for(let h of [a,b,c]){normals[h]+=nx;normals[h+1]+=ny;normals[h+2]+=nz}
+ }
+ for(let i=0;i<V.length;i+=10){
+   if(V[i+1]<4.85)continue;
+   let l=Math.hypot(normals[i],normals[i+1],normals[i+2]);
+   if(l<1.e-8)continue;let k=soft((V[i+1]-5.1)/1.24)*.84;
+   for(let c=0;c<3;c++)V[i+3+c]=lerp(V[i+3+c],normals[i+c]/l,k)
+ }
+ let o={...t,obj:{v:V,i:ii}};
+ o.nodes=nodeList(o);return o
+}
+function arrangement(key){
+ const k=key.replace('miss','side');
+ if(['center','premature','incisor'].includes(k))return dental[0];
+ if(!setups.has(k)){
+  let group=dental[0].map(t=>t.i<4?t:bake(t,k));
+  setups.set(k,group)
+ }
+ return setups.get(k)
+}
+function progress(){
+ let {t,tab,food}=state;
+ const special=tab===1&&food;
+ let v=special?soft(t/.53):t;
+ let q=special?soft((t-.55)/.27):1;
+ return {v,q,bite:special?(1-q)*3.35:0,split:special?soft((t-.82)/.17):1}
+}
+function solve(){
+ let {tab,side,t,case:c,food}=state,key=condition(),{v,q,bite,split}=progress();
+ const group=arrangement(key),work=side===1?'左':'右',bal=side===1?'右':'左';
+ let M=pathOf(key,v),top=idT,extra=0,rock=0,high=null;
+ if(tab===0){
+  const sep=(1-v)*7.55;
+  M=hinge(rx(.085*(1-v)),[0,0,-49],[0,-sep,0]);
+  if(c>0){
+    const sg=c===1?1:-1;
+    high=6*sg;
+    let tip=soft((v-.815)/.185);
+    const open=max(0,1.47-(1-v)*9.9);
+    M=join(hinge(rz(sg*.047*tip),[sg*21,-1,-4],[0,-open,0]),M);
+    top=hinge(rz(-sg*.033*tip),[sg*21,0,-4]);rock=tip
+  }
+ }
+ if(tab===1&&food&&bite>0)M=join(tf(I,[0,-bite,0]),M);
+ if(tab===2&&c===1){
+  rock=soft(v);
+  M=join(hinge(rz(side*.059*rock),[side*22,0,-9]),M);
+  top=hinge(rz(-side*.024*rock),[side*22,0,-9])
+ }
+ if(tab===4){
+  let miss=treatment()===1?0:treatment()===0||state.stage?1:1.5;
+  extra=miss*soft(v);
+  M=join(hinge(rx((c===0?-1:1)*extra*.079),[0,0,c===0?23.6:-12.15]),M)
+ }
+ const full=t>.996,centered=tab!==0&&v<.035&&bite<.035;
+ let ant=((tab===1||tab===4)&&v>.67&&bite<.035&&!(tab===4&&c===1&&extra>.07));
+ let ids=[],blocked=[],seen=new Set();
+ for(let a of group){
+  let i=a.i,k=a.side;
+  if(i<4)continue;
+  let valid=tab===0?full&&c===0:tab===1?bite<.035&&desired(key,a.id,v)<.045:tab===2?desired(key,a.id,v)<.045&&(!c||k===side||v<.03):desired(key,a.id,v)<.045&&!(extra>.05&&c===0);
+  if(centered||valid){if(tab===0||centered||v>.989||a.i===7||a.i===6&&tab===2||nearest(a,M).gap<.16)ids.push(a.id)}
+  if(tab===0&&c&&v>.87&&a.id===high)blocked.push(a.id)
+ }
+
+ if(ant)ids.push(0);
+ return {tab,key,c,v,q,bite,split,group,work,bal,side,M,top,ids,blocked,extra,rock,centered,full,high,ant}
+}
+
+const TEAL='#007b70',PURPLE='#6150a7',RUST='#bd471e',INK='#294958',SLATE='#547283',NAVY='#23549d';
+const inContact=(d,id)=>d.ids.includes(id),isEarly=(d,id)=>d.blocked.includes(id);
+const txt=(p,label,c=INK,size=13,anchor='middle',weight=590)=>'<text x="'+p[0]+'" y="'+p[1]+'" font-size="'+size+'" text-anchor="'+anchor+'" fill="'+c+'" font-weight="'+weight+'">'+label+'</text>';
+const marker=(p,col,r,on=true)=>disk(p,r+1.9,'#ffffffdb','#ffffffad',1.5)+disk(p,r,col,on?col:'white',on?1:1.85)+(on?disk(p,r*.31,'#fff','#fff',.35):'');
+function badge(z,line1,c,bias,spot=false){
+ spots.push({z,line1,c,bias,spot})
+}
+function labels(){
+ let used=[[W-(W<650?36:52),H*.44-(W<650?36:80),56,W<650?74:170]],out='';
+ const sz=clamp(min(W/41,H/22),W<405?10.7:12.2,15.6),h=sz*1.92;
+ for(let {z,line1,c,bias,spot} of spots){
+  if(z[0]<-9||z[1]<-8||z[0]>W+9||z[1]>H+12)continue;
+  const w=sz*(Array.from(line1).reduce((r,s)=>r+(s.charCodeAt(0)>127?1:.55),0)+1.36);
+  let bx=bias[0]*min(1.22,W/618),by=bias[1]*min(1.22,H/385),tmp=[];
+  for(let [dx,dy] of [[bx,by],[bx-35,by],[bx+36,by],[bx,-by],[-bx,by],[-bx,-by],[62,-58],[-72,-73],[0,65],[-120,19],[99,42],[107,-89]]){
+   let x=clamp(z[0]+dx-w/2,4,W-w-4),y=clamp(z[1]+dy-h/2,3,H-h-3);
+   let penalty=used.reduce((r,[a,b,s,t])=>r+max(0,min(a+s,x+w+5)-max(a,x-5))*max(0,min(b+t,y+h+5)-max(b,y-5)),0);
+   penalty+=Math.hypot(x+w/2-z[0]-bx,y+h/2-z[1]-by)+4*max(0,31-Math.hypot(x+w/2-z[0],y+h/2-z[1]));
+   tmp.push({x,y,penalty})
+  }
+  let {x,y}=tmp.sort((a,b)=>a.penalty-b.penalty)[0];used.push([x,y,w,h]);
+  let edge=[clamp(z[0],x+6,x+w-6),clamp(z[1],y+3,y+h-3)];
+  out+=stroke(z,edge,'#fff',3.2)+stroke(z,edge,c,1.35);
+  if(spot)out+=disk(z,3.1,'white',c,1.3);
+  out+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="6.5" fill="#ffffffef" stroke="'+c+'" stroke-opacity=".33"/>'+txt([x+w/2,y+h*.69],line1,c,sz);
+ }
+ return out
+}
+function foodBit(d){
+ if(d.tab!==1||!state.food||d.split>=1)return;
+ const split=d.split;
+ for(let side of [-1,1]){
+   let pos=[side*(3.82+4.6*split),-.88-d.bite*.45-3.42*split,24.1+5*split];
+   put(tf(mm(ry(.2*side),rz(split*side*.65)),pos),()=>{
+    const color=rgb(0xf7b148);
+    grid(36,18,(u,v)=>{
+      const b=TAU*u,a=(v-.5)*(PI-.0001),q=(x,p)=>Math.sign(x)*pow(abs(x),p);
+      return [q(cos(b),.57)*q(cos(a),.48)*4.04,q(sin(a),.65)*(.13+1.54*(1-d.q)),q(sin(b),.51)*q(cos(a),.48)*2.01]
+    },color,.51)
+   })
+ }
+}
+function drawArches(d){
+ let lowerOnly=state.pose===3;
+ if(!lowerOnly){
+  put(d.top,()=>gum(1),'upper');
+  for(let t of dental[1])handleMesh(join(d.top,t.M),t.obj)
+ }
+ put(d.M,()=>gum(0),'lower');
+ for(let t of d.group){
+  let off=d.high===t.id?tf(I,[0,1.45,0]):idT;
+  handleMesh(join(d.M,join(off,t.M)),t.obj)
+ }
+ if(!lowerOnly)foodBit(d);
+ render()
+}
+function focusCamera(d){
+ const only=state.pose===3;
+ let a=abs(sin(state.yaw*rad)),k=sin(abs(state.el)*rad),z=state.tab===1||state.tab===4?2.6:1.55;
+ let w=only?77:81-a*3,h=only?60:46+22*k;
+ camera(only?[0,-7,3]:[0,d.tab===0?-4.63*(1-d.v):-1,z],w,h)
+}
+function sideLabel(d,side){
+ let which=side===1?'左':'右',working=side===d.side;
+ if(d.tab===2&&!d.centered)return which+' · '+(working?'工作侧':d.c?'平衡侧脱离':'平衡侧');
+ if(d.tab===0&&d.c&&d.blocked.length)return side===Math.sign(d.high)?which+' · 早接触':which+' · 后牙分离';
+ if(d.centered||d.tab===0)return which+'侧后牙';
+ if(d.bite>.035)return which+'侧分离';
+ return inContact(d,side*7)?which+'侧第二磨牙':which+'侧未接触'
+}
+function drawMarks(d){
+ const t=d.tab,topView=state.pose===3,small=W<560;
+ let rearCorners=[],body='',dots='',front=pr(turn(d.M,[0,.59,21.2]));
+ const r=small?3.65:5.3;
+ let far=abs(sin(state.yaw*rad))>.77&&!topView,near=sin(state.yaw*rad)>0?1:-1;
+ const dd=d.v,animating=!!anim&& !anim.paused;
+ let mark0=(id,p,col)=>{
+   const contact=inContact(d,id)||isEarly(d,id);
+   dots+=marker(p,contact?col:SLATE,contact?r:r*.86,contact)
+ };
+ for(let side of [-1,1]){
+  if(far&&side!==near&&d.high!==6*side)continue;
+  let rear;
+  const sc=t===2&&!d.centered?side===d.side?TEAL:PURPLE:TEAL;
+  for(let i=4;i<=7;i++){
+   let id=i*side,early=isEarly(d,id),hot=inContact(d,id),c=early?RUST:sc;
+   let a=d.group.find(u=>u.id===id),h=height(0,a.s);
+   let w=topView?(t===2&&side===d.side?-1.65:1.57):(i>5?4.77:3.68);
+   let p=turn(d.M,jaw(0,a.s,w,h+(id===d.high?1.45:0)));
+   if(topView)p[1]+=.52;
+   let B=pr(p);
+   if(i===7){rear=B;rearCorners.push(B)}
+   if(!hot&&!early&&i!==7&&(!topView||t===0))continue;
+   if(!topView&&t===0&&d.high===6*side&&d.v>.86&&i===7)continue;
+   if(!topView&&!far&&i===4&&abs(sin(state.yaw*rad))<.24)continue;
+   if(!topView&&!early&&abs(sin(state.yaw*rad))>.26&&side!==near&&i!==7)continue;
+   if(!topView&&!early&&abs(sin(state.yaw*rad))<.29&&(i===5||i===6))continue;
+   if(state.labels||hot||early)mark0(id,B,c);
+   if(early&&state.labels)badge(B,sideLabel(d,side),RUST,[side*97,-87])
+  }
+  if(state.labels&&(!d.high||side!==Math.sign(d.high)||d.v<.83)){
+    const contact=inContact(d,side*7),col=contact?sc:SLATE;
+    if(!topView&&abs(sin(state.yaw*rad))<.27&&t===0&&d.c&&d.high===side*6)continue;
+    badge(rear,sideLabel(d,side),col,[(side* (far?102:78)),topView?-54:-84])
+  }
+ }
+ if(topView&&state.labels&&d.ant&&d.ids.length===3&&d.ids.includes(-7)&&d.ids.includes(7)){
+   const pts=[rearCorners[0],front,rearCorners[1]];
+   body+='<polygon points="'+pts.map(p=>point(p)).join(' ')+'" fill="#007b700c" stroke="white" stroke-width="3.8" stroke-opacity=".7"/>';
+   for(let i=0;i<3;i++)body+=stroke(pts[i],pts[(i+1)%3],TEAL,small?1.55:2.15,'6 5')
+ }
+ let frontText=t===0||d.centered?'前牙留隙':d.bite>.03?'食物未断':inContact(d,0)?'前牙接触':t===4&&d.c?'前牙分离':'前牙';
+ if(t!==2){
+  if(inContact(d,0)||state.labels)mark0(0,front,TEAL);
+  if(state.labels)badge(front,frontText,inContact(d,0)?TEAL:SLATE,[far?-near*83:0,topView?38:86])
+ }
+ if(!topView&&t===2&&dd>.012){
+   const p=pr(turn(d.M,[0,-12.14,26])),D=d.side*Math.sign(cos(state.yaw*rad)||1),dist=min(W*.176,109);
+   const a=[p[0]-D*dist*.6,min(H-12,p[1]+2)],b=[p[0]+D*dist*.53,a[1]];
+   if(abs(cos(state.yaw*rad))>.31)body+=anim?.returning?arrow2(b,a,NAVY,small?2.65:3.7):arrow2(a,b,NAVY,small?2.65:3.7)
+ }
+ if(!topView&&(t===1||t===4)&&abs(sin(state.yaw*rad))>.48){
+  const D=Math.sign(sin(state.yaw*rad)),p=pr(turn(d.M,[0,-11,21]));
+  const w=min(W*.128,97),a=[clamp(p[0]+D*w*.6,12,W-12),min(H-12,p[1]+2)],b=[clamp(p[0]-D*w*.6,12,W-12),a[1]];
+  body+=anim?.returning?arrow2(b,a,NAVY,small?2.65:3.35):arrow2(a,b,NAVY,small?2.65:3.35)
+ }
+ if(t===0&&d.c&&d.rock>.2&&!topView){
+   let k=-Math.sign(d.high),p=pr(turn(d.top,jaw(1,42*k,4,10)));
+   if(!far||k===near)body+=arrow2(p,[p[0],max(8,p[1]-min(H*.17,54)*d.rock)],RUST,small?2.85:3.8)
+ }
+ return body+(state.labels?labels():'')+dots
+}
+function drawScene(){
+ if(W<8||H<8||state.tab===3)return;
+ spots=[];passes=[];frame++;
+ const d=solve();lastDraw=d;focusCamera(d);drawArches(d);
+ svg.innerHTML=drawMarks(d)
+}
+
+const signMark=(a,x,y,c)=>'<g stroke="'+c+'" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none" transform="translate('+x+' '+y+') rotate('+a+')"><path d="M-8 0H8M3-4L8 0 3 4"/></g>';
+function glyph(i){
+ const gum='<path d="M3 3Q22 0 43 3V9H3Z" fill="#d88882"/><path d="M6 8Q5 20 11 16Q17 20 16 8ZM19 8Q18 19 24 16Q30 19 29 8ZM32 8Q31 19 36 16Q41 19 40 8Z" fill="#fff5de" stroke="#9e8b71" stroke-width="1"/>';
+ let body= gum+'<g transform="translate('+(i===1?5:i===2?-4:0)+' '+(i===4?4:2)+')"><g transform="translate(46 34) rotate(180)">'+gum+'</g></g>';
+ if(i===3){
+  const loc=Array.from({length:5},(_,k)=>[23+16*sin(k*TAU/5),20-15*cos(k*TAU/5)]);
+  body=loc.map((p,k)=>stroke(p,loc[(k+2)%5],'#7ca6a1',1.8)+stroke(p,loc[(k+1)%5],'#7ca6a1',1.6)).join('')+loc.map((p,k)=>disk(p,4.52,'white',k===0||k===3?'#04776c':'#5385b0',1)).join('')
+ }else if(i===4)body+=signMark(-38,36,20,'#b45319')+disk([10,18],2.92,'white',TEAL,.6);
+ else if(i===1||i===2)body+=signMark(i===1?0:180,22,25,NAVY);
+ else body+=disk([11,18],2.74,'#fff',TEAL,.75)+disk([36,18],2.74,'#fff',TEAL,.75);
+ return '<svg viewBox="-3 -1 58 42" aria-hidden="true">'+body+'</svg>'
+}
+const block=(s,w=340,h=158)=>'<svg viewBox="0 0 '+w+' '+h+'" aria-hidden="true">'+s+'</svg>';
+function archMap(d){
+ let rs='',marks='',captions='';
+ const coords=(id,w=0,off=0)=>{
+  const sign=Math.sign(id)||1,i=abs(id),s=(centres[0][i]||0)*sign,p=jaw(0,s+off*sign,w);
+  return [170+p[0]*2.72,77+p[2]*2.72]
+ };
+ const order=[-7,-6,-5,-4,-3,-2,-1,1,2,3,4,5,6,7];
+ rs+='<polyline points="'+order.map(i=>point(coords(i))).join(' ')+'" stroke="#e7b5ae" fill="none" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/>';
+ for(const i of order){
+  const j=abs(i),p=coords(i),side=Math.sign(i),a=clamp(centres[0][j]/18.89,-1.41,1.41)*side*180/PI;
+  const w=width[0][j]*2.47,h=[0,6.7,7.1,8.6,10.5,10.55,12.31,12.11][j];
+  const hi=inContact(d,i),bad=isEarly(d,i),clr=d.tab===2&&side!==d.side&&!d.centered?PURPLE:TEAL;
+  const outline='M'+(-w*.65)+' '+h*.77+' Q'+(-w*1.18)+' '+h*.48+' '+(-w*.94)+' '+(-h*.25)+' Q'+(-w*.85)+' '+(-h*1.13)+' 0 '+(-h*.93)+' Q'+(w*1.01)+' '+(-h*1.23)+' '+w*.98+' 0 Q'+w+' '+(h*1.27)+' 0 '+h*.94+' Z';
+  rs+='<g transform="translate('+p.join(' ')+') rotate('+(-a)+')"><path d="'+outline+'" fill="'+(bad?'#ffe4d7':hi?(clr===TEAL?'#d9f6f0':'#e6e1fa'):'#fffbf0')+'" stroke="'+(bad?RUST:hi?clr:'#b39881')+'" stroke-width="1.15"/>';
+  rs+=j>3?'<path d="M-'+w*.65+' 0Q-1 -2 '+w*.68+' 0M0 -5V5" fill="none" stroke="#bbab90" stroke-width=".975"/>':'<path d="M-4 2Q0 4 4 2" fill="none" stroke="#b3a892"/>';
+  rs+='</g>';
+  if(j<=3)continue;
+  let ps=[];
+  if(bad)ps=[[0,0]];
+  if(hi){
+   if(d.tab===2&&!d.centered)ps=side===d.side?[[2,0],[-2,0]]:[[1.19,0]];
+   else if(d.tab===1&&d.c===2&&!d.centered)ps=j>=6?[[-1.75,-1.57],[1.63,-1.57],[-1.65,1.57],[1.67,1.57]]:[[-1.54,0],[1.54,0]];
+   else if(d.tab===0||d.centered)ps=j>=6?[[1.36,-1.86],[-.86,1.59]]:[[.19,0]];
+   else ps=[[1.12,j===7?1.23:0]]
+  }
+  for(const [dx,dz] of ps){
+    const B=coords(i,dx,dz);marks+=disk(B,ps.length>2?3.73:4.53,'white',bad?RUST:clr,1.12)
+  }
+ }
+ let front=coords(0,.15);
+ if(d.ant)marks+=disk(front,5.34,'white',TEAL,1.55);
+ const tri=d.ant&&inContact(d,7)&&inContact(d,-7)&&d.ids.length===3;
+ if(tri)marks='<polygon points="'+[-7,0,7].map(i=>point(i?coords(i,1.12,1.23):front)).join(' ')+'" fill="#03837312" stroke="#10857d" stroke-width="1.65" stroke-dasharray="4 4"/>'+marks;
+ for(const side of [-1,1]){
+   const i=7*side,ok=d.ids.some(m=>m*side>0),bad=d.blocked.some(m=>m*side>0),area=side===1?'左':'右';
+   let name='患者'+area+'侧',desc=bad?'早接触':ok?'有接触':'无接触';
+   const isLat=d.tab===2&&!d.centered;
+   if(isLat){name=area+(side===d.side?' · 工作侧':' · 平衡侧');desc=!ok?'已脱离':side===d.side?'同名尖':'异名尖'}
+   let col=bad?RUST:ok?(isLat&&side!==d.side?PURPLE:TEAL):SLATE;
+   const x=side===1?292:48;
+   captions+=txt([x,65],name,col,14.1,'middle',635)+txt([x,84],desc,col,13.5);
+   captions+=stroke([x,43],[x+(-side)*30,43],col,1.1)+stroke([x+(-side)*30,43],[x+(-side)*48,37],col,1.1);
+ }
+ let headline=d.centered?'正中':anim?.returning&&d.v<.999?'回正中':d.tab===2?'向'+d.work+'移':d.ant?(d.v>.985?'对刃':'前伸'):d.bite>.03?'切割中':d.tab===0?'正中':'前伸';
+ const a=(d.tab===2?d.side>0?0:180:90)+(anim?.returning?180:0);
+ if(d.tab!==0&&!d.centered)captions+=signMark(a,170,47,NAVY);
+ if(d.tab===0)captions+=txt([170,35],'下颌牙弓',INK,13.4);
+ captions+=txt([170,76],headline,NAVY,14.2);
+ captions+=txt([170,99],d.ant?'前牙接触':d.bite>.03?'食物隔开':d.tab===2&&!d.centered?'后牙接触':'前牙留隙',d.ant?TEAL:SLATE,12.9);
+ return block(rs+captions+marks,340,150)
+}
+function cuspPair(working,aside,mirror,progress){
+ let q=progress,drop=(aside?10*q:0)-11*(1-q);
+ let c=working?TEAL:PURPLE;
+ // On the working side corresponding tips align. On the opposite side the upper
+ // palatal cusp approaches the lower buccal cusp.
+ let s='<g transform="translate('+(mirror?145:0)+' 0) scale('+(mirror?-1:1)+' 1)">';
+ s+='<path d="M25 7Q18 23 35 43L58 32 83 43Q97 14 89 7Z" fill="#fff8e7" stroke="#ab8862" stroke-width="1.7"/>';
+ const off=working?24*(1-q):24+24*q;
+ s+='<path d="M24 83Q16 59 35 43L58 54 83 43Q99 68 95 83Z" fill="#fff9ec" stroke="#b48c66" stroke-width="1.7" transform="translate('+off+' '+drop+')"/>';
+ const note=(x,y,name)=>mirror?'<g transform="scale(-1 1)">'+txt([-x,y],name,INK,12)+'</g>':txt([x,y],name,INK,12);
+ s+=note(35,22,'颊')+note(83,22,'舌')+note(35+off,70+drop,'颊')+note(83+off,70+drop,'舌');
+ if(q>.95&&!aside){s+=disk([83,43],4.7,'white',c);if(working)s+=disk([35,43],4.7,'white',c)}
+ return s+'</g>'
+}
+function cuspDiagram(d){
+ let s='';
+ for(let j of [0,1]){
+  const side=j===0?-1:1,work=d.side===side,miss=d.c===1&&!work,col=work?TEAL:PURPLE;
+  s+='<g transform="translate('+(j?179:10)+' 22)">'+cuspPair(work,miss,!!j,d.v)+'</g>';
+  s+=txt([j?251:83,16],(side>0?'左':'右')+(work?' · 工作侧':' · 平衡侧'),col,14.3);
+  s+=txt([j?251:83,136],d.centered?'正中咬合':d.v<.94?miss?'逐渐分离':'牙尖相对滑动':miss?'未接触':work?'颊对颊，舌对舌':'上舌尖对下颊尖',miss?RUST:col,13.3)
+ }
+ return block(s,340,142)
+}
+const panelText=[
+ ['207～208','正中咬合时，哪里受力？','下颌回到正中关系位，双侧后牙应有<b>广泛、均匀的尖窝交错接触</b>。前牙留出间隙，避免前部牙槽嵴负担过大。'],
+ ['208 · 图 6-5-37','前伸时，后牙为什么还要接触？','前牙切缘相对时，前方受力可使义齿后部翘动。<b>左右后牙同时接触</b>能帮助稳定基托。'],
+ ['208','工作侧和平衡侧怎么分？','以下颌运动方向判断。<b>移向的一侧是工作侧</b>，另一侧是平衡侧。这里按患者自身的左右标记。'],
+ ['208～209 · 图 6-5-39','五个因素怎样相互补偿？','先选一个变化的因素，再看其余四项。每条箭头表示在<b>另外三项不变</b>时，两项之间的关系。'],
+ ['209','前伸时，哪一端没有接触？','以下颌前伸至对刃位的<b>三点接触</b>为目标。先看前牙和左右第二磨牙，再选择排牙或选磨阶段。']
+];
+function navText(){
+ let {tab:t,case:c,side:s,food,stage,change}=state,d=solve();
+ const info=panelText[t];
+ html('page','教材第 '+info[0].replace(/^(\d+(?:～\d+)?)/,'$1 页'));set('title',info[1]);html('why',info[2]);
+ active('tab',t);
+ const theory=t===3;
+ document.body.classList.toggle('theory',theory);
+ $('quint').hidden=!theory;
+ html('views',['推荐','正面','侧面','下牙弓'].map((x,i)=>btn('view',i,x)).join(''));
+ active('view',state.free?-1:state.pose);
+ const choices=[
+  group('case',['均匀接触','左侧早接触','右侧早接触']),
+  group('case',['三点接触','多点接触','完全接触']),
+  group('direction',['向患者左侧','向患者右侧']),
+  '',
+  group('case',['仅前牙接触','仅第二磨牙接触'])
+ ];
+ html('variants',choices[t]);active('case',c);active('direction',s===1?0:1);
+ html('methods',[
+   '',group('food',['空口前伸','切断食物']),group('case',['双侧接触','平衡侧脱离']),
+   '',group('stage',['排牙阶段','选磨阶段'])+group('change',['减小','原状','增大'])
+ ][t]);
+ active('food',+food);active('stage',stage);active('change',change+1);active('case',c);
+ set('focus',['看整个基托','切割食物时','切换对照','两两关系','试调方向'][t]);
+ html('compare',ico('book')+'换个视图');
+ html('next',(t===4?'随堂练习':'下一项 · '+['正中','前伸','侧方','五因素','试调'][t+1])+ico('next'));
+ const steps=t===0?[[0,'张开'],[.66,'闭合中'],[1,'咬合']]:t===1&&food?[[0,'准备切割'],[.54,'食物未断'],[1,'已切断']]:t===2?[[0,'正中'],[.5,'侧移中'],[1,'向'+d.work+'侧']]:[[0,'正中'],[.5,'前伸中'],[1,'对刃位']];
+ html('stops',steps.map(([v,l])=>btn('stop',v,l)).join(''));
+ set('actionName',t===0?'闭合程度':t===2?'侧移进度':food&&t===1?'切割进度':'前伸进度');
+ if(theory){renderTheory();return}
+ set('modelname',['全口义齿 · 正中','全口义齿 · 前伸','下颌向'+d.work+'侧运动','','检查前伸接触'][t]);
+ html('legend','<span class="normal">'+(t===2?'工作侧':'接触')+'</span>'+(t===2?'<span class="balance">平衡侧</span>':'')+'<span class="free">未接触</span>'+(t===0?'<span class="bad">早接触</span>':'<span class="dir">下颌运动</span>'));
+ if(t===0){
+  html('compare',ico('swap')+(c?'恢复均匀':'试试早接触'));
+  html('tip',c?'上、下颌人工牙各自由基托连成整体。<b>一处先碰</b>，继续闭合时，另一侧可能翘动。':'先看前牙留隙，再点选一侧早接触。比较两侧后牙接触的先后和基托的位置。')
+ }
+ if(t===1){
+  html('compare',ico('swap')+'三种连播');
+  html('tip',food?'食物未断时，前牙隔着食物，后牙分离。<b>切断后</b>，前牙切缘和后牙才恢复相应接触。':'点选“切断食物”，在“食物未断”和“已切断”两个位置之间切换。')
+ }
+ if(t===2){
+  html('compare',ico('swap')+(state.mode?'看牙弓':'看牙尖'));
+  html('tip',c?'平衡侧没有接触，工作侧单独受力时，另一侧基托有翘动趋势。':'<b>'+d.work+'侧</b>承担主要咀嚼功能，<b>'+d.bal+'侧</b>后牙接触可帮助稳定。点“看牙尖”比较尖对尖的关系。')
+ }
+ if(t===4){
+  set('focus',stage===1&&c===0?'选磨时的切道斜度':'第二磨牙平衡斜面斜度');
+  html('compare',ico('reset')+'恢复原状');
+  const adj=stage===1&&!c?'切道斜度':'平衡斜面斜度';
+  let body=change===0?'根据上方接触图，试着改变<b>'+adj+'</b>，使前牙和两侧第二磨牙同时接触。':treatment()>0?'<b>三点接触已恢复。</b> '+(stage===0?(c?'减小第二磨牙长轴的近远中倾斜。':'增大第二磨牙长轴的近远中倾斜。'):(c?'减小上颌第二磨牙近中颊尖远中斜面或下颌第二磨牙远中颊尖近中斜面的斜度。':'可调磨下前牙唇斜面或上前牙舌斜面以减小切道斜度。')):'<b class="warn">间隙更大了。</b> '+(stage===1?'选磨只能降低相应的斜面。请选减小。':'再看哪端先接触，向相反方向调整。');
+  if(stage===1&&change===1)body='<b class="warn">选磨不能加高斜面。</b> 模型保留原状。请尝试减小'+adj+'。';
+  html('tip',body)
+ }
+}
+function update(){
+ if(state.tab===3)return;
+ let d=solve(),{tab:t,c,t:foo,work,bal}=d;
+ const f=state.t,pc=Math.round(100*f);
+ set('value',pc+'%');$('amount').value=Math.round(1000*f);$('amount').style.setProperty('--val',pc+'%');
+ const remap=state.pose===3;
+ let msg='',tip='',flag='',err=false;
+ if(t===0){
+  flag=d.full?'正中位':'闭合中';msg=d.v<.01?'上下牙列分开':d.full?'双侧后牙均匀接触，前牙留隙':'先观察后牙间隙';
+  if(c&&d.blocked.length){flag='早接触';err=true;msg=(c===1?'左':'右')+'侧后牙先碰，对侧基托翘起'}
+  tip=c?'本例模拟患者'+(c===1?'左':'右')+'侧第一磨牙先接触。':'双侧后牙共同承托，前牙不参与正中接触。'
+ }
+ if(t===1){
+  flag=['三点','多点','完全'][c]+'接触';
+  msg=['前牙算一点，左右最后磨牙各算一点','还增加了其他后牙尖接触','相对的后牙尖全部接触'][c];
+  tip=['前牙区算一点，后牙左右各一点。点“下牙弓”看三点支撑。','除三点外，至少再有一个后牙尖接触，尚未全部接触。','前牙接触，后牙相对的牙尖均有接触。'][c];
+  if(!d.ant){flag=d.centered?'正中位':'前伸中';msg=d.centered?'前牙留隙，双侧后牙接触':'下颌向前，前牙切缘逐渐靠近'}
+  if(d.ant&&d.v<.985){flag='前伸中';msg='前牙开始引导，观察两侧后牙接触'}
+  if(anim?.returning&&!d.centered){flag='回正中';msg='下颌后退，回到正中关系位'}
+  if(d.bite>.035){flag='食物未断';msg='前牙隔着食物，后牙分离';tip='先切断食物，前后牙才会恢复相应的接触。'}
+  if(state.food&&d.split>.5&&d.ant)flag='食物已断'
+ }
+ if(t===2){
+  flag=d.centered?'正中位':'向'+work+'侧';
+  msg=d.centered?'从正中关系位开始':work+'侧工作，'+bal+'侧'+(c?'失去接触':'平衡');
+  if(anim?.returning&&!d.centered){flag='回正中';msg=work+'侧咬碎食物，'+bal+'侧'+(c?'缺少支撑':'帮助稳定义齿')}
+  err=!!c&&!d.centered;
+  tip=state.mode?'后牙截面随下颌移动。上方是上颌，下方是下颌。':work+'侧同名尖相对。'+bal+'侧'+(c?'后牙分离。':'上颌舌尖与下颌颊尖相对。')
+ }
+ if(t===4){
+  let good=treatment()===1;flag=good?'已平衡':state.change?'试调后':'试调前';
+  msg=good?'前牙与左右第二磨牙同时接触':c?'后牙接触，前牙有间隙':'前牙接触，后牙有间隙';
+  tip=good?'三处同时接触，恢复前伸平衡。':c?'切道斜度可能偏小，或牙尖平衡斜面斜度偏大。':'切道斜度可能偏大，或牙尖平衡斜面斜度偏小。';
+  if(f<.92){flag=d.centered?'正中位':'前伸中';msg='先前伸至终点，再判断接触关系'}
+  err=!good
+ }
+ set('flag',flag);set('result',msg);document.body.classList.toggle('notice',err);
+ html('diagram',t===2&&state.mode?cuspDiagram(d):archMap(d));
+ set('mechanism',tip);
+}
+
+const quint=[
+ ['髁导斜度','髁槽与水平面的交角。用前伸咬合记录将患者的髁道斜度转移到咬合架上。','髁道由患者的解剖与运动决定。这里改变的是课堂假设值。'],
+ ['切导斜度','切导盘与水平面的交角。切导斜度与切道斜度相当。','前牙覆合增大或覆盖减小时，切道通常变陡。'],
+ ['牙尖斜度','牙尖工作斜面和牙尖底之间的夹角。其余条件相同时，牙尖较高，斜面也更陡。','前伸时，关注上颌后牙颊尖的远中斜面和下颌后牙颊尖的近中斜面。'],
+ ['补偿曲线曲度','从侧面看，上颌尖牙至第二磨牙的颊尖顶连成一条凸向下的曲线。','教材用该曲线与眶耳平面的交角说明曲度。'],
+ ['定位平面斜度','上颌中切牙近中切角与两侧上颌第二磨牙颊尖顶确定定位平面。','该平面与眶耳平面的交角为定位平面斜度。']
+];
+const inverse=(a,b)=>(a<2)===(b<2);
+const slope=(a,b,d)=>a===b?d:inverse(a,b)?-d:d;
+const signWord=d=>d===1?'增大':'减小',symbol=d=>d===1?'↑':'↓';
+function shape(i,d,main=false){
+ let u=d===1?1:0,H=main?102:61,W=main?242:126,s='',A=main?26:12,B=W-A,Y=H-(main?16:10);
+ const col=main?TEAL:d===1?'#017262':'#385ba6',x=main?14:6;
+ const line=(a,b,w=3,c=col,ds='')=>stroke(a,b,c,w,ds);
+ let R=main?32:19;
+ s+=line([x,Y],[W-x,Y],1.5,'#86a2ad','4 4');
+ if(i===3){
+   let h=u?H*.055:H*.45,path='M'+A+' '+H*.42+'Q'+(W*.48)+' '+H*1.13+' '+B+' '+h;
+   s+='<path d="'+path+'" stroke="'+col+'" fill="none" stroke-width="3.1" stroke-linecap="round"/>';
+   for(let t of [0,.24,.48,.73,1]){let a=1-t;s+=disk([a*a*A+2*t*a*W*.48+t*t*B,H*(a*a*.42+2*t*a*1.13)+t*t*h],3.4,'white',col,.97)}
+ }else if(i===2){
+   let top=[W*.55,u?H*.083:H*.41];
+   s+='<path d="M'+point([A,Y])+'L'+point(top)+'L'+point([B,Y])+'Z" stroke="#997e52" fill="#fff1ce" stroke-width="1.25" stroke-linejoin="round"/>';
+   s+=line([A,Y],top,3.4)+line(top,[top[0],Y],1.42,'#ba7230','3 3')
+ }else{
+   let pt=[B,Y-H*(u?.63:.28)];
+   s+=line([A,Y],pt,3.4)+line([A,Y],[B,Y],1.35,'#6c9293');
+   let a=atan2(Y-pt[1],B-A);
+   s+='<path d="M'+point([A+R,Y])+' A'+R+' '+R+' 0 0 0 '+point([A+R*cos(a),Y-R*sin(a)])+'" stroke="#c26a29" fill="none" stroke-width="2.4"/>';
+   if(i===0)s+=disk([pt[0]-7,pt[1]-3],main?9.2:5.1,col,'#b9e3dc',1.87);
+   if(i===1)s+=line([B*.79,4],[B*.79,Y-(Y-pt[1])*.75],3.6,'#a66332');
+   if(i===4){s+=line([A,Y],[B*.7,pt[1]-7],1.72,col)+line([B*.7,pt[1]-7],pt,1.9,col);for(let p of [[A,Y],[B*.7,pt[1]-7],pt])s+=disk(p,3,'white',col,1)}
+ }
+ return block(s,W,H)
+}
+function card(i){
+ let {factor:a,direction:d,other:o}=state;
+ const dir=slope(a,i,d),name=quint[i][0];
+ return '<button class="factor '+(i===a?'primary':i===o?'paired':'')+'" data-act="factor" data-v="'+i+'" aria-pressed="'+(i===a)+'"><span>'+name+'</span>'+shape(i,dir)+'<strong class="'+(dir===1?'up':'down')+'">'+symbol(dir)+' '+signWord(dir)+'</strong></button>'
+}
+function renderTheory(){
+ const {factor:a,direction:d,other:b}=state,c=quint[a],q=slope(a,b,d),r=inverse(a,b),ids=[0,1,2,3,4].filter(i=>i!==a);
+ const credit=document.querySelector('.top .credit').outerHTML;
+ html('quint','<div class="qtop"><div><strong>Hanau 五因素</strong>'+credit+'</div>'+group('sign',['减小 ↓','增大 ↑'])+'</div>'+
+ '<div class="instruction">点选因素，再改变它的大小</div>'+
+ '<div class="fraction"><div class="frow">'+card(0)+'<b>×</b>'+card(1)+'</div><div class="rule"></div><div class="frow">'+card(2)+'<b>×</b>'+card(3)+'<b>×</b>'+card(4)+'</div></div>'+
+ '<div class="ruleNote"><span>同在分子或同在分母<b>反变</b></span><span>一个在分子，一个在分母<b>正变</b></span></div>');
+ active('sign',d===1?1:0);
+ set('title',c[0]+' '+symbol(d));
+ html('why',c[1]);
+ html('variants','');
+ html('diagram',shape(a,d,true));
+ set('mechanism',c[2]);
+ set('focus','选另一项看两者关系');
+ html('methods','<div class="seg pairOptions">'+ids.map(j=>btn('pair',j,quint[j][0])).join('')+'</div>');
+ active('pair',b);
+ html('tip','<b>'+c[0]+signWord(d)+'</b>，其余三项不变，'+quint[b][0]+'相应<b>'+signWord(q)+'</b>。两者为<b>'+(r?'反变':'正变')+'</b>关系。');
+ html('compare',ico('book')+'简化为三因素');
+}
+function threeTheory(){
+ dialog('从五因素到三因素','<h3>把后牙的三项合并理解</h3>'+
+ '<p><b>髁道斜度</b>取决于患者，排牙时不能改变。</p><p><b>切道斜度</b>反映前牙的引导。可通过调整覆合和覆盖关系来改变。</p><p><b>牙尖平衡斜面斜度</b>综合反映牙尖斜度、补偿曲线曲度和定位平面斜度。</p><h3>三点接触时看哪一对斜面？</h3>'+
+ '<p>看上颌 17、27 近中颊尖的<b>远中斜面</b>，以及下颌 37、47 远中颊尖的<b>近中斜面</b>与眶耳平面的交角。</p><p class="sub">教材第 209 页 · 孙廉的三因素简化。五因素关系用于判断变化方向，不能把五个角度直接代入计算临床调磨量。</p><button class="solid" data-act="review" data-v="4">进入前伸试调 '+ico('next')+'</button>')
+}
+
+const lessonNotes=[
+ ['正中平衡','207～208',
+ ['为什么强调双侧同时接触','在正中关系位，后牙的牙尖与对颌窝应广泛、均匀地交错接触。前牙保留间隙，减轻前部牙槽嵴承受的垂直力和水平力。'],
+ ['从一个高点看到整个基托','天然牙有牙周膜缓冲和感受压力。全口义齿的人工牙通过基托相连，单颗牙早接触可使另一侧离开承托组织，出现翘动、脱位或局部压痛。'],
+ ['课堂观察','先看正面，再选左侧早接触。橙色标记是先接触的位置，向上的橙箭头提示对侧上颌基托可能发生的翘动趋势。']],
+ ['前伸平衡','208',
+ ['三点怎样数','下颌前伸至前牙对刃，前牙接触区合计一点。左、右最后磨牙各有一个牙尖接触，共三点。模型用虚线三角形标出这三个支撑区。'],
+ ['多点与完全接触','三点的基础上又有至少一个后牙牙尖接触，但尚未全部接触，属于多点接触。当后牙相对的牙尖都接触时，称为完全接触。'],
+ ['食物是一个关键条件','食物尚未切断时，后牙可以因食物位于前牙之间而分开。一旦切断，前牙切缘接触，后牙也应有相应接触，抵抗前牙切割产生的后部翘动趋势。'],
+ ['课堂观察','点“三种连播”，看两侧第二磨牙之间有无其他牙尖加入接触。再点“切断食物”，停在第二个位置看后牙间隙。']],
+ ['侧方平衡','208',
+ ['以患者向左运动为例','左侧为工作侧，左髁突以近似原地旋转为主。右侧为平衡侧，右髁突向前、向内、向下滑动。向右运动时，左右角色互换。'],
+ ['工作侧看同名尖','在工作侧，同名尖相对，颊尖对颊尖、舌尖对舌尖。下颌向正中滑回的过程中，该侧咬碎食物。'],
+ ['平衡侧看异名尖','平衡侧由上颌后牙舌尖与下颌后牙颊尖相对。这里的接触有助于限制义齿翘动。单有工作侧接触不能称为侧方平衡。'],
+ ['课堂观察','以患者为准，面对患者时，患者的左侧在屏幕右边。先按“看牙尖”，再交换侧移方向，最后对比平衡侧脱离。']],
+ ['平衡五因素','208～209',
+ ['Gysi 同心圆学说','把髁道、切道和牙尖工作斜面看成同心圆上的弧段，所作法线相交于转动中心。这一几何模型帮助理解前伸、侧移时前后牙接触的协调。'],
+ ['Hanau 五因素','髁导斜度与切导斜度互为反变。牙尖斜度、补偿曲线曲度、定位平面斜度中任意两项也互为反变。两组之间任挑一项配对，都是正变。'],
+ ['一次只看两项','例如，假设髁导斜度增大。若只让切导斜度补偿，应减小切导斜度。若只让牙尖斜度补偿，则应增大牙尖斜度。其余三项各自固定。图中箭头分别给出四组两两推演。'],
+ ['临床怎样简化','孙廉将三个后牙因素归纳为牙尖平衡斜面斜度。患者的髁道斜度无法随意改变，可关注切道斜度与牙尖平衡斜面斜度的配合。侧方平衡还涉及平衡侧髁导、两侧牙尖、切导侧斜度及横向咬合曲线。']],
+ ['排牙和选磨分开判断','209',
+ ['只有前牙接触','可能是切道过陡，或后牙平衡斜面过平。排牙时先增大两侧第二磨牙平衡斜面斜度，可将上颌 17、27 颈部向近中倾、下颌 37、47 咬合端向前倾。必要时再加大覆盖或减小覆合来减小切道斜度。'],
+ ['仅前牙接触时怎样选磨','针对过陡的切道，可在下前牙的唇斜面或上前牙的舌斜面选磨，减小切道斜度。此时不能靠磨低已经没有接触的后牙来恢复接触。'],
+ ['只有两侧第二磨牙接触','可能是切道过平，或后牙平衡斜面过陡。排牙时先减小两侧第二磨牙长轴近远中向的倾斜。若仍不足，可增加覆合或减小覆盖，使切道变陡。'],
+ ['仅后牙接触时怎样选磨','可减小上颌 17、27 近中颊尖的远中斜面，或下颌 37、47 远中颊尖的近中斜面的斜度。上颌与下颌的斜面方向不要记反。'],
+ ['其他情况','单侧第二磨牙无接触时应单独核对两侧差异。无尖牙的牙尖平衡斜面难以调节，可考虑在磨牙后垫区制作平衡斜坡。具体处理需结合临床与咬合架检查。']]
+];
+function lesson(i,link){
+ let [name,page,...blocks]=lessonNotes[i];
+ return '<h3>'+name+' · 教材第 '+page+' 页</h3>'+blocks.map(([h,b])=>'<p><b>'+h+'　</b>'+b+'</p>').join('')+(link?'<button class="solid" data-act="review" data-v="'+i+'">打开'+sectionNames[i]+ico('next')+'</button>':'')
+}
+function details(){
+ dialog(sectionNames[state.tab]+' · 课堂讲解',lesson(state.tab,false)+(state.tab===3?'<button data-act="compare" class="solid">简化为三因素</button>':'<button class="solid" data-act="close">回到模型</button>'))
+}
+function textbook(){
+ dialog('全口义齿的平衡咬合','<p class="sub">《口腔修复学》第 9 版 · 第六章第五节 · 教材第 207～209 页</p>'+
+ '<h3>为什么要观察运动中的接触</h3><p>平衡咬合（balanced occlusion）要求在正中以及前伸、侧方等非正中运动中，上下颌相应的牙能够同时接触。观察时要分清下颌所处的位置、参与接触的牙和是否有食物间隔。</p><p>本课以解剖式人工牙为例。全口义齿的咬合形式还包括非解剖式咬合，如线性咬合。舌向集中咬合是解剖式咬合中的特殊形式。</p>'+
+ '<h3>如何使用</h3><p>拖动三维模型改变观察角度，滚轮或双指缩放。点下方进度条的文字可停在关键位置。点“下牙弓”可隐去上颌，从咬合面观察两侧。正面视图有些接触点会互相遮挡，请同时看牙弓图。</p><p>三维标记和牙弓图概括接触区域，位置、位移及翘动幅度为示意。接触点不是咬合纸实测结果，试调只比较调整方向，不提供个体调磨量。</p>'+
+ lessonNotes.map((_,i)=>lesson(i,true)).join('')+
+ '<h3>延伸阅读</h3><p class="sub"><a href="https://dent.umich.edu/sites/default/files/2019-10/cd_pros.pdf#page=205" target="_blank" rel="noopener noreferrer">密歇根大学全口义齿课程 · 后牙平衡</a><br><a href="https://pubmed.ncbi.nlm.nih.gov/32017584/" target="_blank" rel="noopener noreferrer">Hanau 五因素相互关系及公式的局限</a></p>')
+}
+const quiz=[
+ [0,'按本课的解剖式排牙原则，正中关系位应怎样接触？',['前牙与后牙平均承受全部咬合力','双侧后牙均匀接触，前牙保留间隙','只让两侧第二磨牙接触'],1,'正中位后牙有广泛、均匀的尖窝交错接触，减少前部牙槽嵴负担。'],
+ [1,'前伸时，四个切牙的切缘相接，左右最后磨牙各有一个牙尖接触。没有其他后牙接触，属于哪一型？',['三点接触','多点接触','完全接触'],0,'前牙区接触合计为一点，左右最后磨牙各一点。'],
+ [1,'前牙正在切割一片尚未切断的食物，观察到双侧后牙分离。下一步应怎样判断？',['立刻磨低后牙','立刻诊断为平衡丧失','继续观察食物切断、切缘相接后的后牙接触'],2,'食物尚未切断时，后牙会因食物间隔而分离。切断后的接触情况才是此处的判断重点。'],
+ [2,'患者下颌向左运动，哪项描述符合侧方平衡？',['左侧为工作侧，右侧上颌舌尖与下颌颊尖相对','左侧为平衡侧，右侧为工作侧','只有左侧后牙接触，右侧后牙完全分离'],0,'工作侧由移动方向决定。工作侧看同名尖，平衡侧看异名尖。'],
+ [2,'患者下颌向右运动，哪侧髁突主要向前、内、下滑动？',['右侧','左侧','两侧都只作原地旋转'],1,'左侧为平衡侧，左髁突向前内下滑动，右髁突主要作近似原地旋转。'],
+ [3,'在教材的五因素关系中，哪一对为正变关系？',['髁导斜度与切导斜度','补偿曲线曲度与牙尖斜度','切导斜度与牙尖斜度'],2,'导向因素和后牙因素分属两组，其他三项不变时两者同向变化。'],
+ [3,'患者髁道已记录。保持其他条件不变，若牙尖斜度增大，只用补偿曲线曲度来配合，应如何变化？',['减小','增大','必须保持不变'],0,'牙尖斜度和补偿曲线曲度同在分母，呈反变关系。'],
+ [4,'前伸检查只有前牙接触，两侧第二磨牙均未接触。在排牙阶段首先考虑哪项？',['进一步降低第二磨牙的平衡斜面斜度','增大两侧第二磨牙的平衡斜面斜度','调磨没有接触的磨牙牙尖'],1,'先增加后牙平衡斜面斜度，必要时配合减小切道斜度。'],
+ [4,'前伸时仅两侧第二磨牙接触，前牙悬空。选磨时应关注哪一对斜面？',['上颌远中颊尖近中斜面、下颌近中颊尖远中斜面','上前牙舌斜面、下前牙唇斜面','上颌近中颊尖远中斜面、下颌远中颊尖近中斜面'],2,'此时应减小后牙平衡斜面斜度，注意上、下颌磨牙对应的牙尖和斜面。']
+];
+let quizIndex=0,answers=[];
+function beginQuiz(){quizIndex=0;answers=[];showQuiz()}
+function showQuiz(){
+ if(quizIndex===quiz.length){
+  const miss=[...new Set(quiz.filter((a,i)=>answers[i]!==a[3]).map(a=>a[0]))];
+  return dialog('随堂练习 · 完成','<h3>答对 '+answers.filter((v,i)=>v===quiz[i][3]).length+' / '+quiz.length+' 题</h3><p>'+(miss.length?'可以回看以下内容，再尝试一次。':'已经掌握本轮要点。试着隐藏文字标注，再讲解一次前伸和侧方接触。')+'</p>'+miss.map(t=>btn('review',t,sectionNames[t])).join(' ')+'<p><button class="solid" data-act="quiz">再练一次</button></p>')
+ }
+ const q=quiz[quizIndex];
+ dialog('随堂练习 · '+(quizIndex+1)+' / '+quiz.length,'<h3>'+q[1]+'</h3>'+q[2].map((s,i)=>'<button class="ans" data-act="answer" data-v="'+i+'">'+('ABC'[i])+'　'+s+'</button>').join('')+'<div id="feedback" role="status"></div>')
+}
+function answer(v){
+ if(answers.length>quizIndex)return;
+ const q=quiz[quizIndex];answers.push(v);
+ document.querySelectorAll('.ans').forEach((b,i)=>{b.disabled=true;if(i===q[3])b.classList.add('yes');else if(i===v)b.classList.add('no')});
+ html('feedback','<div class="feedback"><b>'+(v===q[3]?'答对了':'正确选项为 '+('ABC'[q[3]]))+'</b><br>'+q[4]+'<p class="sub">教材第 '+lessonNotes[q[0]][1]+' 页</p></div><button class="solid" data-act="advance">'+(quizIndex===quiz.length-1?'查看结果':'下一题')+'</button>')
+}
+
+const sectionNames=['正中平衡','前伸平衡','侧方平衡','平衡五因素','排牙与选磨'];
+const cues=['前牙留隙','三种接触','工作侧与平衡侧','正变与反变','前伸试调'];
+html('tabs',sectionNames.map((s,i)=>btn('tab',i,glyph(i)+'<span><b>'+s+'</b><small>'+cues[i]+'</small></span>')).join(''));
+const keyHints=['#centric','#protrusion','#lateral','#hanau','#adjust'];
+let pending=0,anim=null;
+function request(){if(!pending)pending=requestAnimationFrame(()=>{pending=0;drawScene()})}
+function sync(){update();request()}
+function pose(v){
+ const {tab,side}=state;
+ const preset=[[-17,5],[-79,2.5],[0,3.8],[0,0],[-83,1.45]][tab];
+ const p=[preset,[0,2.2],[-88.5,1.5],[0,89.8]][v];
+ state.yaw=p[0];state.el=p[1];state.pose=v;state.free=false;state.zoom=1;active('view',v);request()
+}
+function playUI(){
+ const run=anim&&!anim.paused,t=state.tab;
+ html('play',ico(run?'pause':'play')+(run?'暂停':anim?'继续':t===0?'演示闭合':t===1&&state.food?'演示切割':t===2?'侧方往返':'前伸往返'));
+ document.querySelector('[data-act="slow"]').setAttribute('aria-pressed',String(state.slow));
+ if(t===1)html('compare',ico('swap')+(anim?.series?'结束连播':'三种连播'))
+}
+function stop(){if(anim){cancelAnimationFrame(anim.raf);anim=null}playUI()}
+function tick(now){
+ let a=anim;if(!a||a.paused)return;
+ a.elapsed+=a.last?(now-a.last)*(state.slow?.44:1):0;a.last=now;
+ const t=min(1,a.elapsed/a.length);
+ if(a.series){
+  const k=min(2,Math.floor(3*t)),f=t*3-k;
+  if(k!==state.case){state.case=k;navText();playUI()}
+  state.t=f<.43?soft(f/.43):f<.76||k===2?1:1-soft((f-.76)/.24);a.returning=k!==2&&f>.76;
+ }else if(a.back){
+  state.t=t<=.415?soft(t/.415):t<.65?1:1-soft((t-.65)/.35);
+  a.returning=t>=.65
+ }else if(a.food){
+   state.t=t<.375?.535*soft(t/.375):t<=.57?.535:.535+.465*soft((t-.57)/.43)
+ }else state.t=soft(t/.93);
+ sync();if(t>=1){stop();return}a.raf=requestAnimationFrame(tick)
+}
+function play(series=false){
+ if(innerWidth<901&&$('stage').getBoundingClientRect().top < -32)$('stage').scrollIntoView({block:'start'});
+ stop();
+ if(series){state.case=0;state.food=false;navText()}
+ const t=state.tab,food=t===1&&state.food;
+ state.t=0;
+ anim={series,food,elapsed:0,length:series?16200:food?6100:t===0?3600:6880,back:t!==0&&!food&&!series,last:0,paused:false};
+ anim.raf=requestAnimationFrame(tick);playUI();sync()
+}
+function pauseOrRun(){
+ if(!anim)return play();
+ anim.paused=!anim.paused;
+ if(anim.paused)cancelAnimationFrame(anim.raf);else{anim.last=0;anim.raf=requestAnimationFrame(tick)}playUI()
+}
+function changeContext(t){
+ stop();Object.assign(state,{tab:t,case:0,side:1,food:false,stage:0,change:0,t:1,mode:0,labels:true,factor:0,direction:1,other:2});
+ document.querySelector('[data-act="tags"]').setAttribute('aria-pressed','true');
+ pose(0);navText();playUI();sync();
+ if(innerWidth<901&&window.scrollY>8)window.scrollTo(0,0)
+}
+function go(t){
+ const hash=keyHints[t];
+ if(location.hash!==hash)try{history.replaceState(null,'',hash)}catch(e){}
+ changeContext(t)
+}
+function chosen(){
+ stop();state.t=1;navText();playUI();sync()
+}
+function seek(v){stop();state.t=v;sync()}
+$('amount').addEventListener('input',e=>seek(e.target.valueAsNumber/1000));
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-act]');if(!b)return;
+ const v=Number(b.dataset.v),t=state.tab;
+ switch(b.dataset.act){
+  case 'tab':go(v);break;
+  case 'case':state.case=v;state.change=0;chosen();break;
+  case 'direction':state.side=v?-1:1;chosen();if(state.pose!==3)pose(1);break;
+  case 'food':state.food=!!v;chosen();if(v){if(state.pose===3)pose(0);play()}break;
+  case 'stage':state.stage=v;state.change=0;chosen();break;
+  case 'change':state.change=v-1;chosen();break;
+  case 'stop':seek(v);break;
+  case 'view':pose(v);break;
+  case 'home':pose(0);break;
+  case 'plus':canvasZoom(1.18);break;
+  case 'minus':canvasZoom(.8475);break;
+  case 'tags':state.labels=!state.labels;b.setAttribute('aria-pressed',String(state.labels));request();break;
+  case 'full':full();break;
+  case 'reset':state.slow=false;go(t);break;
+  case 'slow':state.slow=!state.slow;playUI();break;
+  case 'play':pauseOrRun();break;
+  case 'compare':
+   if(t===0){state.case=state.case?0:1;chosen();pose(1);play()}
+   if(t===1)anim?.series?stop():play(true);
+   if(t===2){state.mode=1-state.mode;chosen()}
+   if(t===3)threeTheory()
+   if(t===4){state.change=0;chosen()}
+   break;
+  case 'factor':state.factor=v;if(state.other===v)state.other=(v+1)%5;renderTheory();break;
+  case 'sign':state.direction=v===1?1:-1;renderTheory();break;
+  case 'pair':state.other=v;renderTheory();break;
+  case 'next':t===4?beginQuiz():go(t+1);break;
+  case 'notes':textbook();break;
+  case 'detail':details();break;
+  case 'close':$('sheet').close();break;
+  case 'review':$('sheet').close();go(v);break;
+  case 'quiz':beginQuiz();break;
+  case 'answer':answer(v);break;
+  case 'advance':quizIndex++;showQuiz();break
+ }
+});
+function goHash(){changeContext(max(0,keyHints.indexOf(location.hash)))}
+window.addEventListener('hashchange',goHash);goHash();new ResizeObserver(resize).observe(slot);resize();
+
+</script>
+</body></html>
