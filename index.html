@@ -13,11 +13,21 @@
   <script defer src="diagram.js"></script>
   <script defer src="icons.js"></script>
   <script defer src="app.js"></script>
+  <style>
+    nav a.course-home{color:#076d66;font-weight:650}
+    nav a.course-home:hover{color:#034d49}
+    @media(max-width:1100px){.head nav{gap:14px}.head nav a{padding:0}}
+    @media(max-width:1000px){.head nav svg{display:none}.head nav{gap:16px}}
+    @media(max-width:780px){.head nav{gap:10px}.head nav a{font-size:13px}}
+    @media(max-width:690px){.head nav{gap:2px}}
+    @media(max-width:360px){.head nav a{font-size:12px}}
+  </style>
 </head>
 <body>
   <header><div class="wrap head">
     <a class="brand" href="#studio"><img src="mark.svg" width="40" height="40" alt=""><strong>RPD <span>设计室</span></strong></a>
     <nav aria-label="主导航">
+      <a class="course-home" href="all.html"><svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1.2"/><rect x="12" y="2" width="6" height="6" rx="1.2"/><rect x="2" y="12" width="6" height="6" rx="1.2"/><rect x="12" y="12" width="6" height="6" rx="1.2"/></svg>全部课件</a>
       <a href="#studio"><i data-icon="desk"></i>设计工作台</a>
       <a href="#cases"><i data-icon="grid"></i>案例图谱</a>
       <a href="#sources"><i data-icon="book"></i>设计依据</a>
