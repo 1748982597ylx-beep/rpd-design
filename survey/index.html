@@ -300,12 +300,53 @@ aside *{scroll-margin-top:55svh}
  .modelInfo .modelname{margin-bottom:1px}
 }
 </style>
+<style>
+/* Lesson navigation */
+header a.course-home{display:inline-flex;align-items:center;justify-content:center;flex:none;gap:7px;background:#076d66;color:white;border-radius:11px;padding:0 14px;min-height:42px;font-size:15px;line-height:1.2;font-weight:620;text-decoration:none;white-space:nowrap}
+header a.course-home:hover{background:#02534e}
+header a.course-home:focus-visible{outline:3px solid #df922a;outline-offset:2px}
+header .brand{flex:1}
+@media(max-width:1020px){
+ header a.course-home{padding:0 10px;min-height:37px;font-size:14px}
+ header .chapter{display:none}
+}
+@media(max-width:820px){
+ header .headTools span,header #quizBtn span{display:none}
+ header .headTools button{padding-inline:8px}
+ header .brand{gap:7px}
+ header .brand>svg,header .logo{display:none}
+ header{gap:6px}
+ header h1{font-size:19px}
+}
+@media(max-width:660px){
+ header{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto auto;gap:2px 9px;padding:7px 4px 9px}
+ header .brand,header .brand>div:not(.logo){display:contents}
+ header a.course-home{grid-area:1 / 1;padding:0 9px;min-height:30px;gap:5px;font-size:13px;border-radius:8px}
+ header a.course-home svg{width:14px;height:14px}
+ header .tag,header .imprint{grid-area:1 / 2;font-size:11px;white-space:nowrap}
+ header h1{grid-area:2 / 1 / 3 / 3;font-size:clamp(16px,4.4vw,21px);margin:0}
+ header .headTools,header .headerActions{grid-area:1 / 3 / 3 / 4}
+ header .headTools button{padding-inline:6px}
+ header .headerActions .ico{display:none}
+}
+@media(max-width:476px){
+ header .imprint span,header .tag .book-ed{display:none}
+ header .author:after{display:none}
+}
+@media(max-width:362px){
+ header{column-gap:5px}
+ header h1{font-size:15px}
+ header .headTools button{padding-inline:5px}
+}
+@media print{header a.course-home{display:none}}
+</style>
 </head>
 <body>
 <div class="container">
 <header>
-<div class="brand"><div class="logo"><svg width="52" height="54" viewBox="0 0 52 54" fill="none" aria-hidden="true"><rect x="0" y="1" width="52" height="52" rx="16" fill="#086f68"/><g stroke-linecap="round" stroke-linejoin="round"><path d="M26 13C19 9 12 11 12 19C12 24 15 26 16 32C17 43 21 46 23 37C25 29 27 29 29 37C32 46 35 43 36 32C37 26 40 24 40 19C40 12 34 9 26 13ZM26 13L30 15" stroke="white" stroke-width="2.45"/><path d="M7 27Q18 23 27 26T45 23" stroke="#f9b26f" stroke-width="2.9"/></g></svg></div><div><div class="tag"><b class="author">呼伦贝尔新羊羊</b>口腔修复学 · 第 9 版<span class="chapter">　/　第五章 第三节</span></div><h1>可摘局部义齿的模型观测</h1></div></div>
-<div class="headerActions"><button class="btn" id="quizBtn" data-act="quiz"><i data-ico="quiz"></i><span>随堂</span>练习</button><button class="btn ico" id="full" data-act="full" title="全屏演示" aria-label="全屏演示"><i data-ico="full"></i></button></div>
+<div class="brand"><div class="logo"><svg width="52" height="54" viewBox="0 0 52 54" fill="none" aria-hidden="true"><rect x="0" y="1" width="52" height="52" rx="16" fill="#086f68"/><g stroke-linecap="round" stroke-linejoin="round"><path d="M26 13C19 9 12 11 12 19C12 24 15 26 16 32C17 43 21 46 23 37C25 29 27 29 29 37C32 46 35 43 36 32C37 26 40 24 40 19C40 12 34 9 26 13ZM26 13L30 15" stroke="white" stroke-width="2.45"/><path d="M7 27Q18 23 27 26T45 23" stroke="#f9b26f" stroke-width="2.9"/></g></svg></div><div><div class="tag"><b class="author">呼伦贝尔新羊羊</b><span class="book-ed">口腔修复学 · 第 9 版</span><span class="chapter">　/　第五章 第三节</span></div><h1>可摘局部义齿的模型观测</h1></div></div>
+<a class="course-home" href="../all.html"><svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1.2"/><rect x="12" y="2" width="6" height="6" rx="1.2"/><rect x="2" y="12" width="6" height="6" rx="1.2"/><rect x="12" y="12" width="6" height="6" rx="1.2"/></svg>全部课件</a>
+ <div class="headerActions"><button class="btn" id="quizBtn" data-act="quiz"><i data-ico="quiz"></i><span>随堂</span>练习</button><button class="btn ico" id="full" data-act="full" title="全屏演示" aria-label="全屏演示"><i data-ico="full"></i></button></div>
 </header>
 <main>
 <nav aria-label="四个学习环节" id="tabs"></nav>
